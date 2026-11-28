@@ -59,7 +59,6 @@
     return; // Preserve server-rendered guide links; never mislabel a failed load as uncovered.
   }
   document.getElementById("primary-map-filters").hidden = false;
-  document.getElementById("map-search-jump").href="#primary-map-filters";
   const entries = Object.entries(registry).sort((a, b) => a[1].label.localeCompare(b[1].label));
   const byId = id => document.getElementById(id);
   const country = byId("map-country");
@@ -233,10 +232,8 @@
       link.textContent = name;
       if (code === selectedCounty) link.setAttribute("aria-current", "location");
       const count = document.createElement("span");
-      const ids=guidesForCounty(code);
-      count.textContent = guideCount(ids.length);
+      count.textContent = guideCount(guidesForCounty(code).length);
       item.append(link, count);
-      if(ids.length===1){const direct=document.createElement("a");direct.href=route(ids[0]);direct.textContent=tr("Open local guide","Abrir guía local");item.append(direct);}
       return item;
     }));
     byId("county-search-empty").hidden = matches.length > 0;
@@ -267,8 +264,7 @@
       const shape = element("path");
       shape.setAttribute("d", paths[code]);
       link.append(title, shape);
-      const ids=guidesForCounty(code);
-      const entry=control?.register(link,{label:name,count,parent:'Georgia, United States',href:ids.length===1?route(ids[0]):countyURL(code),actionLabel:ids.length===1?tr('Open local guide','Abrir guía local'):undefined,guides:ids.map(id=>[id,registry[id].label]),note:guidesForCounty(code).includes('atlanta')?'Atlanta city guide only; not county-wide coverage':'County ZIP list not available',onChoose:()=>showPostal(code)});
+      const entry=control?.register(link,{label:name,count,parent:'Georgia, United States',href:countyURL(code),guides:guidesForCounty(code).map(id=>[id,registry[id].label]),note:guidesForCounty(code).includes('atlanta')?'Atlanta city guide only; not county-wide coverage':'County ZIP list not available',onChoose:()=>showPostal(code)});
       if(code===selectedCounty && entry){control.choose(entry);showPostal(code);}
       map.append(link);
     }
@@ -360,9 +356,6 @@
       });
     }
     panel.hidden = true;
-    londonSelected=null;
-    for(const shape of shapes.values())shape.setAttribute("aria-pressed","false");
-    open.hidden=true;byId("london-clear").hidden=true;byId("map-selection").textContent=tr("Select an area on the map.","Selecciona un área en el mapa.");
     overview.hidden = true;
     byId("map-back").hidden = view === "world";
     if (view === "world") {if(world)drawOverview(world,false);else geometryState(tr("World map could not load. Use the country picker or guide list.","No se pudo cargar el mapamundi. Usa el selector de países o la lista de guías."));}
@@ -391,10 +384,8 @@
     return count + (count === 1 ? " local guide" : " local guides");
   }
   const shapes = new Map();
-  let londonSelected = null;
 
   function select(id) {
-    londonSelected=id;
     for (const [guide, shape] of shapes) shape.setAttribute("aria-pressed", String(guide === id));
     byId("map-selection").textContent = registry[id].label + tr(" — 1 published local guide. Greater London, United Kingdom. Confirm each provider’s service area."," — 1 guía local publicada. Greater London, United Kingdom. Confirma el área de servicio con cada organización.");
     byId("london-clear").hidden=false;
@@ -412,7 +403,7 @@
       shape.setAttribute("tabindex", "0");
       shape.setAttribute("aria-label", registry[id].name);
       shape.setAttribute("aria-pressed", "false");
-      shape.addEventListener("click", () => {if(londonSelected===id){window.location.assign(route(id));return;}select(id);});
+      shape.addEventListener("click", () => select(id));
       shape.addEventListener("keydown", event => {
         if (event.key === "Enter" || event.key === " ") { event.preventDefault(); select(id); open.focus(); }
       });
@@ -427,7 +418,7 @@
   let londonScale=1;
   byId('london-zoom').addEventListener('click',()=>{londonScale=Math.min(2.5,londonScale*1.5); const w=820/londonScale,h=625/londonScale;svg.setAttribute('viewBox',`${438-w/2} ${312.5-h/2} ${w} ${h}`);});
   byId('london-reset').addEventListener('click',()=>{londonScale=1;svg.setAttribute('viewBox','28 0 820 625');});
-  byId('london-clear').addEventListener('click',()=>{londonSelected=null;for(const shape of shapes.values())shape.setAttribute('aria-pressed','false');open.hidden=true;byId('london-clear').hidden=true;byId('map-selection').textContent=tr("Select an area on the map.","Selecciona un área en el mapa.");byId('pick-city').focus();});
+  byId('london-clear').addEventListener('click',()=>{for(const shape of shapes.values())shape.setAttribute('aria-pressed','false');open.hidden=true;byId('london-clear').hidden=true;byId('map-selection').textContent=tr("Select an area on the map.","Selecciona un área en el mapa.");byId('pick-city').focus();});
   byId("pick-city").addEventListener("click", () => select(london.E09000001));
 
   function render() {

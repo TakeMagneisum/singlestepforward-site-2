@@ -29,11 +29,10 @@
   <script src="phase5-prep.js" defer></script>
   <link rel="stylesheet" href="phase5.css?v=phase7">
   <script src="guide.js?v=phase7" defer></script>
-  <script src="phase8a2-finder.js?v=phase8a2" defer></script>
   <script src="calm.js?v=phase4" defer></script>
-  <script src="i18n.js?v=phase8a2" defer></script>
+  <script src="i18n.js?v=phase6" defer></script>
 <link rel="stylesheet" href="phase3.css">
-<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="phase4.css"><script src="phase4-preferences.js"></script><link rel="stylesheet" href="phase8a.css"><link rel="stylesheet" href="phase8a2.css?v=phase8a2"><!-- SSF P4 ASSETS END --></head>
+<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="phase4.css"><script src="phase4-preferences.js"></script><link rel="stylesheet" href="phase8a.css"><!-- SSF P4 ASSETS END --></head>
 <body class="finder-page">
   <aside class="ssf-demo-banner" role="note" aria-label="Demonstration website"><strong>Demonstration website.</strong> Interface improvements are in progress. Details may change; confirm assistance directly with providers.</aside>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -53,7 +52,7 @@
       </a>
       <!-- SSF QUICK START --><a class="ssf-dawn-link" href="#guide"><img src="dawn-portait.webp" width="32" height="32" alt=""><span>Dawn Assistance</span></a><button class="calm-toggle" type="button" data-calm-toggle aria-pressed="false">Calm View</button><button type="button" class="ssf-theme-cycle" data-ssf-theme-cycle hidden aria-label="Appearance: System; next: Dark" title="Appearance: System; next: Dark"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g data-theme-icon="system"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></g><path data-theme-icon="dark" d="M20.8 14.3A9 9 0 0 1 9.7 3.2 9 9 0 1 0 20.8 14.3Z"/><g data-theme-icon="light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button><!-- SSF QUICK END --><button type="button" class="menu-toggle" aria-controls="main-navigation" aria-expanded="false">Menu</button><nav aria-label="Main navigation" id="main-navigation" data-ssf-nav><a href="../index.html">Home</a><a href="../discover.html" aria-current="location">Find help</a><a href="../explore-map.html">Explore by map</a><a href="../learn/index.html">Learn</a><a href="../before-you-call.html">Before you call or visit</a><a href="../before-you-travel.html">Before you travel</a><div class="nav-preferences"><label class="language-control"><span aria-hidden="true">文/A</span><span class="sr-only">Language</span><select data-language-select aria-label="Language"><option value="en">English</option><option value="es">Español</option></select></label></div><!-- SSF DISPLAY START --><div class="ssf-display" data-ssf-display hidden><details><summary>Accessibility settings</summary><div class="ssf-pref-panel"><p>Adjust this website without changing your browser settings. You can still use browser zoom.</p><div class="ssf-pref-grid"><label><span>Text size</span><select data-ssf-preference="text"><option value="standard">Standard</option><option value="large">Large (125%)</option><option value="larger">Larger (150%)</option></select></label><label><span>Reading spacing</span><select data-ssf-preference="spacing"><option value="standard">Standard</option><option value="relaxed">Relaxed</option></select></label><label><span>Contrast</span><select data-ssf-preference="contrast"><option value="system">System / standard</option><option value="high">Higher contrast</option></select></label><label><span>Motion</span><select data-ssf-preference="motion"><option value="system">Follow system</option><option value="reduced">Reduce motion</option></select></label><label><span>Layout spacing</span><select data-ssf-preference="density"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select></label></div><p>Calm View is separate: it uses dark colors, reduces motion and hides decorative artwork. Turn it off to use your chosen appearance. System reduced motion and forced colors always take priority.</p><p>Display settings are stored on this device when possible. Reset does not change language, Calm View, selected guides or handouts.</p><p role="status" data-ssf-pref-status></p><div class="ssf-pref-actions"><button type="button" data-ssf-pref-reset>Reset display settings</button><button type="button" data-ssf-pref-close>Close settings</button></div></div></details></div><!-- SSF DISPLAY END --></nav>
     </div>
-    <details class="location-bar ssf-location-disclosure"><summary class="shell"><span>Change local guide</span><span data-area-label>Local guide not loaded</span></summary>
+    <div class="location-bar">
       <div class="shell location-inner">
         <div class="area-picker" data-area-picker>
           <img class="functional-icon area-picker-icon" src="icon-reviewed-guide.webp" alt="" width="150" height="150" aria-hidden="true">
@@ -183,19 +182,19 @@
         </div>
         <p class="location-context viewing-context"><strong>Viewing: <span data-area-label>Local guide not loaded</span></strong><br>Source checked <span data-area-review-date>not loaded</span></p>
       </div>
-    </details>
+    </div>
   </header>
 
   <main id="main" tabindex="-1" class="finder-main"><p id="finder-load-warning" class="shell" role="status">Guide details have not loaded. If you are in danger, contact emergency services where you are. <a href="../explore-map.html#map-list-title">Choose a local guide</a>.</p>
     <section class="finder-hero shell">
+      <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> About Single Step Forward</a>
       <div class="finder-title-row">
         <h1>What do you need help with?</h1>
-        <details class="ssf-compact-disclosure"><summary>How this guide works</summary><p>Use everyday words or browse by topic. Dawn will search the <span data-area-label>Local guide not loaded</span> edition for direct next steps—not a maze of results.</p><a href="../index.html">About Single Step Forward</a></details>
+        <p>Use everyday words or browse by topic. Dawn will search the <span data-area-label>Local guide not loaded</span> edition for direct next steps—not a maze of results.</p>
       </div>
     </section>
 
-    <section id="guide" tabindex="-1" class="shell finder-layout" aria-label="Dawn Assistance and urgent help">
-      <details id="dawn-disclosure" class="ssf-dawn-disclosure"><summary><img src="dawn-portait.webp" alt="" width="36" height="36"><span>Dawn Assistance — describe your situation</span></summary>
+    <section id="guide" tabindex="-1" class="shell finder-layout" aria-labelledby="guide-title">
       <div class="guide-panel">
         <div class="guide-panel-head">
           <div class="guide-identity">
@@ -229,7 +228,6 @@
         </div>
         <p class="guide-privacy">Dawn matches your words to listings; she cannot judge your situation. This website does not intentionally send or save your situation text. Your browser or device may retain it. Your selected local edition is remembered in this browser so it remains selected next time.</p>
       </div>
-      </details>
 
       <aside class="urgent-cards" aria-label="Urgent help"><p>Numbers apply to the selected guide, not necessarily your current location. If elsewhere, contact local emergency services.</p>
         <a class="urgent-card" data-emergency-card>
@@ -276,7 +274,8 @@
     <section id="all-resources" class="section shell directory-section" aria-labelledby="directory-title">
       <div class="directory-head">
         <div>
-          <h2 id="directory-title" tabindex="-1">Source-checked local resources</h2>
+          <p class="eyebrow"><span></span> Source-checked directory</p>
+          <h2 id="directory-title" tabindex="-1">Trusted places to start.</h2>
         </div>
         <div class="directory-actions"><a href="../before-you-call.html">Before you call or visit</a>
           <a href="../before-you-travel.html">Before you travel</a>

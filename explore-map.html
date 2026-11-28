@@ -12,14 +12,14 @@
   <link rel="stylesheet" href="assets/explore-map.css?v=phase2">
   <script src="assets/coverage-index.js?v=phase2" defer></script>
   <script src="assets/calm.js?v=phase4" defer></script>
-  <script src="assets/i18n.js?v=phase8a2" defer></script>
+  <script src="assets/i18n.js?v=phase6" defer></script>
   <script src="assets/maps/world-overview.js" defer></script>
   <script src="assets/maps/georgia-county-names.js" defer></script>
   <script src="assets/phase3-postal.js" defer></script>
-  <script src="assets/phase3-map-ui.js?v=phase8a2" defer></script>
-  <script src="assets/explore-map.js?v=phase8a2" defer></script>
+  <script src="assets/phase3-map-ui.js?v=phase4" defer></script>
+  <script src="assets/explore-map.js?v=phase4" defer></script>
 <link rel="stylesheet" href="assets/phase3.css">
-<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="assets/phase4.css"><script src="assets/phase4-preferences.js"></script><link rel="stylesheet" href="assets/phase8a.css"><link rel="stylesheet" href="assets/phase8a2.css?v=phase8a2"><!-- SSF P4 ASSETS END --></head>
+<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="assets/phase4.css"><script src="assets/phase4-preferences.js"></script><link rel="stylesheet" href="assets/phase8a.css"><!-- SSF P4 ASSETS END --></head>
 <body>
   <aside class="ssf-demo-banner" role="note" aria-label="Demonstration website"><strong>Demonstration website.</strong> Interface improvements are in progress. Details may change; confirm assistance directly with providers.</aside>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -33,64 +33,12 @@
     </div>
   </header>
   <main id="main" tabindex="-1" class="shell map-page">
-    <div class="ssf-map-toolbar"><h1>Explore by map</h1><p id="map-breadcrumb" aria-label="Current geographic location">World</p><p id="map-back" hidden><a href="explore-map.html">Back to world map</a></p>
+    <h1>Explore by map</h1>
+    <p>Choose a country or territory, or search by place name.</p>
+    <p id="map-breadcrumb" aria-label="Current geographic location">World</p><p id="map-back" hidden><a href="explore-map.html">Back to world map</a></p>
     <p id="map-back-us" hidden><a href="explore-map.html?country=US">All US guides</a></p>
-    <p id="map-back-ga" hidden><a href="explore-map.html?country=US&amp;state=GA">All Georgia guides</a></p></div>
-    <p id="geometry-status" role="status" hidden></p><a class="ssf-map-search-jump" id="map-search-jump" href="#map-list-title">Search or browse guides</a>
-    <div class="map-layout">
-      <section id="overview-map" class="map-panel" hidden aria-labelledby="overview-title">
-        <h2 id="overview-title"></h2><p>Gold = published guides. Select a place, then select again or continue.</p>
-        <a class="geo-skip" href="#map-list-title">Skip map shapes to guide list</a><p id="world-geo-preview" class="geo-preview"></p><svg id="overview-svg" role="group" aria-label="World or Caribbean map"></svg><div class="geo-details"><p id="world-geo-selection" role="status">Choose a place to see its guide coverage.</p><a id="world-geo-action" class="button" hidden>Continue to selected place</a><details id="world-geo-guides" hidden><summary>View matching reviewed guides</summary><ul id="world-geo-guide-list" class="geo-guide-links"></ul></details><div id="world-geo-controls" class="geo-controls" hidden><button id="world-geo-zoom" type="button">Zoom in</button><button id="world-geo-zoom-reset" type="button">Reset zoom</button><button id="world-geo-clear" type="button" hidden>Clear selected place</button></div></div>
-        <details class="ssf-map-list"><summary>Browse places in a list</summary><ul id="overview-links" class="overview-links"></ul></details>
-        <p class="map-credit"><a href="https://www.naturalearthdata.com/about/terms-of-use/">Made with Natural Earth.</a></p>
-      </section>
-      <section id="us-map" class="map-panel" hidden aria-labelledby="us-map-title">
-        <h2 id="us-map-title">United States</h2>
-        <div id="us-map-graphic" hidden>
-          <p><span class="state-legend-swatch" aria-hidden="true"></span> Gold = published guides. Select a place, then select again or continue.</p>
-          <a class="geo-skip" href="#map-list-title">Skip map shapes to guide list</a><p id="state-geo-preview" class="geo-preview"></p><svg id="us-map-svg" viewBox="0 0 900 658" role="group" aria-label="US state map"></svg><div class="geo-details"><p id="state-geo-selection" role="status">Choose a place to see its guide coverage.</p><a id="state-geo-action" class="button" hidden>Continue to selected place</a><details id="state-geo-guides" hidden><summary>View matching reviewed guides</summary><ul id="state-geo-guide-list" class="geo-guide-links"></ul></details><div id="state-geo-controls" class="geo-controls" hidden><button id="state-geo-zoom" type="button">Zoom in</button><button id="state-geo-zoom-reset" type="button">Reset zoom</button><button id="state-geo-clear" type="button" hidden>Clear selected place</button></div></div>
-          <p class="map-credit">State boundaries from the <a href="https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html">U.S. Census Bureau, 2024</a>.</p>
-        </div>
-        <details class="ssf-map-list"><summary>Find a state in the list</summary>
-        <div class="map-filters">
-          <label for="state-search">Find a state
-            <input id="state-search" type="search">
-          </label>
-        </div>
-        <p id="state-search-empty" hidden>No matching states.</p>
-        <ul id="state-links" class="overview-links"></ul>
-        </details>
-      </section>
-      <section id="london-map" class="map-panel" hidden aria-labelledby="london-title">
-        <h2 id="london-title">Greater London</h2>
-        <p>Select an area, then select it again or use Open guide. Confirm each provider’s service area.</p><a class="geo-skip" href="#map-list-title">Skip map shapes to guide list</a>
-        <p id="map-hover" aria-hidden="true"></p>
-        <svg id="borough-map" viewBox="28 0 820 625" role="group" aria-labelledby="london-title"></svg>
-        <button id="pick-city" class="button button-quiet" type="button">Select City of London</button>
-        <p id="map-selection" aria-live="polite">Select an area on the map.</p><div class="geo-controls"><button id="london-zoom" type="button">Zoom in</button><button id="london-reset" type="button">Reset zoom</button><button id="london-clear" type="button" hidden>Clear selected place</button></div>
-        <a id="map-open" class="button" hidden><span>Open guide</span> <span id="map-open-name"></span></a>
-        <p class="map-credit"><a href="https://data.london.gov.uk/dataset/statistical-gis-boundary-files-for-london-20od9">Greater London Authority boundary data</a> · <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/">Open Government Licence v2</a><br>
-        Contains National Statistics data © Crown copyright and database right [2015].<br>
-        Contains Ordnance Survey data © Crown copyright and database right [2015].</p>
-      </section>
-      <section id="ga-map" class="map-panel" hidden aria-labelledby="ga-map-title">
-        <h2 id="ga-map-title">Georgia counties</h2>
-        <div id="ga-map-graphic" hidden>
-          <p><span class="state-legend-swatch" aria-hidden="true"></span> <span>Gold = published guides. Select a county, then select again or open its guide.</span></p>
-          <a class="geo-skip" href="#map-list-title">Skip map shapes to guide list</a><p id="county-geo-preview" class="geo-preview"></p><svg id="ga-map-svg" role="group" aria-label="Georgia county map"></svg><div class="geo-details"><p id="county-geo-selection" role="status">Choose a place to see its guide coverage.</p><a id="county-geo-action" class="button" hidden>Continue to selected place</a><details id="county-postal" hidden><summary>Existing guide ZIP suggestions</summary><p id="county-postal-text"></p><p>These are guide-level suggestions, not county ZIP lists. Postal delivery areas can cross county boundaries. A verified county crosswalk is not available.</p></details><details id="county-geo-guides" hidden><summary>View matching reviewed guides</summary><ul id="county-geo-guide-list" class="geo-guide-links"></ul></details><div id="county-geo-controls" class="geo-controls" hidden><button id="county-geo-zoom" type="button">Zoom in</button><button id="county-geo-zoom-reset" type="button">Reset zoom</button><button id="county-geo-clear" type="button" hidden>Clear selected place</button></div></div>
-          <p class="map-credit"><a href="https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html">County boundaries from the U.S. Census Bureau, 2024</a></p>
-        </div>
-        <details class="ssf-map-list"><summary>Find a Georgia county in the list</summary>
-        <div class="map-filters">
-          <label for="county-search">Find a Georgia county
-            <input id="county-search" type="search">
-          </label>
-        </div>
-        <p id="county-search-empty" role="status" hidden>No matching counties.</p>
-        <ul id="county-links" class="overview-links"></ul>
-        </details>
-      </section>
-    <div class="map-filters" id="primary-map-filters" tabindex="-1" hidden>
+    <p id="map-back-ga" hidden><a href="explore-map.html?country=US&amp;state=GA">All Georgia guides</a></p>
+    <div class="map-filters" id="primary-map-filters" hidden>
       <label for="map-country">Country or territory
         <select id="map-country"><option value="">All countries and territories</option><option value="US">United States</option><option value="PR">Puerto Rico</option><option value="CL">Chile</option><option value="GB">United Kingdom</option><option value="NZ">New Zealand</option></select>
       </label>
@@ -100,9 +48,43 @@
       <button id="map-clear-search" type="button" class="button button-quiet" hidden>Clear place search</button>
       <button id="map-reset" type="button" class="button button-quiet">Reset filters</button>
     </div>
+    <div class="map-layout">
+      <section id="overview-map" class="map-panel" hidden aria-labelledby="overview-title">
+        <h2 id="overview-title"></h2>
+        <a class="geo-skip" href="#map-list-title">Skip map shapes to guide list</a><p id="world-geo-preview" class="geo-preview"></p><svg id="overview-svg" role="group" aria-label="World or Caribbean map"></svg><div class="geo-details"><p id="world-geo-selection" role="status">Choose a place to see its guide coverage.</p><a id="world-geo-action" class="button" hidden>Continue to selected place</a><details id="world-geo-guides" hidden><summary>View matching reviewed guides</summary><ul id="world-geo-guide-list" class="geo-guide-links"></ul></details><div id="world-geo-controls" class="geo-controls" hidden><button id="world-geo-zoom" type="button">Zoom in</button><button id="world-geo-zoom-reset" type="button">Reset zoom</button><button id="world-geo-clear" type="button" hidden>Clear selected place</button></div></div>
+        <ul id="overview-links" class="overview-links"></ul>
+        <p class="map-credit"><a href="https://www.naturalearthdata.com/about/terms-of-use/">Made with Natural Earth.</a></p>
+      </section>
+      <section id="us-map" class="map-panel" hidden aria-labelledby="us-map-title">
+        <h2 id="us-map-title">United States</h2>
+        <div id="us-map-graphic" hidden>
+          <p><span class="state-legend-swatch" aria-hidden="true"></span> Gold shows states with local guides.</p>
+          <a class="geo-skip" href="#map-list-title">Skip map shapes to guide list</a><p id="state-geo-preview" class="geo-preview"></p><svg id="us-map-svg" viewBox="0 0 900 658" role="group" aria-label="US state map"></svg><div class="geo-details"><p id="state-geo-selection" role="status">Choose a place to see its guide coverage.</p><a id="state-geo-action" class="button" hidden>Continue to selected place</a><details id="state-geo-guides" hidden><summary>View matching reviewed guides</summary><ul id="state-geo-guide-list" class="geo-guide-links"></ul></details><div id="state-geo-controls" class="geo-controls" hidden><button id="state-geo-zoom" type="button">Zoom in</button><button id="state-geo-zoom-reset" type="button">Reset zoom</button><button id="state-geo-clear" type="button" hidden>Clear selected place</button></div></div>
+          <p class="map-credit">State boundaries from the <a href="https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html">U.S. Census Bureau, 2024</a>.</p>
+        </div>
+        <div class="map-filters">
+          <label for="state-search">Find a state
+            <input id="state-search" type="search">
+          </label>
+        </div>
+        <p id="state-search-empty" hidden>No matching states.</p>
+        <ul id="state-links" class="overview-links"></ul>
+      </section>
+      <section id="london-map" class="map-panel" hidden aria-labelledby="london-title">
+        <h2 id="london-title">Greater London</h2>
+        <p>Choose an area to see its guide. Each provider lists its own service area.</p><a href="#map-list-title">Skip map shapes to guide list</a>
+        <p id="map-hover" aria-hidden="true"></p>
+        <svg id="borough-map" viewBox="28 0 820 625" role="group" aria-labelledby="london-title"></svg>
+        <button id="pick-city" class="button button-quiet" type="button">Select City of London</button>
+        <p id="map-selection" aria-live="polite">Select an area on the map.</p><div class="geo-controls"><button id="london-zoom" type="button">Zoom in</button><button id="london-reset" type="button">Reset zoom</button><button id="london-clear" type="button" hidden>Clear selected place</button></div>
+        <a id="map-open" class="button" hidden><span>Open guide</span> <span id="map-open-name"></span></a>
+        <p class="map-credit"><a href="https://data.london.gov.uk/dataset/statistical-gis-boundary-files-for-london-20od9">Greater London Authority boundary data</a> · <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/">Open Government Licence v2</a><br>
+        Contains National Statistics data © Crown copyright and database right [2015].<br>
+        Contains Ordnance Survey data © Crown copyright and database right [2015].</p>
+      </section>
       <section class="map-panel" aria-labelledby="map-list-title">
-        <h2 id="map-list-title" tabindex="-1"><span>Local guides</span><span id="map-state-title" hidden></span></h2>
-        <p id="map-status" role="status">All local guides are listed below. Interactive filtering requires JavaScript and the coverage index.</p>
+        <h2 id="map-list-title"><span>Local guides</span><span id="map-state-title" hidden></span></h2>
+        <p id="geometry-status" role="status" hidden></p><p id="map-status" role="status">All local guides are listed below. Interactive filtering requires JavaScript and the coverage index.</p>
         <p id="map-coverage" hidden>Guides cover selected local areas. Each provider lists its own service area.</p>
         <p id="map-atlanta-scope" hidden>The Atlanta guide focuses on the city. Check each provider’s service area.</p>
         <p id="map-unpublished" hidden>No local guides published here yet. Assistance may still exist. Search official municipal or government sites for your place and type of need. <a href="discover.html#topics">Learn useful search terms</a> (prepared US service links are US-specific).</p>
@@ -219,6 +201,21 @@
 <!-- SSF STATIC GUIDES END -->
         </ul>
         <noscript><p>Use the guide links above or <a href="discover.html">explore types of help</a>.</p></noscript>
+      </section>
+      <section id="ga-map" class="map-panel" hidden aria-labelledby="ga-map-title">
+        <h2 id="ga-map-title">Georgia counties</h2>
+        <div id="ga-map-graphic" hidden>
+          <p><span class="state-legend-swatch" aria-hidden="true"></span> <span>Gold shows counties with local guides.</span></p>
+          <a class="geo-skip" href="#map-list-title">Skip map shapes to guide list</a><p id="county-geo-preview" class="geo-preview"></p><svg id="ga-map-svg" role="group" aria-label="Georgia county map"></svg><div class="geo-details"><p id="county-geo-selection" role="status">Choose a place to see its guide coverage.</p><a id="county-geo-action" class="button" hidden>Continue to selected place</a><details id="county-postal" hidden><summary>Existing guide ZIP suggestions</summary><p id="county-postal-text"></p><p>These are guide-level suggestions, not county ZIP lists. Postal delivery areas can cross county boundaries. A verified county crosswalk is not available.</p></details><details id="county-geo-guides" hidden><summary>View matching reviewed guides</summary><ul id="county-geo-guide-list" class="geo-guide-links"></ul></details><div id="county-geo-controls" class="geo-controls" hidden><button id="county-geo-zoom" type="button">Zoom in</button><button id="county-geo-zoom-reset" type="button">Reset zoom</button><button id="county-geo-clear" type="button" hidden>Clear selected place</button></div></div>
+          <p class="map-credit"><a href="https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html">County boundaries from the U.S. Census Bureau, 2024</a></p>
+        </div>
+        <div class="map-filters">
+          <label for="county-search">Find a Georgia county
+            <input id="county-search" type="search">
+          </label>
+        </div>
+        <p id="county-search-empty" role="status" hidden>No matching counties.</p>
+        <ul id="county-links" class="overview-links"></ul>
       </section>
     </div>
   </main>

@@ -16,16 +16,16 @@
   <link rel="stylesheet" href="assets/styles.css?v=phase4">
   <script src="assets/coverage-index.js?v=phase2" defer></script>
   <script src="assets/maps/world-overview.js" defer></script>
-  <script src="assets/phase3-map-ui.js?v=phase8a2" defer></script>
+  <script src="assets/phase3-map-ui.js?v=phase4" defer></script>
   <script src="assets/phase3-region-search.js" defer></script>
   <script src="assets/phase3-home.js?v=phase4" defer></script>
   <script src="assets/area.js?v=phase6" defer></script>
   <script src="assets/discovery.js?v=phase7" defer></script>
   <script src="assets/site.js?v=phase6" defer></script>
   <script src="assets/calm.js?v=phase4" defer></script>
-  <script src="assets/i18n.js?v=phase8a2" defer></script>
+  <script src="assets/i18n.js?v=phase6" defer></script>
 <link rel="stylesheet" href="assets/phase3.css">
-<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="assets/phase4.css"><script src="assets/phase4-preferences.js"></script><link rel="stylesheet" href="assets/phase8a.css"><link rel="stylesheet" href="assets/phase8a2.css?v=phase8a2"><!-- SSF P4 ASSETS END --></head>
+<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="assets/phase4.css"><script src="assets/phase4-preferences.js"></script><link rel="stylesheet" href="assets/phase8a.css"><!-- SSF P4 ASSETS END --></head>
 <body class="home-page">
   <aside class="ssf-demo-banner" role="note" aria-label="Demonstration website"><strong>Demonstration website.</strong> Interface improvements are in progress. Details may change; confirm assistance directly with providers.</aside>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -46,11 +46,6 @@
 
   <main id="main" tabindex="-1">
     <div class="shell phase3-orientation"><p class="eyebrow">Find a starting point</p><h1>Find out what help may exist near you.</h1><p>Choose a local guide, search for a place, or browse types of help. You do not need to know the name of a program to begin.</p><div class="phase3-entry-links"><a class="button" href="discover.html#topics">Browse types of help</a><a class="button button-outline" href="explore-map.html#map-list-title">Browse all local guides</a><a class="text-link" href="#home-zip">US ZIP code search</a></div></div>
-    <section class="shell phase3-world" aria-labelledby="home-world-title">
-      <div class="phase3-section-head"><div><p class="eyebrow">Explore by location</p><h2 id="home-world-title">Where are you looking for help?</h2><p>Select a place, then select it again or continue.</p></div><a href="explore-map.html" class="button button-outline">Open full map</a></div>
-      <div class="phase3-world-grid"><div class="phase3-map-graphic"><p id="home-map-status" role="status">Interactive map needs JavaScript. Use the guide list or search below.</p><a href="#home-country-search">Skip map shapes to place search</a><p id="home-map-preview" class="geo-preview"></p><svg id="home-world-svg" viewBox="0 0 900 365" role="group" aria-label="World map; country and territory choices" hidden></svg><div class="geo-details"><p id="home-map-selection" role="status">Choose a place to see its guide coverage.</p><a id="home-map-action" class="button" hidden>Continue to selected place</a><details id="home-map-guides" hidden><summary>View matching reviewed guides</summary><ul id="home-map-guide-list" class="geo-guide-links"></ul></details><div id="home-map-controls" class="geo-controls" hidden><button id="home-map-zoom" type="button">Zoom in</button><button id="home-map-zoom-reset" type="button">Reset zoom</button><button id="home-map-clear" type="button" hidden>Clear selected place</button></div></div><p class="map-credit">Approximate boundaries: <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a>. Color shows published guides, not eligibility.</p></div>
-      <div class="phase3-map-sidebar"><h3>Search by place</h3><label for="home-country-search">Country, state, county or guide name</label><input id="home-country-search" type="search" disabled><p id="home-country-status" role="status">Search loads with the map.</p><ul id="home-country-results" class="phase3-place-list"></ul><a href="explore-map.html#map-list-title">All 106 reviewed guides</a><p>Even without a published guide, assistance may exist. <a href="discover.html#topics">Learn what to look for</a>.</p></div></div>
-    </section>
     <div class="location-bar">
       <div class="shell location-inner">
         <div class="area-picker" data-area-picker>
@@ -185,6 +180,11 @@
       </div>
     </div>
 
+    <section class="shell phase3-world" aria-labelledby="home-world-title">
+      <div class="phase3-section-head"><div><p class="eyebrow">Explore by location</p><h2 id="home-world-title">Where are you looking for help?</h2><p>Choose a country or territory, then open its local guide or region map.</p></div><a href="explore-map.html" class="button button-outline">Open full map</a></div>
+      <div class="phase3-world-grid"><div class="phase3-map-graphic"><p id="home-map-status" role="status">Interactive map needs JavaScript. Use the guide list or search below.</p><a href="#home-country-search">Skip map shapes to place search</a><p id="home-map-preview" class="geo-preview"></p><svg id="home-world-svg" viewBox="0 0 900 365" role="group" aria-label="World map; country and territory choices" hidden></svg><div class="geo-details"><p id="home-map-selection" role="status">Choose a place to see its guide coverage.</p><a id="home-map-action" class="button" hidden>Continue to selected place</a><details id="home-map-guides" hidden><summary>View matching reviewed guides</summary><ul id="home-map-guide-list" class="geo-guide-links"></ul></details><div id="home-map-controls" class="geo-controls" hidden><button id="home-map-zoom" type="button">Zoom in</button><button id="home-map-zoom-reset" type="button">Reset zoom</button><button id="home-map-clear" type="button" hidden>Clear selected place</button></div></div><p class="map-credit">Approximate boundaries: <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a>. Color shows published guides, not eligibility.</p></div>
+      <div class="phase3-map-sidebar"><h3>Search by place</h3><label for="home-country-search">Country, state, county or guide name</label><input id="home-country-search" type="search" disabled><p id="home-country-status" role="status">Search loads with the map.</p><ul id="home-country-results" class="phase3-place-list"></ul><a href="explore-map.html#map-list-title">All 106 reviewed guides</a><p>Even without a published guide, assistance may exist. <a href="discover.html#topics">Learn what to look for</a>.</p></div></div>
+    </section>
     <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow"><span></span> A starting point for options you may not know exist</p>
