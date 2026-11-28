@@ -25,7 +25,7 @@ const run = async (query, missing = []) => {
      else { load(script.src); script.onload(); }
    }}
  };
- const window = {addEventListener: document.addEventListener};
+ const window = {addEventListener: document.addEventListener, location:{assign(href){location.assigned=href;}}};
  const history = {pushState(_, __, url) { location.search = new URL(url, 'file:///explore-map.html').search; }};
  const ctx = vm.createContext({window, document, location, history, URLSearchParams});
  const load = file => vm.runInContext(fs.readFileSync(file, 'utf8'), ctx, {filename:file});
@@ -35,7 +35,7 @@ const run = async (query, missing = []) => {
  return [window, get, location, events];
 };
 (async () => {
-const [w,get] = await run('?country=GB');
+const [w,get,londonNav] = await run('?country=GB');
 const areas=w.SSF_COVERAGE.guides;
 assert.equal(w.SSF_RESOURCE_AREAS, undefined);
 assert(Object.values(areas).every(a => !Object.hasOwn(a, "resources")));
@@ -56,7 +56,7 @@ for(const p of paths){
  assert.equal(areas[id].country,'GB');assert.equal(areas[id].name,p.attrs['aria-label']);
  assert(!opened.has(id));opened.add(id);
  p.handlers.keydown({key:'Enter',preventDefault(){}});assert.equal(get('map-open').href,link);
- assert.equal(p.attrs['aria-pressed'],'true');
+ assert.equal(p.attrs['aria-pressed'],'true');p.handlers.click();assert.equal(londonNav.assigned,link);
 }
 for(const name of ['enfield','croydon','westminster','city-of-london'])assert(opened.has('london-'+name));
 get('pick-city').handlers.click();assert.equal(get('map-open').href,'find-help.html?area=london-city-of-london');
@@ -200,7 +200,7 @@ assert.equal(ga('map-guides').children[0].children[0].href, 'find-help.html?area
 ga('county-search').value = 'Chatham';
 ga('county-search').handlers.input();
 assert.equal(ga('county-links').children.length, 1);
-assert.match(ga('county-links').children[0].children[0].href, /county=13051$/);
+assert.match(ga('county-links').children[0].children[0].href, /county=13051$/);assert.equal(ga('county-links').children[0].children[2].href,'find-help.html?area=savannah-chatham');
 const [, noCounties] = await run(countyURL + '&county=13001', ['assets/maps/georgia-county-boundaries.js']);
 assert.equal(noCounties('county-links').children.length, 159);
 assert.notEqual(noCounties('ga-map-graphic').hidden, false);
@@ -214,15 +214,16 @@ assert.equal(ga('ga-map').hidden, true);
 assert.equal(ga('us-map').hidden, false);
 assert(!usWindow.SSFGeorgiaCountyGeometry);
 // Phase 3: the actual map controller's event handlers must keep selection and direct routing separate.
-const [, stateUI] = await run('?country=US');
+const [, stateUI,stateNav] = await run('?country=US');
 const gaShape=stateUI('us-map-svg').children.find(n=>n.attrs.href===stateLinks.get('GA'));
 gaShape.handlers.pointerenter();assert.match(stateUI('state-geo-preview').textContent,/Georgia.*3 published/);
 gaShape.handlers.focus();assert.match(stateUI('state-geo-preview').textContent,/Georgia/);
-let prevented=false;gaShape.handlers.click({preventDefault(){prevented=true;}});assert(prevented);assert.equal(gaShape.attrs['aria-pressed'],'true');assert.equal(stateUI('state-geo-action').href,stateLinks.get('GA'));assert.equal(stateUI('state-geo-guide-list').children.length,3);
+let prevented=false;gaShape.handlers.click({preventDefault(){prevented=true;}});assert(prevented);assert.equal(gaShape.attrs['aria-pressed'],'true');assert.equal(stateUI('state-geo-action').href,stateLinks.get('GA'));assert.equal(stateUI('state-geo-guide-list').children.length,3);gaShape.handlers.click({preventDefault(){}});assert.equal(stateNav.assigned,stateLinks.get('GA'));
 stateUI('state-geo-clear').onclick();assert.equal(gaShape.attrs['aria-pressed'],'false');assert.equal(stateUI('state-geo-action').hidden,true);
-const [,countyUI]=await run(countyURL);const libertyShape=countyUI('ga-map-svg').children.find(n=>n.attrs.href?.endsWith('county=13179'));
-libertyShape.handlers.focus();assert.match(countyUI('county-geo-preview').textContent,/Liberty.*1 published/);libertyShape.handlers.keydown({key:'Enter',preventDefault(){}});assert.equal(countyUI('county-geo-action').href,'explore-map.html?country=US&state=GA&county=13179');assert.equal(countyUI('county-geo-guide-list').children[0].children[0].href,'find-help.html?area=liberty');assert.match(countyUI('county-postal-text').textContent,/31320/);assert.equal(countyUI('county-postal').hidden,false);
+const [,countyUI,countyNav]=await run(countyURL);const libertyShape=countyUI('ga-map-svg').children.find(n=>n.attrs.href?.endsWith('county=13179'));
+libertyShape.handlers.focus();assert.match(countyUI('county-geo-preview').textContent,/Liberty.*1 published/);libertyShape.handlers.keydown({key:'Enter',preventDefault(){}});assert.equal(countyUI('county-geo-action').href,'find-help.html?area=liberty');assert.equal(countyUI('county-geo-guide-list').children[0].children[0].href,'find-help.html?area=liberty');assert.match(countyUI('county-postal-text').textContent,/31320/);assert.equal(countyUI('county-postal').hidden,false);libertyShape.handlers.click({preventDefault(){}});assert.equal(countyNav.assigned,'find-help.html?area=liberty');
 const fultonShape=countyUI('ga-map-svg').children.find(n=>n.attrs.href?.endsWith('county=13121'));fultonShape.handlers.click({preventDefault(){}});assert.match(countyUI('county-geo-selection').textContent,/Atlanta city guide only/);assert.equal(libertyShape.attrs['aria-pressed'],'false');countyUI('county-geo-clear').onclick();assert.equal(countyUI('county-postal').hidden,true);
+const [,uncoveredUI,uncoveredRoute]=await run(countyURL);const uncoveredShape=uncoveredUI('ga-map-svg').children.find(n=>n.attrs.href?.endsWith('county=13001'));uncoveredShape.handlers.click({preventDefault(){}});assert.equal(uncoveredUI('county-geo-action').href,'explore-map.html?country=US&state=GA&county=13001');uncoveredShape.handlers.click({preventDefault(){}});assert.equal(uncoveredRoute.assigned,'explore-map.html?country=US&state=GA&county=13001');
 const [,missingGeometry]=await run('?country=US',['assets/maps/us-state-boundaries.js']);assert.match(missingGeometry('geometry-status').textContent,/could not load/);
 console.log('Phase 3 regional interaction simulation: state/county pointer and focus, select then continue, guide links, existing ZIP suggestions, Atlanta caveat, clear/reset and geometry failure.');
 

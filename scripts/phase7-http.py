@@ -24,8 +24,10 @@ with tempfile.TemporaryDirectory() as tmp:
      with urlopen(url,timeout=5) as r:assert r.status==200 and r.geturl()==url and r.read()==canonical,(path,area)
     # Verify every startup JS/CSS path resolves to same canonical files.
     refs=re.findall(r'<script\b[^>]*\bsrc="([^"]+)"',html)+re.findall(r'<link\b[^>]*\brel="stylesheet"[^>]*\bhref="([^"]+)"',html)
-    assert len(refs)==26,(path,len(refs))
+    assert len(refs)==28,(path,len(refs))
     assert sum(ref.endswith("phase8a.css") for ref in refs)==1
+    assert sum("phase8a2.css?v=phase8a2" in ref for ref in refs)==1
+    assert sum("phase8a2-finder.js" in ref for ref in refs)==1
     for ref in refs:
      target=urljoin(base+path,ref);assert target.startswith(base+'assets/'),target
      local=ROOT/urlsplit(target).path.removeprefix('/independent.qa/')

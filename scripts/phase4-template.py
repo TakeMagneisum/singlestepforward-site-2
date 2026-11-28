@@ -57,7 +57,10 @@ for p in sorted(ROOT.rglob('*.html')):
   prefix=match[1][:-len('styles.css')]
   s=re.sub(re.escape(START)+r'.*?'+re.escape(END),'',s,flags=re.S)
   s=re.sub(r'<!-- SSF P4 ASSETS START -->.*?<!-- SSF P4 ASSETS END -->','',s,flags=re.S)
-  s=s.replace('</head>',f'<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="{prefix}phase4.css"><script src="{prefix}phase4-preferences.js"></script><link rel="stylesheet" href="{prefix}phase8a.css"><!-- SSF P4 ASSETS END --></head>',1)
+  phase82 = rel in {"index.html","explore-map.html","discover.html","find-help.html","assets/find-help.html","find-help/find-help.html"}
+  s=re.sub(r'<link rel="stylesheet" href="[^"?]*phase8a2\.css\?v=phase8a2">',"",s)
+  extra82=f'<link rel="stylesheet" href="{prefix}phase8a2.css?v=phase8a2">' if phase82 else ""
+  s=s.replace('</head>',f'<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="{prefix}phase4.css"><script src="{prefix}phase4-preferences.js"></script><link rel="stylesheet" href="{prefix}phase8a.css">{extra82}<!-- SSF P4 ASSETS END --></head>',1)
   s=re.sub(re.escape(QUICK_START)+r'.*?'+re.escape(QUICK_END),'',s,flags=re.S)
   if '<header' in s:
    # Legacy home/discovery retain their original section links, with the same disclosure behavior.

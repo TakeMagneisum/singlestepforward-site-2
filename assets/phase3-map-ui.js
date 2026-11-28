@@ -25,7 +25,7 @@
     function choose(entry){
       current=entry;for(const item of shapes)item.shape.setAttribute('aria-pressed',String(item===entry));
       selection.textContent=entry.label+' — '+countLabel(entry.count)+(entry.parent?' · '+entry.parent:'')+(entry.note?' · '+noteLabel(entry.note):'')+'. '+(entry.count?tr('Confirm service area with each provider.','Confirma el área de servicio con cada organización.'):tr('Assistance may still exist.','Aún podría haber ayuda disponible.'));
-      action.href=entry.href; action.hidden=false;clear.hidden=false;entry.onChoose?.();
+      action.href=entry.href; action.textContent=entry.actionLabel||tr('Continue to selected place','Continuar al lugar seleccionado'); action.hidden=false;clear.hidden=false;entry.onChoose?.();
       if(details && guideList){const guides=entry.guides||[];details.hidden=!guides.length;guideList.replaceChildren(...guides.map(([id,label])=>{const li=document.createElement('li'),a=document.createElement('a');a.href='find-help.html?area='+encodeURIComponent(id);a.textContent=label;li.append(a);return li;}));}
 
     }
@@ -36,7 +36,7 @@
       const hide=()=>{preview.textContent='';};
       shape.addEventListener('pointerenter',show);shape.addEventListener('pointerleave',hide);
       shape.addEventListener('focus',show);shape.addEventListener('blur',hide);
-      shape.addEventListener('click',event=>{event?.preventDefault();choose(entry);});
+      shape.addEventListener('click',event=>{event?.preventDefault();if(current===entry){window.location.assign(entry.href);return;}choose(entry);});
       shape.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();choose(entry);action.focus();}});
       return entry;
     }
