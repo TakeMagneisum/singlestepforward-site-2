@@ -1,0 +1,1 @@
+Dawn disclosure simulation: default closed, direct hash open, same-hash link reopens and focuses, hashchange and reset reopen, unrelated click/hash unchanged.
