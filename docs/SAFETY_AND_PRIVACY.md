@@ -70,3 +70,7 @@ See PHASE6_ADR.md for request/storage inventory, scope of no-referrer, optional 
 ## Phase 7
 
 All finder routes now share full canonical markup, with scoped referral fallback. Missing urgency script disables situation matching, topic browsing remains. Active urgent response included by directory print stylesheet; native print verification pending. Situation text copy now explicitly distinguishes application behavior from browser/device retention. Clipboard share failure reports accurately. Independent frozen-classifier probes found three emergency misses and two context false positives; release gate failed. No baseline or routing edits; explicit safety review required. No provider requests or captured browser traffic; 42 historical pages retain prior referrer-policy limitation. See PHASE7_ADR and PHASE7_EXTERNAL_QA.
+
+## Phase 8C
+
+Public listing data can be copied, shared or printed on explicit request. The action never includes private situation text; clipboard history, messages, PDF files, printer queues and scan history may still expose selected resource interests. The two new sensitive Learn pages provide a same-tab Quick Exit to a neutral external page, with no-referrer markup; the destination can retain activity and earlier history remains. The new pages are source-linked education drafts, not independently reviewed or approved clinical/safeguarding material. Do not claim digital safety or universal gesture interpretation. Emergency advice refers to the person's actual jurisdiction. The existing urgent-language gate is unchanged.

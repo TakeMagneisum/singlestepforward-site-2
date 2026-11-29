@@ -24,7 +24,7 @@ for page in sorted(ROOT.rglob('*.html')):
 assert not remote,remote
 assert not blank_missing,blank_missing
 assert not (ROOT/'CNAME').exists()
-assert count==66 and len(referrer_missing)==42
+assert count==68 and len(referrer_missing)==42
 for route in ['find-help.html','assets/find-help.html','find-help/find-help.html']:
  html=(ROOT/route).read_text();p=Scan();p.feed(html)
  assert len([a for a in p.attrs('a') if a.get('href')=='tel:211' and 'data-us-referral' in a and 'hidden' in a])==1,route
@@ -34,4 +34,4 @@ for route in ['find-help.html','assets/find-help.html','find-help/find-help.html
  assert 'Your browser or device may retain it.' in html
 css=(ROOT/'assets/phase5.css').read_text();assert re.search(r'#guide-answer\.urgent-answer:not\(\[hidden\]\)\s*\{display:block!important',css)
 assert 'body.finder-page:not(.reviewing-sheet)' in css
-print(f'{count} HTML parsed; 24 editable pages no-referrer; 42 historical pages not upgraded; no remote HTML runtime asset references; no editable external target-blank without noopener/noreferrer; noindex and no CNAME. All 3 finder safety markup and active urgent print override present. Static checks only.')
+print(f'{count} HTML parsed; 26 editable pages no-referrer; 42 historical pages not upgraded; no remote HTML runtime asset references; no editable external target-blank without noopener/noreferrer; noindex and no CNAME. All 3 finder safety markup and active urgent print override present. Static checks only.')

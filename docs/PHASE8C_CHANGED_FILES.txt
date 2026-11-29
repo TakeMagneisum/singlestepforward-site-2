@@ -1,0 +1,36 @@
+551 original active-root files retained. Original .git and byte-identical nested snapshot excluded.
+17 modified, 17 added (including this manifest).
+MODIFIED	AGENTS.md
+MODIFIED	assets/find-help.html
+MODIFIED	assets/guide.js
+NEW	assets/phase8c-safety.js
+NEW	assets/phase8c-share.js
+NEW	assets/phase8c.css
+MODIFIED	docs/ACCEPTANCE_TESTS.md
+MODIFIED	docs/ARCHITECTURE.md
+MODIFIED	docs/CHANGELOG.md
+MODIFIED	docs/FEATURE_INVENTORY.md
+NEW	docs/PHASE8C_TEST_RESULTS.md
+MODIFIED	docs/SAFETY_AND_PRIVACY.md
+MODIFIED	find-help.html
+MODIFIED	find-help/find-help.html
+MODIFIED	index.html
+NEW	learn/digital-safety/index.html
+NEW	learn/helping-others/index.html
+MODIFIED	learn/index.html
+NEW	qa/phase8c-browser.txt
+NEW	qa/phase8c-demo-regression.txt
+NEW	qa/phase8c-domain-regression.txt
+NEW	qa/phase8c-existing-pdf.txt
+NEW	qa/phase8c-new-checks.txt
+NEW	qa/phase8c-urgent.txt
+MODIFIED	scripts/phase4-template.py
+MODIFIED	scripts/phase7-http.py
+MODIFIED	scripts/phase7-source.py
+MODIFIED	scripts/phase8a1-header.py
+NEW	scripts/phase8c-render.py
+NEW	scripts/phase8c-safety.cjs
+NEW	scripts/phase8c-share.cjs
+NEW	scripts/phase8c-static.py
+MODIFIED	scripts/validate-data.js
+NEW	docs/PHASE8C_CHANGED_FILES.txt

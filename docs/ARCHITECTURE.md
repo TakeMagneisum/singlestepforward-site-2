@@ -94,3 +94,7 @@ Static canonical finder alias generator avoids runtime redirects/fetches and dri
 ## Phase 8B presentation boundary
 
 `phase8b.css` is a screen-only final layer using existing semantic tokens, included by the display template and inlined for root 404. `phase8b-home.js` reveals existing home anchor destinations inside native disclosures; no new data dependencies, storage, network or history replacement. Home still uses metadata-only coverage, map and picker. `phase7-legacy.py` maintains canonical finder alias parity. No map, search, emergency, print or resource data refactor.
+
+## Phase 8C portability and education
+
+`assets/phase8c-share.js` is an optional finder module loaded before `guide.js` and attaches controls to sourced records only. Stable link contract uses existing area and resource IDs, script-relative root, and a resource hash; rendering resets filters only if a valid linked resource is absent from current cards. Existing `SSFHandout` selection remains independent. Single-card print preview lives outside the directory DOM and reuses `buildSheetPDF` and the local QR/font/PDF assets on explicit activation. Object URLs are revoked on preview close or pagehide; no new storage. `phase8c.css` owns stacking and new UI; `phase8c-safety.js` owns the new sensitive-page Quick Exit, not privacy guarantees. Two new static Learn pages require no JS for content and link to specialist sources. Existing demo guards remain active; user-supplied CNAME is preserved and conflicts with demo-only checks. See PHASE8C_TEST_RESULTS.md.

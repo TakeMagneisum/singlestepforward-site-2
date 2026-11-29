@@ -218,6 +218,7 @@
     card.append(summary, next, contact, actions, checked, details);
     card.append(makeElement("p", "phase6-print-url", "Website: " + resource.url));
     if (window.SSFHandout) card.append(window.SSFHandout.choice(area, resource));
+    if (window.SSFResourceShare) window.SSFResourceShare.attach(card, area, resource);
     currentCards.push({resource, details, disclosure});
     return card;
   }
@@ -534,4 +535,9 @@
   const initialCategory = Object.hasOwn(categoryAliases, requested) ? categoryAliases[requested] : requested;
   if (Object.hasOwn(categoryLabels, initialCategory) && initialCategory !== "all") activeCategories.add(initialCategory);
   browse(false);
+  if (window.SSFResourceShare) {
+    const openLink = () => window.SSFResourceShare.openTarget(grid, resources, () => { activeCategories.clear(); browse(false); });
+    openLink();
+    window.addEventListener("hashchange", openLink);
+  }
 })();

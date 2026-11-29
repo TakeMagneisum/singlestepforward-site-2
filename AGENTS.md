@@ -76,3 +76,7 @@ Read `docs/PHASE8A2_TEST_RESULTS.md` and updated acceptance criteria. The Phase 
 ## Phase 8B utility interface
 
 Read `docs/PHASE8B_TEST_RESULTS.md` and the new design-system section. `assets/phase8b.css` is presentation-only; `assets/phase8b-home.js` reveals home fragment targets inside native details. Preserve one home ZIP form, visible categories, independent map/guide disclosures and metadata-only home. Keep original emergency gates and finder behavior. Run the Phase 7 and Phase 8A checks plus Phase 8B static and home simulation. Do not claim browser or AT verification based on offline tests. No production authorization.
+
+## Phase 8C portability and helping others
+
+Read `docs/PHASE8C_TEST_RESULTS.md`. Keep the existing area/resource ID pair stable for shared card links. `phase8c-share.js` may export only public source fields, never situation text or private query data. Keep individual printing separate from handout selections and lazily load local PDF assets. New Learn pages and Quick Exit are context-sensitive, source-linked and require independent review. Preserve noindex, existing CNAME and deployment workflows in the supplied custom-domain snapshot; demo checks intentionally reject CNAME, run them separately in a scratch demo copy. Do not remove the release gate or claim production authorization. Run new Phase 8C scripts and existing checks.

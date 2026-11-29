@@ -67,3 +67,7 @@ Print/handout: `assets/handout.js`, `assets/sheet-pdf.js`, `assets/sheet-pdf.css
 ## Phase 8B
 
 Home task dashboard and progressive disclosure, shared presentation tokens and responsive category cards; legacy routes and 24 styled header contracts preserved. New fragment reveal simulation and static contracts; no full-browser or human verification claim. See PHASE8B_TEST_RESULTS.md.
+
+## Phase 8C (development candidate)
+
+Implemented: stacked home tools, reviewed-card field and full-card copy, stable resource links, share fallback, locally generated individual QR, individual print preview/direct PDF, source-linked English distress education, digital safety and context-specific Quick Exit. Existing selected-resource sheets and map/discovery behavior remain. Independent human review, browser/AT/mobile acceptance, urgent classifier corrections, multilingual content/audio and instructional graphics remain outstanding.

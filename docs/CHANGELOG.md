@@ -74,3 +74,10 @@ Implemented map-first DOM order on Explore by Map and moved the home map ahead o
 - Added shared screen-only Phase 8B typography/spacing/button/card layer; responsive category grid and more comfortable finder, discovery, map, header and learning-page rhythm. Extended Spanish UI labels. Regenerated styled templates and canonical finder aliases.
 - Added strict home structural and fragment simulation checks; registered exact versioned assets and the new finder asset count. No data, classifier, geometry, PDF engine, baseline or production changes.
 - Full offline regression passed; PDF software render and QR decode passed. Browser/AT, native print, human acceptance and independent urgent-language release gate remain open. See PHASE8B_TEST_RESULTS.md.
+
+## Phase 8C — resource portability and helping others (2026-11-29)
+
+- Permanently stack three homepage navigation panels; add compact learning shortcut.
+- Add local copy/contact/address/provider URL, whole-card text, stable guide-scoped links, native share, expandable SVG QR and individual print/PDF preview to reviewed cards; no new storage or private inputs exported.
+- Add English source-linked recognition/respond/connect and digital-safety guides with contextual Quick Exit and honest history/privacy warnings; independent review pending.
+- Preserve original data, classifier, geometry, selected-resource printing, CNAME, and workflow configuration. No production release. See PHASE8C_TEST_RESULTS.md and raw logs for exact results, prior CNAME conflict and browser/safety blockers.
