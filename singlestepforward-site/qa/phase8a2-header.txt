@@ -1,0 +1,2 @@
+24 styled routes: unique Dawn links, accessible theme cycles, skip targets, 5 preference controls and menu/Calm separation. Root 404 standalone recovery retained.
+Static contracts passed; actual computed layout, focus, AT and browser interactions require browser verification.

@@ -3,6 +3,23 @@
 
   const storageKey = "ssf-language";
   const es = new Map(Object.entries({
+    "You don’t need to know the right program to begin. Explore types of help, find official starting points, or open a reviewed local guide.":"No necesitas conocer el programa adecuado para empezar. Explora tipos de ayuda, encuentra fuentes oficiales o abre una guía local revisada.",
+    "Start with your ZIP code":"Empieza con tu código postal",
+    "Find possible next steps":"Encuentra posibles próximos pasos",
+    "US ZIP only. Even without a reviewed guide, you can explore useful search terms and official starting points. Your ZIP stays in the page address; we do not save it.":"Solo códigos postales de EE. UU. Incluso sin una guía revisada, puedes explorar términos útiles y fuentes oficiales. El código postal permanece en la dirección de la página; no lo guardamos.",
+    "Describe your situation in a reviewed local guide. Confirm the selected area first.":"Describe tu situación en una guía local revisada. Confirma primero el área seleccionada.",
+    "Find a country, region or place":"Busca un país, región o lugar",
+    "Browse reviewed areas worldwide":"Explora áreas revisadas de todo el mundo",
+    "Explore the world map":"Explora el mapa mundial",
+    "Select a place, then open it or select it again.":"Elige un lugar y luego ábrelo o selecciónalo de nuevo.",
+    "Choose a topic to learn what may exist and where to start. Availability and eligibility vary.":"Elige un tema para conocer qué puede existir y por dónde empezar. La disponibilidad y los requisitos varían.",
+    "Examples of help that may exist":"Ejemplos de ayuda que puede existir",
+    "How Single Step Forward works":"Cómo funciona Single Step Forward",
+    "Share, suggest a correction or learn more":"Comparte, sugiere una corrección o aprende más",
+    "US ZIP code (optional to browse)":"Código postal de EE. UU. (opcional para explorar)",
+    "Update location":"Actualizar ubicación",
+    "Find local help":"Busca ayuda local",
+    "Emergency and crisis guidance stays visible. Numbers in reviewed guides apply to their stated jurisdiction, not necessarily your current location.":"La información de emergencia y crisis permanece visible. Los números de las guías revisadas se aplican a la jurisdicción indicada, no necesariamente a tu ubicación actual.",
     "Expand all details":"Expandir todos los detalles",
     "Collapse all details":"Contraer todos los detalles",
     "List layout":"Vista de lista",

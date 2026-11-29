@@ -19,13 +19,14 @@
   <script src="assets/phase3-map-ui.js?v=phase8a2" defer></script>
   <script src="assets/phase3-region-search.js" defer></script>
   <script src="assets/phase3-home.js?v=phase4" defer></script>
+  <script src="assets/phase8b-home.js?v=phase8b" defer></script>
   <script src="assets/area.js?v=phase6" defer></script>
   <script src="assets/discovery.js?v=phase7" defer></script>
   <script src="assets/site.js?v=phase6" defer></script>
   <script src="assets/calm.js?v=phase4" defer></script>
-  <script src="assets/i18n.js?v=phase8a2" defer></script>
+  <script src="assets/i18n.js?v=phase8b" defer></script>
 <link rel="stylesheet" href="assets/phase3.css">
-<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="assets/phase4.css"><script src="assets/phase4-preferences.js"></script><link rel="stylesheet" href="assets/phase8a.css"><link rel="stylesheet" href="assets/phase8a2.css?v=phase8a2"><!-- SSF P4 ASSETS END --></head>
+<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="assets/phase4.css"><script src="assets/phase4-preferences.js"></script><link rel="stylesheet" href="assets/phase8a.css"><link rel="stylesheet" href="assets/phase8a2.css?v=phase8a2"><link rel="stylesheet" href="assets/phase8b.css?v=phase8b"><!-- SSF P4 ASSETS END --></head>
 <body class="home-page">
   <aside class="ssf-demo-banner" role="note" aria-label="Demonstration website"><strong>Demonstration website.</strong> Interface improvements are in progress. Details may change; confirm assistance directly with providers.</aside>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -45,19 +46,52 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <div class="shell phase3-orientation"><p class="eyebrow">Find a starting point</p><h1>Find out what help may exist near you.</h1><p>Choose a local guide, search for a place, or browse types of help. You do not need to know the name of a program to begin.</p><div class="phase3-entry-links"><a class="button" href="discover.html#topics">Browse types of help</a><a class="button button-outline" href="explore-map.html#map-list-title">Browse all local guides</a><a class="text-link" href="#home-zip">US ZIP code search</a></div></div>
-    <section class="shell phase3-world" aria-labelledby="home-world-title">
-      <div class="phase3-section-head"><div><p class="eyebrow">Explore by location</p><h2 id="home-world-title">Where are you looking for help?</h2><p>Select a place, then select it again or continue.</p></div><a href="explore-map.html" class="button button-outline">Open full map</a></div>
-      <div class="phase3-world-grid"><div class="phase3-map-graphic"><p id="home-map-status" role="status">Interactive map needs JavaScript. Use the guide list or search below.</p><a href="#home-country-search">Skip map shapes to place search</a><p id="home-map-preview" class="geo-preview"></p><svg id="home-world-svg" viewBox="0 0 900 365" role="group" aria-label="World map; country and territory choices" hidden></svg><div class="geo-details"><p id="home-map-selection" role="status">Choose a place to see its guide coverage.</p><a id="home-map-action" class="button" hidden>Continue to selected place</a><details id="home-map-guides" hidden><summary>View matching reviewed guides</summary><ul id="home-map-guide-list" class="geo-guide-links"></ul></details><div id="home-map-controls" class="geo-controls" hidden><button id="home-map-zoom" type="button">Zoom in</button><button id="home-map-zoom-reset" type="button">Reset zoom</button><button id="home-map-clear" type="button" hidden>Clear selected place</button></div></div><p class="map-credit">Approximate boundaries: <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a>. Color shows published guides, not eligibility.</p></div>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A practical starting point</p>
+        <h1 id="hero-title">Find out what help may exist near you.</h1>
+        <p class="hero-lede">You don’t need to know the right program to begin. Explore types of help, find official starting points, or open a reviewed local guide.</p>
+        <ul class="trust-list" aria-label="Privacy and quality promises">
+          <li>No account</li>
+          <li>No tracking</li>
+          <li>Official links first</li>
+        </ul>
+      </div>
+
+      <div class="hero-system hero-zip-panel" aria-label="Find possible next steps by ZIP code">
+        <div class="zip-panel-mark" aria-hidden="true">
+          <img src="assets/icon-use-zip.webp" alt="" width="150" height="150">
+        </div>
+        <p class="mini-label light-label">Start near you</p>
+        <h2>Start with your ZIP code</h2>
+        <form class="zip-form zip-form-dark" action="discover.html" method="get" data-zip-form novalidate>
+          <label for="home-zip">Enter your US ZIP code</label>
+          <div class="zip-input-row">
+            <input id="home-zip" name="zip" data-zip-input type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="Example: 31320" aria-describedby="home-zip-note home-zip-error" required>
+            <button class="button button-light" type="submit">Find possible next steps <span aria-hidden="true">→</span></button>
+          </div>
+          <p id="home-zip-note" class="zip-note">US ZIP only. Even without a reviewed guide, you can explore useful search terms and official starting points. Your ZIP stays in the page address; we do not save it.</p>
+          <p id="home-zip-error" class="zip-error" data-zip-error role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+    <div class="shell ssf-home-tools">
+      <a class="ssf-b-tool" href="find-help.html#guide"><img src="assets/dawn-portait.webp" alt="" width="48" height="48"><span><strong>Dawn Assistance</strong><small>Describe your situation in a reviewed local guide. Confirm the selected area first.</small></span><span aria-hidden="true">→</span></a>
+      <details id="home-map" class="ssf-b-disclosure ssf-home-location"><summary><img src="assets/icon-use-zip.webp" alt="" width="44" height="44"><span><strong>Explore by map</strong><small>Find a country, region or place</small></span></summary>
+    <section class="phase3-world" aria-labelledby="home-world-title">
+      <div class="phase3-section-head"><div><h2 id="home-world-title">Explore the world map</h2><p>Select a place, then open it or select it again.</p></div><a href="explore-map.html" class="button button-outline">Open full map</a></div>
+      <div class="phase3-world-grid"><div class="phase3-map-graphic"><p id="home-map-status" role="status">Interactive map needs JavaScript. Use the guide list or search below.</p><a class="geo-skip" href="#home-country-search">Skip map shapes to place search</a><p id="home-map-preview" class="geo-preview"></p><svg id="home-world-svg" viewBox="0 0 900 365" role="group" aria-label="World map; country and territory choices" hidden></svg><div class="geo-details"><p id="home-map-selection" role="status">Choose a place to see its guide coverage.</p><a id="home-map-action" class="button" hidden>Continue to selected place</a><details id="home-map-guides" hidden><summary>View matching reviewed guides</summary><ul id="home-map-guide-list" class="geo-guide-links"></ul></details><div id="home-map-controls" class="geo-controls" hidden><button id="home-map-zoom" type="button">Zoom in</button><button id="home-map-zoom-reset" type="button">Reset zoom</button><button id="home-map-clear" type="button" hidden>Clear selected place</button></div></div><p class="map-credit">Approximate boundaries: <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a>. Color shows published guides, not eligibility.</p></div>
       <div class="phase3-map-sidebar"><h3>Search by place</h3><label for="home-country-search">Country, state, county or guide name</label><input id="home-country-search" type="search" disabled><p id="home-country-status" role="status">Search loads with the map.</p><ul id="home-country-results" class="phase3-place-list"></ul><a href="explore-map.html#map-list-title">All 106 reviewed guides</a><p>Even without a published guide, assistance may exist. <a href="discover.html#topics">Learn what to look for</a>.</p></div></div>
     </section>
-    <div class="location-bar">
-      <div class="shell location-inner">
+      </details>
+      <details id="home-location" class="ssf-b-disclosure ssf-home-location"><summary><img src="assets/icon-reviewed-guide.webp" alt="" width="44" height="44"><span><strong>Choose a local guide</strong><small>Browse reviewed areas worldwide</small></span></summary>
+<div class="location-bar">
+      <div class="location-inner">
         <div class="area-picker" data-area-picker>
           <img class="functional-icon area-picker-icon" src="assets/icon-reviewed-guide.webp" alt="" width="150" height="150" aria-hidden="true">
           <div class="area-picker-main">
             <label for="area-select-home">Choose a local guide</label>
-            <a href="explore-map.html">Explore by map</a>
+
             <div class="area-picker-controls">
               <label class="country-select-shell" title="Choose country">
                 <span class="sr-only">Country</span>
@@ -184,53 +218,71 @@
         <p class="location-context">Select an area, then open its source-checked local guide.</p>
       </div>
     </div>
+      </details>
+    </div>
 
-    <section class="hero shell" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> A starting point for options you may not know exist</p>
-        <h2 id="hero-title">You don’t need to know the right program to start looking for help.</h2>
-        <p class="hero-lede">Single Step Forward shows you the kinds of assistance that may exist for food, dental care, housing, bills, transportation, pet care, health, legal concerns, work, and more—then helps you find a practical place to begin near you.</p>
-        <div class="hero-entry-actions">
-          <a class="button button-outline" href="discover.html#topics">Browse types of help <span class="no-zip-note">— no ZIP needed</span></a>
-          <a class="text-link" href="#home-zip">Use my US ZIP <span aria-hidden="true">→</span></a>
+    <section id="possibilities" class="section shell needs-section" aria-labelledby="needs-title">
+      <div class="section-heading split-heading">
+        <div>
+          <p class="eyebrow"><span></span> Did you know?</p>
+          <h2 id="needs-title">Explore types of help</h2>
         </div>
-        <ul class="trust-list" aria-label="Privacy and quality promises">
-          <li>No account</li>
-          <li>No tracking</li>
-          <li>Official links first</li>
-        </ul>
+        <p>Choose a topic to learn what may exist and where to start. Availability and eligibility vary.</p>
       </div>
 
-      <div class="hero-system hero-zip-panel" aria-label="Find possible next steps by ZIP code">
-        <div class="zip-panel-mark" aria-hidden="true">
-          <img src="assets/icon-use-zip.webp" alt="" width="150" height="150">
+      <div class="needs-grid possibility-grid">
+        <a class="need-card tone-amber" href="discover.html?topic=dental#topics">
+          <img class="category-icon card-icon" src="assets/icon-dental-health.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
+          <h3>Lower-cost dental care</h3>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="need-card tone-sage" href="discover.html?topic=medical-costs#topics">
+          <img class="category-icon card-icon" src="assets/icon-medical-costs.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
+          <h3>Medical-bill guidance</h3>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="need-card tone-sea" href="discover.html?topic=animals#topics">
+          <img class="category-icon card-icon" src="assets/icon-pet-assistance.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
+          <h3>Pet assistance</h3>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="need-card tone-paper" href="discover.html?topic=bills#topics">
+          <img class="category-icon card-icon" src="assets/icon-household-bills.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
+          <h3>Household bills</h3>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="need-card tone-paper" href="discover.html?topic=transportation#topics">
+          <img class="category-icon card-icon" src="assets/icon-transportation.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
+          <h3>Transportation options</h3>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="need-card tone-sea" href="discover.html?topic=legal#topics">
+          <img class="category-icon card-icon" src="assets/icon-legal-consumer.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
+          <h3>Legal and consumer help</h3>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="need-card tone-sage" href="discover.html?topic=food#topics">
+          <img class="category-icon card-icon" src="assets/icon-food.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
+          <h3>Food and essentials</h3>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="need-card tone-amber" href="discover.html?topic=work#topics">
+          <img class="category-icon card-icon" src="assets/icon-work-learning.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
+          <h3>Work and benefits</h3>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+      <details class="ssf-b-disclosure ssf-topic-examples"><summary>Examples of help that may exist</summary><ul><li><strong>Lower-cost dental care:</strong> Community health centers, dental schools, charitable clinics, and sliding-scale providers may offer care.</li><li><strong>Medical-bill guidance:</strong> Financial assistance, patient advocates, billing reviews, charity care, and payment plans may be available.</li><li><strong>Pet assistance:</strong> Some shelters and programs offer pet food, lower-cost care, temporary fostering, or spay and neuter help.</li><li><strong>Household bills:</strong> Community action agencies may help with energy, weatherization, benefits, and emergency expenses.</li><li><strong>Transportation options:</strong> Medical rides, reduced fares, paratransit, senior transportation, or community rides may exist.</li><li><strong>Legal and consumer help:</strong> Legal aid, tenant advocates, ombudsmen, and consumer offices may provide free information or assistance.</li><li><strong>Food and essentials:</strong> Food pantries, community meals, mobile distributions, SNAP, WIC, and senior food programs may help.</li><li><strong>Work and benefits:</strong> Workforce centers, benefits navigators, vocational rehabilitation, tax help, and training may be available.</li></ul></details>
+      <div class="browse-all-cta">
+        <img class="dawn-flavor" src="assets/dawn-full.webp" alt="" width="118" height="150" loading="lazy" decoding="async" aria-hidden="true">
+        <div>
+          <strong>Not sure which topic fits?</strong>
+          <p>Browse every type of help first. Add a ZIP only when you want a prepared local search.</p>
         </div>
-        <p class="mini-label light-label">Start near you</p>
-        <h2>What might be available in your area?</h2>
-        <form class="zip-form zip-form-dark" action="discover.html" method="get" data-zip-form novalidate>
-          <label for="home-zip">Enter your US ZIP code</label>
-          <div class="zip-input-row">
-            <input id="home-zip" name="zip" data-zip-input type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="Example: 31320" aria-describedby="home-zip-note home-zip-error" required>
-            <button class="button button-light" type="submit">Show me possible next steps <span aria-hidden="true">→</span></button>
-          </div>
-          <p id="home-zip-note" class="zip-note">If we have not reviewed your area, you will still receive useful search terms, official starting points, and prepared local searches.</p>
-          <p id="home-zip-error" class="zip-error" data-zip-error role="alert" hidden></p>
-        </form>
+        <a class="button button-outline" href="discover.html#topics">Browse all types of help <span aria-hidden="true">→</span></a>
       </div>
     </section>
-
-    <section class="quick-band" aria-label="Common starting points">
-      <div class="shell quick-links">
-        <span>Explore:</span>
-        <a href="discover.html?topic=dental#topics">Dental care</a>
-        <a href="discover.html?topic=medical-costs#topics">Medical bills</a>
-        <a href="discover.html?topic=bills#topics">Household bills</a>
-        <a href="discover.html?topic=animals#topics">Pet care</a>
-        <a href="discover.html?topic=transportation#topics">Transportation</a>
-        <a href="discover.html?topic=legal#topics">Legal help</a>
-      </div>
-    </section>
-
+    <details class="shell ssf-b-disclosure ssf-home-more"><summary>How Single Step Forward works</summary>
     <section id="about" class="section shell intro-section awareness-section">
       <div>
         <p class="eyebrow"><span></span> The awareness gap</p>
@@ -242,76 +294,6 @@
         <p class="awareness-close"><strong>Single Step Forward helps you learn what to look for before asking you to find it.</strong></p>
       </div>
     </section>
-
-    <section id="possibilities" class="section shell needs-section" aria-labelledby="needs-title">
-      <div class="section-heading split-heading">
-        <div>
-          <p class="eyebrow"><span></span> Did you know?</p>
-          <h2 id="needs-title">Help may have a name you have never heard.</h2>
-        </div>
-        <p>These are possibilities to investigate, not promises that every option exists in every area. Choose one to learn useful terms and prepare a local search.</p>
-      </div>
-
-      <div class="needs-grid possibility-grid">
-        <a class="need-card tone-amber" href="discover.html?topic=dental#topics">
-          <img class="category-icon card-icon" src="assets/icon-dental-health.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
-          <h3>Lower-cost dental care</h3>
-          <p>Community health centers, dental schools, charitable clinics, and sliding-scale providers may offer care.</p>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="need-card tone-sage" href="discover.html?topic=medical-costs#topics">
-          <img class="category-icon card-icon" src="assets/icon-medical-costs.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
-          <h3>Medical-bill guidance</h3>
-          <p>Financial assistance, patient advocates, billing reviews, charity care, and payment plans may be available.</p>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="need-card tone-sea" href="discover.html?topic=animals#topics">
-          <img class="category-icon card-icon" src="assets/icon-pet-assistance.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
-          <h3>Pet assistance</h3>
-          <p>Some shelters and programs offer pet food, lower-cost care, temporary fostering, or spay and neuter help.</p>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="need-card tone-paper" href="discover.html?topic=bills#topics">
-          <img class="category-icon card-icon" src="assets/icon-household-bills.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
-          <h3>Household bills</h3>
-          <p>Community action agencies may help with energy, weatherization, benefits, and emergency expenses.</p>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="need-card tone-paper" href="discover.html?topic=transportation#topics">
-          <img class="category-icon card-icon" src="assets/icon-transportation.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
-          <h3>Transportation options</h3>
-          <p>Medical rides, reduced fares, paratransit, senior transportation, or community rides may exist.</p>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="need-card tone-sea" href="discover.html?topic=legal#topics">
-          <img class="category-icon card-icon" src="assets/icon-legal-consumer.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
-          <h3>Legal and consumer help</h3>
-          <p>Legal aid, tenant advocates, ombudsmen, and consumer offices may provide free information or assistance.</p>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="need-card tone-sage" href="discover.html?topic=food#topics">
-          <img class="category-icon card-icon" src="assets/icon-food.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
-          <h3>Food and essentials</h3>
-          <p>Food pantries, community meals, mobile distributions, SNAP, WIC, and senior food programs may help.</p>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="need-card tone-amber" href="discover.html?topic=work#topics">
-          <img class="category-icon card-icon" src="assets/icon-work-learning.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
-          <h3>Work and benefits</h3>
-          <p>Workforce centers, benefits navigators, vocational rehabilitation, tax help, and training may be available.</p>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-        </a>
-      </div>
-      <div class="browse-all-cta">
-        <img class="dawn-flavor" src="assets/dawn-full.webp" alt="" width="118" height="150" loading="lazy" decoding="async" aria-hidden="true">
-        <div>
-          <strong>Not sure which topic fits?</strong>
-          <p>Browse every type of help first. Add a ZIP only when you want a prepared local search.</p>
-        </div>
-        <a class="button" href="discover.html#topics">Browse all types of help <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
-
     <section class="dawn-section">
       <div class="shell dawn-grid">
         <div class="dawn-art" aria-hidden="true">
@@ -445,7 +427,7 @@
         <article class="standard-card">
           <img class="functional-icon standard-icon" src="assets/icon-safety-support.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
           <h3>Safety before searching</h3>
-          <p>911 and 988 remain visible. Established crisis services come before open-ended web searches for urgent needs.</p>
+          <p>Emergency and crisis guidance stays visible. Numbers in reviewed guides apply to their stated jurisdiction, not necessarily your current location.</p>
         </article>
         <article class="standard-card">
           <img class="functional-icon standard-icon" src="assets/icon-official-source.webp" alt="" width="150" height="150" loading="lazy" decoding="async" aria-hidden="true">
@@ -460,6 +442,8 @@
       </div>
     </section>
 
+    </details>
+    <details class="shell ssf-b-disclosure ssf-home-more"><summary>Share, suggest a correction or learn more</summary>
     <section class="share-band">
       <div class="shell share-band-inner">
         <div>
@@ -539,6 +523,7 @@
         <a href="learn.html#developmental-disabilities">Developmental disabilities</a>
       </nav>
     </section>
+    </details>
   </main>
 
   <aside class="shell coffee-strip" aria-label="Optional project support"><a href="https://ko-fi.com/singlestepforward" target="_blank" rel="noopener noreferrer" aria-label="Buy Dawn a Coffee on Ko-fi (opens in a new tab)" style="display:block;flex:0 0 auto;line-height:0"><img src="assets/support-the-project-small.webp" width="120" height="120" alt=""></a><div><strong>Keep help free and easy to find.</strong><p>If this project has been useful, you can choose to buy Dawn a coffee. Support is optional, and every guide stays free.</p><div class="coffee-actions"><a class="button button-small" href="https://ko-fi.com/singlestepforward" target="_blank" rel="noopener noreferrer" aria-label="Buy Dawn a Coffee on Ko-fi (opens in a new tab)">Buy Dawn a Coffee</a><a href="support-the-project/">More information</a></div></div></aside>

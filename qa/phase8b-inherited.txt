@@ -1,0 +1,37 @@
+Map DOM order, 106 static guide links, list disclosures, home map priority, finder Dawn disclosure/urgent links outside it, private field and aliases passed.
+534 inherited files retained; 180 frozen files identical; 35 inherited files modified.
+404.html
+AGENTS.md
+assets/404.html
+assets/discover.html
+assets/find-help.html
+assets/i18n.js
+assets/index.html
+before-you-call.html
+before-you-travel.html
+discover.html
+docs/ACCEPTANCE_TESTS.md
+docs/ARCHITECTURE.md
+docs/CHANGELOG.md
+docs/DESIGN_SYSTEM.md
+docs/FEATURE_INVENTORY.md
+docs/PROJECT_SPEC.md
+explore-map.html
+find-help/find-help.html
+find-help.html
+index.html
+learn/ai-safety/index.html
+learn/checking-resources/index.html
+learn/cpr/index.html
+learn/family-verification/index.html
+learn/grounding-and-rest/index.html
+learn/index.html
+learn/online-safety/index.html
+learn.html
+privacy-policy/index.html
+scripts/phase4-template.py
+scripts/phase7-http.py
+scripts/validate-data.js
+support/index.html
+support-the-project/index.html
+terms-of-service/index.html

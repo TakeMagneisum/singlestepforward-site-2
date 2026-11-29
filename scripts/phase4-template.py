@@ -43,7 +43,7 @@ for p in sorted(ROOT.rglob('*.html')):
   s=re.sub(r'<!-- SSF P4 INLINE START -->.*?<!-- SSF P4 INLINE END -->','',s,flags=re.S)
   s=re.sub(r'<!-- SSF P4 STYLE START -->.*?<!-- SSF P4 STYLE END -->','',s,flags=re.S)
   # standalone path-safe CSS/JS, no network dependency on guessed base
-  css=(ROOT/'assets/phase4.css').read_text()+extra404+(ROOT/'assets/phase8a.css').read_text()
+  css=(ROOT/'assets/phase4.css').read_text()+extra404+(ROOT/'assets/phase8a.css').read_text()+(ROOT/'assets/phase8b.css').read_text()
   js=(ROOT/'assets/phase4-preferences.js').read_text()
   s=re.sub(re.escape(QUICK_START)+r'.*?'+re.escape(QUICK_END),'',s,flags=re.S)
   dawn=base64.b64encode((ROOT/'assets/dawn-portait.webp').read_bytes()).decode('ascii')
@@ -60,7 +60,7 @@ for p in sorted(ROOT.rglob('*.html')):
   phase82 = rel in {"index.html","explore-map.html","discover.html","find-help.html","assets/find-help.html","find-help/find-help.html"}
   s=re.sub(r'<link rel="stylesheet" href="[^"?]*phase8a2\.css\?v=phase8a2">',"",s)
   extra82=f'<link rel="stylesheet" href="{prefix}phase8a2.css?v=phase8a2">' if phase82 else ""
-  s=s.replace('</head>',f'<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="{prefix}phase4.css"><script src="{prefix}phase4-preferences.js"></script><link rel="stylesheet" href="{prefix}phase8a.css">{extra82}<!-- SSF P4 ASSETS END --></head>',1)
+  s=s.replace('</head>',f'<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="{prefix}phase4.css"><script src="{prefix}phase4-preferences.js"></script><link rel="stylesheet" href="{prefix}phase8a.css">{extra82}<link rel="stylesheet" href="{prefix}phase8b.css?v=phase8b"><!-- SSF P4 ASSETS END --></head>',1)
   s=re.sub(re.escape(QUICK_START)+r'.*?'+re.escape(QUICK_END),'',s,flags=re.S)
   if '<header' in s:
    # Legacy home/discovery retain their original section links, with the same disclosure behavior.

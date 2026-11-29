@@ -90,3 +90,7 @@ Static canonical finder alias generator avoids runtime redirects/fetches and dri
 ## Phase 8A.2 map and disclosure boundary
 
 `assets/phase3-map-ui.js` now navigates only on repeated pointer activation of its current selection, or via the original explicit action. `assets/explore-map.js` resolves the county action from the immutable four-county guide association (one guide → direct route, otherwise county URL), retains all geographic hrefs and list equivalents, and implements the equivalent London selection. `assets/phase8a2.css` is a screen-only compact layout layer loaded after Phase 8A.1 on the four primary pages and two canonical finder aliases. `assets/phase8a2-finder.js` opens the native Dawn disclosure on the old `#guide` deep link or reset; it does not read or persist situation text. The existing location and explanation disclosures are native details/summary. Template and asset validators explicitly account for the two additional finder startup assets. No map geometry, data, preferences keys, classifier, PDF engine or infrastructure changes.
+
+## Phase 8B presentation boundary
+
+`phase8b.css` is a screen-only final layer using existing semantic tokens, included by the display template and inlined for root 404. `phase8b-home.js` reveals existing home anchor destinations inside native disclosures; no new data dependencies, storage, network or history replacement. Home still uses metadata-only coverage, map and picker. `phase7-legacy.py` maintains canonical finder alias parity. No map, search, emergency, print or resource data refactor.

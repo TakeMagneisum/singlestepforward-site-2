@@ -63,3 +63,7 @@ Print/handout: `assets/handout.js`, `assets/sheet-pdf.js`, `assets/sheet-pdf.css
 ## Phase 7 update
 
 `find-help.html` is the full canonical finder; `assets/find-help.html` and `find-help/find-help.html` retain their URLs, generated full equivalent documents by `scripts/phase7-legacy.py`. No redirect. All guide IDs, local link targets, handout/prep dependencies and scoped emergency markup now equivalent at source/HTTP level. Integrated browser acceptance remains open. See PHASE7_ADR.
+
+## Phase 8B
+
+Home task dashboard and progressive disclosure, shared presentation tokens and responsive category cards; legacy routes and 24 styled header contracts preserved. New fragment reveal simulation and static contracts; no full-browser or human verification claim. See PHASE8B_TEST_RESULTS.md.

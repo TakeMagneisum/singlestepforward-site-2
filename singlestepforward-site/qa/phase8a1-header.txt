@@ -1,0 +1,3 @@
+24 styled routes: unique Dawn links, accessible theme cycles, skip targets, 5 preference controls and menu/Calm separation. Root 404 standalone recovery retained.
+Input ZIP parity: all 514 original files retained; 182 frozen baseline/map/data/CI/reference/behavior files byte-identical; 36 original files modified intentionally.
+Static contracts passed; actual computed layout, focus, AT and browser interactions require browser verification.

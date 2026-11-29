@@ -1,0 +1,1 @@
+Phase 8B home disclosure: default closed, direct fragment, nested fragment reveal, click, hashchange, unrelated and malformed fragments passed (simulation).
