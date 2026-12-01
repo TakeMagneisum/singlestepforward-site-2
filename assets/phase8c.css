@@ -53,3 +53,10 @@
  #ssf-card-print .ssf-resource-qr {break-inside:avoid;display:block}
  #ssf-card-print .ssf-resource-qr svg {width:1.5in;height:1.5in;display:block}
 }
+
+/* Phase 8D: long provider/source links and future email fields must not force overflow. */
+@media screen {
+ .resource-card,.resource-card .resource-detail,.ssf-portability,.ssf-resource-qr,.ssf-copy-fallback {min-width:0;overflow-wrap:anywhere}
+ .ssf-resource-qr a,.ssf-card-print-content p {overflow-wrap:anywhere}
+ .ssf-copy-fallback textarea {box-sizing:border-box;max-width:100%}
+}

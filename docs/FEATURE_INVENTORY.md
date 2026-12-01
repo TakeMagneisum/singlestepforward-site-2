@@ -71,3 +71,7 @@ Home task dashboard and progressive disclosure, shared presentation tokens and r
 ## Phase 8C (development candidate)
 
 Implemented: stacked home tools, reviewed-card field and full-card copy, stable resource links, share fallback, locally generated individual QR, individual print preview/direct PDF, source-linked English distress education, digital safety and context-specific Quick Exit. Existing selected-resource sheets and map/discovery behavior remain. Independent human review, browser/AT/mobile acceptance, urgent classifier corrections, multilingual content/audio and instructional graphics remain outstanding.
+
+## Phase 8D
+
+Implemented and offline-validated: offline legacy inventory, state drafts, three-sheet CSV staging with review queues, candidate county-area and shard generation, state geometry candidate builder, age-based maintenance queue, optional future resource email/provenance display and portability. Actual additional public geography, runtime lazy-load migration, independent safety review and release remain pending.

@@ -77,3 +77,7 @@ No canonical changes. `SSF_SEARCH_VOCABULARY` is a category-to-phrase mapping in
 ## Phase 6
 
 No schema change. Existing handout selection session key contains ordered JSON-stringified `[areaId, resourceId]` pairs; canonical scope/source/urgent/summary/next/contact/address/URL and guide reviewed date rendered, no new provider claims. Large print is in-page only, not stored. PDF is a derived public sheet, not a source record; no source date rewrite.
+
+## Phase 8D staged schema (not runtime authority)
+
+See `expansion/README.md` and exact templates. `legacy-<SHA256>` groups full runtime resource payload excluding only listing ID; aliases preserve original guide/resource IDs and guide source dates, and separate arrays preserve order. `svc-...` is a manually assigned stable service ID, reused across research packages. New service fields, county catalog approvals, and explicit county placement evidence are distinct. Stage output keeps original records immutable and emits candidate data with source/date fields, no reviewed coverage claim. Unknowns remain blank; only actual human-approved evidence may stage. No automatic publication.

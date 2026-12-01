@@ -81,3 +81,10 @@ Implemented map-first DOM order on Explore by Map and moved the home map ahead o
 - Add local copy/contact/address/provider URL, whole-card text, stable guide-scoped links, native share, expandable SVG QR and individual print/PDF preview to reviewed cards; no new storage or private inputs exported.
 - Add English source-linked recognition/respond/connect and digital-safety guides with contextual Quick Exit and honest history/privacy warnings; independent review pending.
 - Preserve original data, classifier, geometry, selected-resource printing, CNAME, and workflow configuration. No production release. See PHASE8C_TEST_RESULTS.md and raw logs for exact results, prior CNAME conflict and browser/safety blockers.
+
+## Phase 8D — 2026-12-01
+- Restored saved Phase 8C patch over supplied 8B demo input; did not import production CNAME, static deployment workflow or .gitattributes.
+- Added offline regional/county research workbench: exact inherited record inventory, draft exports, three CSV templates, bulk staging, conflict and evidence review, stable aliases, candidate area/shards and maintenance queue.
+- Added generic offline state county candidate builder, six reusable prompts and Central Florida pilot strategy.
+- Future email copying and per-service/per-scope evidence in cards, sharing and handouts; narrow long-text reflow rules.
+- Preserved all protected data, maps, existing routes, original integrity baselines and demo release safeguards. No live guide expansion or infrastructure changes. See Phase 8D reports for actual checks and blockers.
