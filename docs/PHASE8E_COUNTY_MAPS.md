@@ -1,5 +1,7 @@
 # Phase 8E — US county-map infrastructure (development candidate)
 
+**Superseded status:** Phase 8E.1 completed official data integration. See `PHASE8E1_COMPLETION.md` and `PHASE8E1_TEST_RESULTS.md`. The acquisition-blocked description below records the earlier milestone, not the present state.
+
 ## Status and scope
 
 The current Census 2025 national boundary ZIP could not be acquired in the execution environment: direct download failed DNS resolution and the secondary download tool failed. This package is a partial geographic delivery, not completed nationwide county polygons. Georgia's original 159 county shapes/names and crosswalk remain unchanged. Florida has a current 67-name/GEOID catalog and text-based routes, not a new polygon map. Other states retain their state-level views. No new providers or reviewed coverage claims have been added. No production activation is authorized.

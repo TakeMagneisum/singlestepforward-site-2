@@ -1,0 +1,6 @@
+Homepage simulation: existing world shapes, pointer/focus/click/keyboard selection, direct guide links, no-coverage, zoom/reset, search/diacritics/state/county routes, failure fallbacks; no resource bundle.
+Finder simulation: all 106 existing emergency destinations and US referral scopes; missing/invalid explicit guide does not fall back to another jurisdiction.
+404 simulation: direct/nested/dotted repo and root direct recovery; no path/query in email; Calm View preference persists.
+Static global safety scope, no-JS guide fallback, language/Calm hooks, no-heavy-data checks passed.
+Preference simulation: menu open/Escape/focus restore, Calm View setting and language choice/reload/persistence.
+EXIT 0

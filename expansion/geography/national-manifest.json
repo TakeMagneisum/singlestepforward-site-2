@@ -1,0 +1,1194 @@
+{
+  "elapsed_seconds": 8.283,
+  "fixture": false,
+  "generated": {
+    "AK": {
+      "catalog": "catalogs/AK.json",
+      "geometry": "staged-maps/AK.js",
+      "stats": {
+        "county_count": 30,
+        "precision_digits": 2,
+        "projection": "EPSG:3338",
+        "ring_count": 596,
+        "vertex_count": 121264
+      }
+    },
+    "AL": {
+      "catalog": "catalogs/AL.json",
+      "geometry": "staged-maps/AL.js",
+      "stats": {
+        "county_count": 67,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 73,
+        "vertex_count": 21193
+      }
+    },
+    "AR": {
+      "catalog": "catalogs/AR.json",
+      "geometry": "staged-maps/AR.js",
+      "stats": {
+        "county_count": 75,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 75,
+        "vertex_count": 23601
+      }
+    },
+    "AZ": {
+      "catalog": "catalogs/AZ.json",
+      "geometry": "staged-maps/AZ.js",
+      "stats": {
+        "county_count": 15,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 15,
+        "vertex_count": 10283
+      }
+    },
+    "CA": {
+      "catalog": "catalogs/CA.json",
+      "geometry": "staged-maps/CA.js",
+      "stats": {
+        "county_count": 58,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 74,
+        "vertex_count": 39490
+      }
+    },
+    "CO": {
+      "catalog": "catalogs/CO.json",
+      "geometry": "staged-maps/CO.js",
+      "stats": {
+        "county_count": 64,
+        "precision_digits": 3,
+        "projection": "EPSG:5070",
+        "ring_count": 90,
+        "vertex_count": 19308
+      }
+    },
+    "CT": {
+      "catalog": "catalogs/CT.json",
+      "geometry": "staged-maps/CT.js",
+      "stats": {
+        "county_count": 9,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 19,
+        "vertex_count": 2964
+      }
+    },
+    "DC": {
+      "catalog": "catalogs/DC.json",
+      "geometry": "staged-maps/DC.js",
+      "stats": {
+        "county_count": 1,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 1,
+        "vertex_count": 225
+      }
+    },
+    "DE": {
+      "catalog": "catalogs/DE.json",
+      "geometry": "staged-maps/DE.js",
+      "stats": {
+        "county_count": 3,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 6,
+        "vertex_count": 994
+      }
+    },
+    "FL": {
+      "catalog": "catalogs/FL.json",
+      "geometry": "staged-maps/FL.js",
+      "stats": {
+        "county_count": 67,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 193,
+        "vertex_count": 27513
+      }
+    },
+    "HI": {
+      "catalog": "catalogs/HI.json",
+      "geometry": "staged-maps/HI.js",
+      "stats": {
+        "county_count": 5,
+        "precision_digits": 2,
+        "projection": "+proj=laea +lat_0=21 +lon_0=-157 +datum=WGS84 +units=m +no_defs +type=crs",
+        "ring_count": 28,
+        "vertex_count": 2893
+      }
+    },
+    "IA": {
+      "catalog": "catalogs/IA.json",
+      "geometry": "staged-maps/IA.js",
+      "stats": {
+        "county_count": 99,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 99,
+        "vertex_count": 9623
+      }
+    },
+    "ID": {
+      "catalog": "catalogs/ID.json",
+      "geometry": "staged-maps/ID.js",
+      "stats": {
+        "county_count": 44,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 44,
+        "vertex_count": 21396
+      }
+    },
+    "IL": {
+      "catalog": "catalogs/IL.json",
+      "geometry": "staged-maps/IL.js",
+      "stats": {
+        "county_count": 102,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 102,
+        "vertex_count": 18046
+      }
+    },
+    "IN": {
+      "catalog": "catalogs/IN.json",
+      "geometry": "staged-maps/IN.js",
+      "stats": {
+        "county_count": 92,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 92,
+        "vertex_count": 12644
+      }
+    },
+    "KS": {
+      "catalog": "catalogs/KS.json",
+      "geometry": "staged-maps/KS.js",
+      "stats": {
+        "county_count": 105,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 105,
+        "vertex_count": 9503
+      }
+    },
+    "KY": {
+      "catalog": "catalogs/KY.json",
+      "geometry": "staged-maps/KY.js",
+      "stats": {
+        "county_count": 120,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 121,
+        "vertex_count": 42139
+      }
+    },
+    "LA": {
+      "catalog": "catalogs/LA.json",
+      "geometry": "staged-maps/LA.js",
+      "stats": {
+        "county_count": 64,
+        "precision_digits": 3,
+        "projection": "EPSG:5070",
+        "ring_count": 112,
+        "vertex_count": 30064
+      }
+    },
+    "MA": {
+      "catalog": "catalogs/MA.json",
+      "geometry": "staged-maps/MA.js",
+      "stats": {
+        "county_count": 14,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 47,
+        "vertex_count": 5498
+      }
+    },
+    "MD": {
+      "catalog": "catalogs/MD.json",
+      "geometry": "staged-maps/MD.js",
+      "stats": {
+        "county_count": 24,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 41,
+        "vertex_count": 12806
+      }
+    },
+    "ME": {
+      "catalog": "catalogs/ME.json",
+      "geometry": "staged-maps/ME.js",
+      "stats": {
+        "county_count": 16,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 227,
+        "vertex_count": 11137
+      }
+    },
+    "MI": {
+      "catalog": "catalogs/MI.json",
+      "geometry": "staged-maps/MI.js",
+      "stats": {
+        "county_count": 83,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 193,
+        "vertex_count": 19302
+      }
+    },
+    "MN": {
+      "catalog": "catalogs/MN.json",
+      "geometry": "staged-maps/MN.js",
+      "stats": {
+        "county_count": 87,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 90,
+        "vertex_count": 19336
+      }
+    },
+    "MO": {
+      "catalog": "catalogs/MO.json",
+      "geometry": "staged-maps/MO.js",
+      "stats": {
+        "county_count": 115,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 115,
+        "vertex_count": 20122
+      }
+    },
+    "MS": {
+      "catalog": "catalogs/MS.json",
+      "geometry": "staged-maps/MS.js",
+      "stats": {
+        "county_count": 82,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 89,
+        "vertex_count": 16695
+      }
+    },
+    "MT": {
+      "catalog": "catalogs/MT.json",
+      "geometry": "staged-maps/MT.js",
+      "stats": {
+        "county_count": 56,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 56,
+        "vertex_count": 26934
+      }
+    },
+    "NC": {
+      "catalog": "catalogs/NC.json",
+      "geometry": "staged-maps/NC.js",
+      "stats": {
+        "county_count": 100,
+        "precision_digits": 3,
+        "projection": "EPSG:5070",
+        "ring_count": 113,
+        "vertex_count": 36296
+      }
+    },
+    "ND": {
+      "catalog": "catalogs/ND.json",
+      "geometry": "staged-maps/ND.js",
+      "stats": {
+        "county_count": 53,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 53,
+        "vertex_count": 11845
+      }
+    },
+    "NE": {
+      "catalog": "catalogs/NE.json",
+      "geometry": "staged-maps/NE.js",
+      "stats": {
+        "county_count": 93,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 93,
+        "vertex_count": 10533
+      }
+    },
+    "NH": {
+      "catalog": "catalogs/NH.json",
+      "geometry": "staged-maps/NH.js",
+      "stats": {
+        "county_count": 10,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 13,
+        "vertex_count": 2903
+      }
+    },
+    "NJ": {
+      "catalog": "catalogs/NJ.json",
+      "geometry": "staged-maps/NJ.js",
+      "stats": {
+        "county_count": 21,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 23,
+        "vertex_count": 7955
+      }
+    },
+    "NM": {
+      "catalog": "catalogs/NM.json",
+      "geometry": "staged-maps/NM.js",
+      "stats": {
+        "county_count": 33,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 34,
+        "vertex_count": 6222
+      }
+    },
+    "NV": {
+      "catalog": "catalogs/NV.json",
+      "geometry": "staged-maps/NV.js",
+      "stats": {
+        "county_count": 17,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 17,
+        "vertex_count": 3841
+      }
+    },
+    "NY": {
+      "catalog": "catalogs/NY.json",
+      "geometry": "staged-maps/NY.js",
+      "stats": {
+        "county_count": 62,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 84,
+        "vertex_count": 17933
+      }
+    },
+    "OH": {
+      "catalog": "catalogs/OH.json",
+      "geometry": "staged-maps/OH.js",
+      "stats": {
+        "county_count": 88,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 103,
+        "vertex_count": 11960
+      }
+    },
+    "OK": {
+      "catalog": "catalogs/OK.json",
+      "geometry": "staged-maps/OK.js",
+      "stats": {
+        "county_count": 77,
+        "precision_digits": 3,
+        "projection": "EPSG:5070",
+        "ring_count": 77,
+        "vertex_count": 16177
+      }
+    },
+    "OR": {
+      "catalog": "catalogs/OR.json",
+      "geometry": "staged-maps/OR.js",
+      "stats": {
+        "county_count": 36,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 41,
+        "vertex_count": 15174
+      }
+    },
+    "PA": {
+      "catalog": "catalogs/PA.json",
+      "geometry": "staged-maps/PA.js",
+      "stats": {
+        "county_count": 67,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 68,
+        "vertex_count": 17946
+      }
+    },
+    "RI": {
+      "catalog": "catalogs/RI.json",
+      "geometry": "staged-maps/RI.js",
+      "stats": {
+        "county_count": 5,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 17,
+        "vertex_count": 1522
+      }
+    },
+    "SC": {
+      "catalog": "catalogs/SC.json",
+      "geometry": "staged-maps/SC.js",
+      "stats": {
+        "county_count": 46,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 51,
+        "vertex_count": 23818
+      }
+    },
+    "SD": {
+      "catalog": "catalogs/SD.json",
+      "geometry": "staged-maps/SD.js",
+      "stats": {
+        "county_count": 66,
+        "precision_digits": 3,
+        "projection": "EPSG:5070",
+        "ring_count": 66,
+        "vertex_count": 12253
+      }
+    },
+    "TN": {
+      "catalog": "catalogs/TN.json",
+      "geometry": "staged-maps/TN.js",
+      "stats": {
+        "county_count": 95,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 106,
+        "vertex_count": 30920
+      }
+    },
+    "TX": {
+      "catalog": "catalogs/TX.json",
+      "geometry": "staged-maps/TX.js",
+      "stats": {
+        "county_count": 254,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 299,
+        "vertex_count": 70198
+      }
+    },
+    "UT": {
+      "catalog": "catalogs/UT.json",
+      "geometry": "staged-maps/UT.js",
+      "stats": {
+        "county_count": 29,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 29,
+        "vertex_count": 14728
+      }
+    },
+    "VA": {
+      "catalog": "catalogs/VA.json",
+      "geometry": "staged-maps/VA.js",
+      "stats": {
+        "county_count": 133,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 169,
+        "vertex_count": 43106
+      }
+    },
+    "VT": {
+      "catalog": "catalogs/VT.json",
+      "geometry": "staged-maps/VT.js",
+      "stats": {
+        "county_count": 14,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 14,
+        "vertex_count": 2691
+      }
+    },
+    "WA": {
+      "catalog": "catalogs/WA.json",
+      "geometry": "staged-maps/WA.js",
+      "stats": {
+        "county_count": 39,
+        "precision_digits": 3,
+        "projection": "EPSG:5070",
+        "ring_count": 98,
+        "vertex_count": 20549
+      }
+    },
+    "WI": {
+      "catalog": "catalogs/WI.json",
+      "geometry": "staged-maps/WI.js",
+      "stats": {
+        "county_count": 72,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 103,
+        "vertex_count": 13821
+      }
+    },
+    "WV": {
+      "catalog": "catalogs/WV.json",
+      "geometry": "staged-maps/WV.js",
+      "stats": {
+        "county_count": 55,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 55,
+        "vertex_count": 20461
+      }
+    },
+    "WY": {
+      "catalog": "catalogs/WY.json",
+      "geometry": "staged-maps/WY.js",
+      "stats": {
+        "county_count": 23,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 23,
+        "vertex_count": 4961
+      }
+    }
+  },
+  "release_authorized": false,
+  "requested": [
+    "AK",
+    "AL",
+    "AR",
+    "AS",
+    "AZ",
+    "CA",
+    "CO",
+    "CT",
+    "DC",
+    "DE",
+    "FL",
+    "GA",
+    "GU",
+    "HI",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "MO",
+    "MP",
+    "MS",
+    "MT",
+    "NC",
+    "ND",
+    "NE",
+    "NH",
+    "NJ",
+    "NM",
+    "NV",
+    "NY",
+    "OH",
+    "OK",
+    "OR",
+    "PA",
+    "PR",
+    "RI",
+    "SC",
+    "SD",
+    "TN",
+    "TX",
+    "UT",
+    "VA",
+    "VI",
+    "VT",
+    "WA",
+    "WI",
+    "WV",
+    "WY"
+  ],
+  "schema_version": 1,
+  "source": {
+    "fixture": false,
+    "geometry_policy": "Census generalized cartographic polygons; no independent simplification, no dropped rings. Common state projection, adaptive coordinate quantization with ring/polygon validity checks.",
+    "hash_scope": "Exact supplied national ZIP bytes",
+    "source_acquired": "2026-12-01",
+    "source_crs": "EPSG:4269",
+    "source_crs_wkt": "GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137,298.257222101]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.017453292519943295]]",
+    "source_file": "cb_2025_us_county_500k.zip",
+    "source_license": "U.S. Census Bureau federal geographic data; attribution retained. Check source metadata for any exceptions.",
+    "source_page": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.2025.html",
+    "source_record_count": 3235,
+    "source_scale": "500k",
+    "source_sha256": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+    "source_url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+    "source_vintage": "2025"
+  },
+  "states": [
+    {
+      "bytes": 367517,
+      "count": 67,
+      "detail": "193 rings; 27513 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 129629,
+      "seconds": 0.207,
+      "state_code": "FL",
+      "state_name": "Florida",
+      "status": "candidate"
+    },
+    {
+      "bytes": 966522,
+      "count": 254,
+      "detail": "299 rings; 70198 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 318859,
+      "seconds": 0.459,
+      "state_code": "TX",
+      "state_name": "Texas",
+      "status": "candidate"
+    },
+    {
+      "bytes": 561902,
+      "count": 100,
+      "detail": "113 rings; 36296 vertices; precision 3; unmatched existing county guide IDs: none",
+      "gzip_bytes": 216059,
+      "seconds": 0.272,
+      "state_code": "NC",
+      "state_name": "North Carolina",
+      "status": "candidate"
+    },
+    {
+      "bytes": 523791,
+      "count": 58,
+      "detail": "74 rings; 39490 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 181185,
+      "seconds": 0.248,
+      "state_code": "CA",
+      "state_name": "California",
+      "status": "candidate"
+    },
+    {
+      "bytes": 244618,
+      "count": 102,
+      "detail": "102 rings; 18046 vertices; precision 2; unmatched existing county guide IDs: suburban-cook-county",
+      "gzip_bytes": 88001,
+      "seconds": 0.134,
+      "state_code": "IL",
+      "state_name": "Illinois",
+      "status": "candidate"
+    },
+    {
+      "bytes": 1662290,
+      "count": 30,
+      "detail": "596 rings; 121264 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 466839,
+      "seconds": 0.94,
+      "state_code": "AK",
+      "state_name": "Alaska",
+      "status": "candidate"
+    },
+    {
+      "bytes": 283691,
+      "count": 67,
+      "detail": "73 rings; 21193 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 104076,
+      "seconds": 0.153,
+      "state_code": "AL",
+      "state_name": "Alabama",
+      "status": "candidate"
+    },
+    {
+      "bytes": 319233,
+      "count": 75,
+      "detail": "75 rings; 23601 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 114002,
+      "seconds": 0.164,
+      "state_code": "AR",
+      "state_name": "Arkansas",
+      "status": "candidate"
+    },
+    {
+      "bytes": 13271,
+      "count": 5,
+      "detail": "11 rings; 1000 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 4863,
+      "seconds": 0.162,
+      "state_code": "AS",
+      "state_name": "American Samoa",
+      "status": "territory candidate (offline only)"
+    },
+    {
+      "bytes": 139065,
+      "count": 15,
+      "detail": "15 rings; 10283 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 47447,
+      "seconds": 0.082,
+      "state_code": "AZ",
+      "state_name": "Arizona",
+      "status": "candidate"
+    },
+    {
+      "bytes": 302856,
+      "count": 64,
+      "detail": "90 rings; 19308 vertices; precision 3; unmatched existing county guide IDs: none",
+      "gzip_bytes": 117677,
+      "seconds": 0.143,
+      "state_code": "CO",
+      "state_name": "Colorado",
+      "status": "candidate"
+    },
+    {
+      "bytes": 40595,
+      "count": 9,
+      "detail": "19 rings; 2964 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 14672,
+      "seconds": 0.047,
+      "state_code": "CT",
+      "state_name": "Connecticut",
+      "status": "candidate"
+    },
+    {
+      "bytes": 3151,
+      "count": 1,
+      "detail": "1 rings; 225 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 1623,
+      "seconds": 0.03,
+      "state_code": "DC",
+      "state_name": "District of Columbia",
+      "status": "candidate"
+    },
+    {
+      "bytes": 13475,
+      "count": 3,
+      "detail": "6 rings; 994 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 5144,
+      "seconds": 0.037,
+      "state_code": "DE",
+      "state_name": "Delaware",
+      "status": "candidate"
+    },
+    {
+      "bytes": 0,
+      "count": 159,
+      "detail": "Existing 2024 Georgia assets retained unchanged",
+      "gzip_bytes": 0,
+      "seconds": 0,
+      "state_code": "GA",
+      "state_name": "Georgia",
+      "status": "preserved"
+    },
+    {
+      "bytes": 7787,
+      "count": 1,
+      "detail": "2 rings; 573 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 3679,
+      "seconds": 0.113,
+      "state_code": "GU",
+      "state_name": "Guam",
+      "status": "territory candidate (offline only)"
+    },
+    {
+      "bytes": 39980,
+      "count": 5,
+      "detail": "28 rings; 2893 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 12775,
+      "seconds": 0.092,
+      "state_code": "HI",
+      "state_name": "Hawaii",
+      "status": "candidate"
+    },
+    {
+      "bytes": 130266,
+      "count": 99,
+      "detail": "99 rings; 9623 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 46770,
+      "seconds": 0.084,
+      "state_code": "IA",
+      "state_name": "Iowa",
+      "status": "candidate"
+    },
+    {
+      "bytes": 292200,
+      "count": 44,
+      "detail": "44 rings; 21396 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 103566,
+      "seconds": 0.14,
+      "state_code": "ID",
+      "state_name": "Idaho",
+      "status": "candidate"
+    },
+    {
+      "bytes": 170161,
+      "count": 92,
+      "detail": "92 rings; 12644 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 63906,
+      "seconds": 0.099,
+      "state_code": "IN",
+      "state_name": "Indiana",
+      "status": "candidate"
+    },
+    {
+      "bytes": 129170,
+      "count": 105,
+      "detail": "105 rings; 9503 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 43345,
+      "seconds": 0.087,
+      "state_code": "KS",
+      "state_name": "Kansas",
+      "status": "candidate"
+    },
+    {
+      "bytes": 572976,
+      "count": 120,
+      "detail": "121 rings; 42139 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 203851,
+      "seconds": 0.29,
+      "state_code": "KY",
+      "state_name": "Kentucky",
+      "status": "candidate"
+    },
+    {
+      "bytes": 465724,
+      "count": 64,
+      "detail": "112 rings; 30064 vertices; precision 3; unmatched existing county guide IDs: none",
+      "gzip_bytes": 181390,
+      "seconds": 0.288,
+      "state_code": "LA",
+      "state_name": "Louisiana",
+      "status": "candidate"
+    },
+    {
+      "bytes": 74990,
+      "count": 14,
+      "detail": "47 rings; 5498 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 27049,
+      "seconds": 0.071,
+      "state_code": "MA",
+      "state_name": "Massachusetts",
+      "status": "candidate"
+    },
+    {
+      "bytes": 173219,
+      "count": 24,
+      "detail": "41 rings; 12806 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 63637,
+      "seconds": 0.102,
+      "state_code": "MD",
+      "state_name": "Maryland",
+      "status": "candidate"
+    },
+    {
+      "bytes": 151759,
+      "count": 16,
+      "detail": "227 rings; 11137 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 54923,
+      "seconds": 0.117,
+      "state_code": "ME",
+      "state_name": "Maine",
+      "status": "candidate"
+    },
+    {
+      "bytes": 265332,
+      "count": 83,
+      "detail": "193 rings; 19302 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 95339,
+      "seconds": 0.156,
+      "state_code": "MI",
+      "state_name": "Michigan",
+      "status": "candidate"
+    },
+    {
+      "bytes": 261801,
+      "count": 87,
+      "detail": "90 rings; 19336 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 92056,
+      "seconds": 0.14,
+      "state_code": "MN",
+      "state_name": "Minnesota",
+      "status": "candidate"
+    },
+    {
+      "bytes": 274348,
+      "count": 115,
+      "detail": "115 rings; 20122 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 96972,
+      "seconds": 0.154,
+      "state_code": "MO",
+      "state_name": "Missouri",
+      "status": "candidate"
+    },
+    {
+      "bytes": 16732,
+      "count": 4,
+      "detail": "19 rings; 1303 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 6114,
+      "seconds": 0.123,
+      "state_code": "MP",
+      "state_name": "Northern Mariana Islands",
+      "status": "territory candidate (offline only)"
+    },
+    {
+      "bytes": 225195,
+      "count": 82,
+      "detail": "89 rings; 16695 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 82570,
+      "seconds": 0.123,
+      "state_code": "MS",
+      "state_name": "Mississippi",
+      "status": "candidate"
+    },
+    {
+      "bytes": 363259,
+      "count": 56,
+      "detail": "56 rings; 26934 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 128489,
+      "seconds": 0.176,
+      "state_code": "MT",
+      "state_name": "Montana",
+      "status": "candidate"
+    },
+    {
+      "bytes": 161472,
+      "count": 53,
+      "detail": "53 rings; 11845 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 58064,
+      "seconds": 0.097,
+      "state_code": "ND",
+      "state_name": "North Dakota",
+      "status": "candidate"
+    },
+    {
+      "bytes": 143783,
+      "count": 93,
+      "detail": "93 rings; 10533 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 49512,
+      "seconds": 0.094,
+      "state_code": "NE",
+      "state_name": "Nebraska",
+      "status": "candidate"
+    },
+    {
+      "bytes": 38482,
+      "count": 10,
+      "detail": "13 rings; 2903 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 14535,
+      "seconds": 0.045,
+      "state_code": "NH",
+      "state_name": "New Hampshire",
+      "status": "candidate"
+    },
+    {
+      "bytes": 106915,
+      "count": 21,
+      "detail": "23 rings; 7955 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 38428,
+      "seconds": 0.075,
+      "state_code": "NJ",
+      "state_name": "New Jersey",
+      "status": "candidate"
+    },
+    {
+      "bytes": 84452,
+      "count": 33,
+      "detail": "34 rings; 6222 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 29146,
+      "seconds": 0.066,
+      "state_code": "NM",
+      "state_name": "New Mexico",
+      "status": "candidate"
+    },
+    {
+      "bytes": 51787,
+      "count": 17,
+      "detail": "17 rings; 3841 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 16729,
+      "seconds": 0.054,
+      "state_code": "NV",
+      "state_name": "Nevada",
+      "status": "candidate"
+    },
+    {
+      "bytes": 245308,
+      "count": 62,
+      "detail": "84 rings; 17933 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 86612,
+      "seconds": 0.137,
+      "state_code": "NY",
+      "state_name": "New York",
+      "status": "candidate"
+    },
+    {
+      "bytes": 164027,
+      "count": 88,
+      "detail": "103 rings; 11960 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 61442,
+      "seconds": 0.103,
+      "state_code": "OH",
+      "state_name": "Ohio",
+      "status": "candidate"
+    },
+    {
+      "bytes": 253005,
+      "count": 77,
+      "detail": "77 rings; 16177 vertices; precision 3; unmatched existing county guide IDs: none",
+      "gzip_bytes": 92082,
+      "seconds": 0.15,
+      "state_code": "OK",
+      "state_name": "Oklahoma",
+      "status": "candidate"
+    },
+    {
+      "bytes": 206727,
+      "count": 36,
+      "detail": "41 rings; 15174 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 72170,
+      "seconds": 0.117,
+      "state_code": "OR",
+      "state_name": "Oregon",
+      "status": "candidate"
+    },
+    {
+      "bytes": 245067,
+      "count": 67,
+      "detail": "68 rings; 17946 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 88502,
+      "seconds": 0.131,
+      "state_code": "PA",
+      "state_name": "Pennsylvania",
+      "status": "candidate"
+    },
+    {
+      "bytes": 195918,
+      "count": 78,
+      "detail": "91 rings; 14955 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 73331,
+      "seconds": 0.207,
+      "state_code": "PR",
+      "state_name": "Puerto Rico",
+      "status": "territory candidate (offline only)"
+    },
+    {
+      "bytes": 21001,
+      "count": 5,
+      "detail": "17 rings; 1522 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 8669,
+      "seconds": 0.038,
+      "state_code": "RI",
+      "state_name": "Rhode Island",
+      "status": "candidate"
+    },
+    {
+      "bytes": 322245,
+      "count": 46,
+      "detail": "51 rings; 23818 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 117836,
+      "seconds": 0.153,
+      "state_code": "SC",
+      "state_name": "South Carolina",
+      "status": "candidate"
+    },
+    {
+      "bytes": 192408,
+      "count": 66,
+      "detail": "66 rings; 12253 vertices; precision 3; unmatched existing county guide IDs: none",
+      "gzip_bytes": 71763,
+      "seconds": 0.119,
+      "state_code": "SD",
+      "state_name": "South Dakota",
+      "status": "candidate"
+    },
+    {
+      "bytes": 409905,
+      "count": 95,
+      "detail": "106 rings; 30920 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 145577,
+      "seconds": 0.211,
+      "state_code": "TN",
+      "state_name": "Tennessee",
+      "status": "candidate"
+    },
+    {
+      "bytes": 201850,
+      "count": 29,
+      "detail": "29 rings; 14728 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 69925,
+      "seconds": 0.112,
+      "state_code": "UT",
+      "state_name": "Utah",
+      "status": "candidate"
+    },
+    {
+      "bytes": 588933,
+      "count": 133,
+      "detail": "169 rings; 43106 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 207744,
+      "seconds": 0.282,
+      "state_code": "VA",
+      "state_name": "Virginia",
+      "status": "candidate"
+    },
+    {
+      "bytes": 28330,
+      "count": 3,
+      "detail": "44 rings; 2170 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 11865,
+      "seconds": 0.134,
+      "state_code": "VI",
+      "state_name": "U.S. Virgin Islands",
+      "status": "territory candidate (offline only)"
+    },
+    {
+      "bytes": 36324,
+      "count": 14,
+      "detail": "14 rings; 2691 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 13759,
+      "seconds": 0.043,
+      "state_code": "VT",
+      "state_name": "Vermont",
+      "status": "candidate"
+    },
+    {
+      "bytes": 320256,
+      "count": 39,
+      "detail": "98 rings; 20549 vertices; precision 3; unmatched existing county guide IDs: none",
+      "gzip_bytes": 126528,
+      "seconds": 0.169,
+      "state_code": "WA",
+      "state_name": "Washington",
+      "status": "candidate"
+    },
+    {
+      "bytes": 188585,
+      "count": 72,
+      "detail": "103 rings; 13821 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 69118,
+      "seconds": 0.113,
+      "state_code": "WI",
+      "state_name": "Wisconsin",
+      "status": "candidate"
+    },
+    {
+      "bytes": 279738,
+      "count": 55,
+      "detail": "55 rings; 20461 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 101328,
+      "seconds": 0.138,
+      "state_code": "WV",
+      "state_name": "West Virginia",
+      "status": "candidate"
+    },
+    {
+      "bytes": 67241,
+      "count": 23,
+      "detail": "23 rings; 4961 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 22591,
+      "seconds": 0.058,
+      "state_code": "WY",
+      "state_name": "Wyoming",
+      "status": "candidate"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "counties": {
+    "32001": "Churchill County",
+    "32003": "Clark County",
+    "32005": "Douglas County",
+    "32007": "Elko County",
+    "32009": "Esmeralda County",
+    "32011": "Eureka County",
+    "32013": "Humboldt County",
+    "32015": "Lander County",
+    "32017": "Lincoln County",
+    "32019": "Lyon County",
+    "32021": "Mineral County",
+    "32023": "Nye County",
+    "32027": "Pershing County",
+    "32029": "Storey County",
+    "32031": "Washoe County",
+    "32033": "White Pine County",
+    "32510": "Carson City"
+  },
+  "expected_count": 17,
+  "fixture": false,
+  "geometry": true,
+  "projection": "EPSG:5070",
+  "schema_version": 1,
+  "source_acquired": "2026-12-01",
+  "source_sha256": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+  "source_url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+  "source_vintage": "2025",
+  "state_code": "NV",
+  "state_fips": "32",
+  "state_name": "Nevada"
+}

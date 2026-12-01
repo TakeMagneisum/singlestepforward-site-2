@@ -93,3 +93,8 @@ Implemented map-first DOM order on Explore by Map and moved the home map ahead o
 - Generalized Georgia's county navigation to a compact state metadata index and lazy state-specific geometry. Added Florida 67-name/GEOID text navigation, county-specific discovery and exact Volusia guide association. No new assistance claims.
 - Added national Census shapefile builder, staged review/patch workflow, optional adjacency validation and draft research packages. Official archive acquisition blocked; historical fixture only used for testing, not delivered or activated.
 - Original protected data and release gates remain unchanged. See `PHASE8E_COUNTY_MAPS.md`, `PHASE8E_TEST_RESULTS.md`, and `expansion/geography/state-completion.csv`.
+
+## Phase 8E.1 — nationwide county maps
+- Integrated supplied Census 2025 county boundaries for 49 states plus DC; preserved Georgia 2024 geometry and all existing routes. Installed 50 lazy geometry assets and catalog metadata, nationwide adjacency, source provenance and state inventory.
+- Added explicitly qualified Suburban Cook County guide association; no new verified services. Bumped index/map script cache tokens. Added national offline integrity/HTTP test and rendered map contact sheet.
+- All inherited and focused offline tests pass; actual browser and independent urgent-language release gates remain open. See `PHASE8E1_COMPLETION.md` and `PHASE8E1_TEST_RESULTS.md`.

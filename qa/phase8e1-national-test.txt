@@ -1,0 +1,2 @@
+PASS 50 state/DC assets, 159 protected Georgia areas, 3,144 US/DC unique GEOIDs, all source/hash/path identities; qualified Cook coverage; 3,235 adjacency nodes, 18,958 reciprocal directed relationships.
+PASS all 50 new geometry assets served byte-identically under non-root project path; three entry requests HTTP 200. HTTP is not browser execution.

@@ -1,0 +1,25 @@
+{
+  "counties": {
+    "09110": "Capitol Planning Region",
+    "09120": "Greater Bridgeport Planning Region",
+    "09130": "Lower Connecticut River Valley Planning Region",
+    "09140": "Naugatuck Valley Planning Region",
+    "09150": "Northeastern Connecticut Planning Region",
+    "09160": "Northwest Hills Planning Region",
+    "09170": "South Central Connecticut Planning Region",
+    "09180": "Southeastern Connecticut Planning Region",
+    "09190": "Western Connecticut Planning Region"
+  },
+  "expected_count": 9,
+  "fixture": false,
+  "geometry": true,
+  "projection": "EPSG:5070",
+  "schema_version": 1,
+  "source_acquired": "2026-12-01",
+  "source_sha256": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+  "source_url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+  "source_vintage": "2025",
+  "state_code": "CT",
+  "state_fips": "09",
+  "state_name": "Connecticut"
+}

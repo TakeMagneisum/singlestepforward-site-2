@@ -1,0 +1,7 @@
+106 exact list routes, 33 unique SVG routes, country filters, search, pointer and keyboard handlers, and missing-geometry fallback passed.
+World landing, lazy geometry, Caribbean → Puerto Rico, uncovered country, Back, and map failure fallbacks passed.
+60 US guides across 29 jurisdictions. All 51 state routes, map coverage, search, ZIP fallback, Back/reset, and missing geometry passed.
+Phase 3 regional interaction simulation: state/county pointer and focus, select then continue, guide links, existing ZIP suggestions, Atlanta caveat, clear/reset and geometry failure.
+159 Georgia county routes and shapes, crosswalk, Savannah search, ZIP fallback, Back and missing geometry passed.
+Florida: 67 current county routes, GEOID search, Orange discovery, Volusia guide, cross-state rejection and Back/Forward passed.
+Installed generated map assets verified: 50 (Georgia verified separately).

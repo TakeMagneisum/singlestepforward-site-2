@@ -1,0 +1,56 @@
+FL candidate 67 367517 193 rings; 27513 vertices; precision 2; unmatched existing county guide IDs: none
+TX candidate 254 966522 299 rings; 70198 vertices; precision 2; unmatched existing county guide IDs: none
+NC candidate 100 561902 113 rings; 36296 vertices; precision 3; unmatched existing county guide IDs: none
+CA candidate 58 523791 74 rings; 39490 vertices; precision 2; unmatched existing county guide IDs: none
+IL candidate 102 244618 102 rings; 18046 vertices; precision 2; unmatched existing county guide IDs: suburban-cook-county
+AK candidate 30 1662290 596 rings; 121264 vertices; precision 2; unmatched existing county guide IDs: none
+AL candidate 67 283691 73 rings; 21193 vertices; precision 2; unmatched existing county guide IDs: none
+AR candidate 75 319233 75 rings; 23601 vertices; precision 2; unmatched existing county guide IDs: none
+AS territory candidate (offline only) 5 13271 11 rings; 1000 vertices; precision 2; unmatched existing county guide IDs: none
+AZ candidate 15 139065 15 rings; 10283 vertices; precision 2; unmatched existing county guide IDs: none
+CO candidate 64 302856 90 rings; 19308 vertices; precision 3; unmatched existing county guide IDs: none
+CT candidate 9 40595 19 rings; 2964 vertices; precision 2; unmatched existing county guide IDs: none
+DC candidate 1 3151 1 rings; 225 vertices; precision 2; unmatched existing county guide IDs: none
+DE candidate 3 13475 6 rings; 994 vertices; precision 2; unmatched existing county guide IDs: none
+GU territory candidate (offline only) 1 7787 2 rings; 573 vertices; precision 2; unmatched existing county guide IDs: none
+HI candidate 5 39980 28 rings; 2893 vertices; precision 2; unmatched existing county guide IDs: none
+IA candidate 99 130266 99 rings; 9623 vertices; precision 2; unmatched existing county guide IDs: none
+ID candidate 44 292200 44 rings; 21396 vertices; precision 2; unmatched existing county guide IDs: none
+IN candidate 92 170161 92 rings; 12644 vertices; precision 2; unmatched existing county guide IDs: none
+KS candidate 105 129170 105 rings; 9503 vertices; precision 2; unmatched existing county guide IDs: none
+KY candidate 120 572976 121 rings; 42139 vertices; precision 2; unmatched existing county guide IDs: none
+LA candidate 64 465724 112 rings; 30064 vertices; precision 3; unmatched existing county guide IDs: none
+MA candidate 14 74990 47 rings; 5498 vertices; precision 2; unmatched existing county guide IDs: none
+MD candidate 24 173219 41 rings; 12806 vertices; precision 2; unmatched existing county guide IDs: none
+ME candidate 16 151759 227 rings; 11137 vertices; precision 2; unmatched existing county guide IDs: none
+MI candidate 83 265332 193 rings; 19302 vertices; precision 2; unmatched existing county guide IDs: none
+MN candidate 87 261801 90 rings; 19336 vertices; precision 2; unmatched existing county guide IDs: none
+MO candidate 115 274348 115 rings; 20122 vertices; precision 2; unmatched existing county guide IDs: none
+MP territory candidate (offline only) 4 16732 19 rings; 1303 vertices; precision 2; unmatched existing county guide IDs: none
+MS candidate 82 225195 89 rings; 16695 vertices; precision 2; unmatched existing county guide IDs: none
+MT candidate 56 363259 56 rings; 26934 vertices; precision 2; unmatched existing county guide IDs: none
+ND candidate 53 161472 53 rings; 11845 vertices; precision 2; unmatched existing county guide IDs: none
+NE candidate 93 143783 93 rings; 10533 vertices; precision 2; unmatched existing county guide IDs: none
+NH candidate 10 38482 13 rings; 2903 vertices; precision 2; unmatched existing county guide IDs: none
+NJ candidate 21 106915 23 rings; 7955 vertices; precision 2; unmatched existing county guide IDs: none
+NM candidate 33 84452 34 rings; 6222 vertices; precision 2; unmatched existing county guide IDs: none
+NV candidate 17 51787 17 rings; 3841 vertices; precision 2; unmatched existing county guide IDs: none
+NY candidate 62 245308 84 rings; 17933 vertices; precision 2; unmatched existing county guide IDs: none
+OH candidate 88 164027 103 rings; 11960 vertices; precision 2; unmatched existing county guide IDs: none
+OK candidate 77 253005 77 rings; 16177 vertices; precision 3; unmatched existing county guide IDs: none
+OR candidate 36 206727 41 rings; 15174 vertices; precision 2; unmatched existing county guide IDs: none
+PA candidate 67 245067 68 rings; 17946 vertices; precision 2; unmatched existing county guide IDs: none
+PR territory candidate (offline only) 78 195918 91 rings; 14955 vertices; precision 2; unmatched existing county guide IDs: none
+RI candidate 5 21001 17 rings; 1522 vertices; precision 2; unmatched existing county guide IDs: none
+SC candidate 46 322245 51 rings; 23818 vertices; precision 2; unmatched existing county guide IDs: none
+SD candidate 66 192408 66 rings; 12253 vertices; precision 3; unmatched existing county guide IDs: none
+TN candidate 95 409905 106 rings; 30920 vertices; precision 2; unmatched existing county guide IDs: none
+UT candidate 29 201850 29 rings; 14728 vertices; precision 2; unmatched existing county guide IDs: none
+VA candidate 133 588933 169 rings; 43106 vertices; precision 2; unmatched existing county guide IDs: none
+VI territory candidate (offline only) 3 28330 44 rings; 2170 vertices; precision 2; unmatched existing county guide IDs: none
+VT candidate 14 36324 14 rings; 2691 vertices; precision 2; unmatched existing county guide IDs: none
+WA candidate 39 320256 98 rings; 20549 vertices; precision 3; unmatched existing county guide IDs: none
+WI candidate 72 188585 103 rings; 13821 vertices; precision 2; unmatched existing county guide IDs: none
+WV candidate 55 279738 55 rings; 20461 vertices; precision 2; unmatched existing county guide IDs: none
+WY candidate 23 67241 23 rings; 4961 vertices; precision 2; unmatched existing county guide IDs: none
+50 state/DC candidates; 0 blocked. No website writes.

@@ -189,6 +189,8 @@ def guide_crosswalk(code,names):
         if g.get('country')!='US' or g.get('stateCode')!=code or loc.get('type')!='county':continue
         candidates=[k for k,n in names.items() if n.casefold()==loc['name'].casefold()]
         if len(candidates)==1:matches.setdefault(candidates[0],[]).append(gid)
+        elif code=='IL' and gid=='suburban-cook-county' and names.get('17031')=='Cook County':
+            matches.setdefault('17031',[]).append(gid);notes['17031']='Suburban Cook County guide only; not county-wide coverage.'
         else:unmatched.append(gid)
     return {g:sorted(ids) for g,ids in sorted(matches.items())},notes,unmatched
 

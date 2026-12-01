@@ -102,6 +102,7 @@
     registry[id]?.country === "US" && registry[id]?.stateCode === selectedState
   );
 
+  const countyScopeNote = code => guidesForCounty(code).includes('atlanta') ? 'Atlanta city guide only; not county-wide coverage' : countyMetadata(selectedState)?.guide_notes?.[code] || '';
   const names = new Map(Array.from(country.options).filter(option => option.value)
     .map(option => [option.value, option.textContent]));
   const overview = byId("overview-map");
@@ -192,6 +193,7 @@
       const count = document.createElement("span");
       count.textContent = guideCount(stateCounts.get(code) || 0);
       item.append(link, count);
+      if(countyScopeNote(code)){const note=document.createElement("small");note.textContent=countyScopeNote(code);item.append(note);}
       return item;
     }));
     byId("state-search-empty").hidden = matches.length > 0;
@@ -278,7 +280,7 @@
       shape.setAttribute("fill-rule", "evenodd");
       link.append(title, shape);
       const ids=guidesForCounty(code);
-      const entry=control?.register(link,{label:name,count,parent:states[selectedState]+', United States',href:ids.length===1?route(ids[0]):countyURL(code),actionLabel:ids.length===1?tr('Open local guide','Abrir guía local'):undefined,guides:ids.map(id=>[id,registry[id].label]),note:guidesForCounty(code).includes('atlanta')?'Atlanta city guide only; not county-wide coverage':'County ZIP list not available',onChoose:()=>showPostal(code)});
+      const entry=control?.register(link,{label:name,count,parent:states[selectedState]+', United States',href:ids.length===1?route(ids[0]):countyURL(code),actionLabel:ids.length===1?tr('Open local guide','Abrir guía local'):undefined,guides:ids.map(id=>[id,registry[id].label]),note:countyScopeNote(code)||'County ZIP list not available',onChoose:()=>showPostal(code)});
       if(code===selectedCounty && entry){control.choose(entry);showPostal(code);}
       map.append(link);
     }
@@ -482,6 +484,7 @@
     stateTitle.hidden = !selectedState;
     byId("map-clear-search").hidden = !search.value;
     byId("map-atlanta-scope").hidden = !selectedCountyGuides?.includes("atlanta");
+    byId("map-partial-scope").hidden = !selectedCountyGuides?.includes("suburban-cook-county");
     byId("map-unpublished").hidden = published;
     byId("map-coverage").hidden = !country.value || !published;
     byId("map-discover").hidden = country.value !== "US";

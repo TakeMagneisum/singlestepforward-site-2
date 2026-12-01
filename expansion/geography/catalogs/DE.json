@@ -1,0 +1,19 @@
+{
+  "counties": {
+    "10001": "Kent County",
+    "10003": "New Castle County",
+    "10005": "Sussex County"
+  },
+  "expected_count": 3,
+  "fixture": false,
+  "geometry": true,
+  "projection": "EPSG:5070",
+  "schema_version": 1,
+  "source_acquired": "2026-12-01",
+  "source_sha256": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+  "source_url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+  "source_vintage": "2025",
+  "state_code": "DE",
+  "state_fips": "10",
+  "state_name": "Delaware"
+}

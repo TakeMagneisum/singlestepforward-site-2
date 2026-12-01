@@ -1,0 +1,30 @@
+{
+  "counties": {
+    "50001": "Addison County",
+    "50003": "Bennington County",
+    "50005": "Caledonia County",
+    "50007": "Chittenden County",
+    "50009": "Essex County",
+    "50011": "Franklin County",
+    "50013": "Grand Isle County",
+    "50015": "Lamoille County",
+    "50017": "Orange County",
+    "50019": "Orleans County",
+    "50021": "Rutland County",
+    "50023": "Washington County",
+    "50025": "Windham County",
+    "50027": "Windsor County"
+  },
+  "expected_count": 14,
+  "fixture": false,
+  "geometry": true,
+  "projection": "EPSG:5070",
+  "schema_version": 1,
+  "source_acquired": "2026-12-01",
+  "source_sha256": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+  "source_url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+  "source_vintage": "2025",
+  "state_code": "VT",
+  "state_fips": "50",
+  "state_name": "Vermont"
+}

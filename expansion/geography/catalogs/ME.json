@@ -1,0 +1,32 @@
+{
+  "counties": {
+    "23001": "Androscoggin County",
+    "23003": "Aroostook County",
+    "23005": "Cumberland County",
+    "23007": "Franklin County",
+    "23009": "Hancock County",
+    "23011": "Kennebec County",
+    "23013": "Knox County",
+    "23015": "Lincoln County",
+    "23017": "Oxford County",
+    "23019": "Penobscot County",
+    "23021": "Piscataquis County",
+    "23023": "Sagadahoc County",
+    "23025": "Somerset County",
+    "23027": "Waldo County",
+    "23029": "Washington County",
+    "23031": "York County"
+  },
+  "expected_count": 16,
+  "fixture": false,
+  "geometry": true,
+  "projection": "EPSG:5070",
+  "schema_version": 1,
+  "source_acquired": "2026-12-01",
+  "source_sha256": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+  "source_url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+  "source_vintage": "2025",
+  "state_code": "ME",
+  "state_fips": "23",
+  "state_name": "Maine"
+}

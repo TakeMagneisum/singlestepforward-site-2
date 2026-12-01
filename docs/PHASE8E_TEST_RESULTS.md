@@ -1,5 +1,7 @@
 # Phase 8E test results — 2026-12-01
 
+Historical pre-integration results; see `PHASE8E1_TEST_RESULTS.md` for the completed development candidate.
+
 ## Actual outcomes
 - 201 protected files unchanged; 106 existing editions and 3,487 resource placements preserved, validated by inherited data checks.
 - Inherited Phase 7 regression suite: 7/7 command groups, 43 inherited checks passed. Cache token expectation updated for actual Phase 8E scripts; original baseline verification unchanged. See `qa/phase8e-regression.txt`.

@@ -248,8 +248,11 @@ for(const [state,meta] of Object.entries(metadata)){
  const [w,g]=await run('?country=US&state='+state);
  assert.equal(g('ga-map-graphic').hidden,false,state);assert.equal(g('county-links').children.length,Object.keys(meta.counties).length,state);assert.equal(g('ga-map-svg').children.length,Object.keys(meta.counties).length,state);
  assert.deepEqual(Object.keys(w).filter(k=>k.startsWith('SSFCountyGeometry_')),['SSFCountyGeometry_'+state],state);
+ const first=g('ga-map-svg').children[0];first.handlers.click({preventDefault(){}});assert.equal(first.attrs['aria-pressed'],'true',state);
+ const firstCode=Object.keys(meta.counties)[0];const [,direct]=await run('?country=US&state='+state+'&county='+firstCode);assert.equal(direct('county-links').children.length,Object.keys(meta.counties).length,state);
  const [,fail]=await run('?country=US&state='+state,[asset]);assert.equal(fail('ga-map-graphic').hidden,true,state);assert.equal(fail('county-links').children.length,Object.keys(meta.counties).length,state);
 }
+const [,cook]=await run('?country=US&state=IL&county=17031');assert.equal(cook('map-partial-scope').hidden,false);assert.deepEqual(cook('map-guides').children.map(row=>row.children[0].href),['find-help.html?area=suburban-cook-county']);
 console.log('Installed generated map assets verified: '+Object.values(metadata).filter(m=>m.geometry).length+' (Georgia verified separately).');
 if(process.env.SSF_HISTORICAL_FIXTURE){
  const path=require('node:path');const base=process.env.SSF_HISTORICAL_FIXTURE;

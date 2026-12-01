@@ -87,3 +87,6 @@ Read `expansion/README.md`, `docs/PHASE8D_EXPANSION_READINESS.md`, and `docs/PHA
 
 ## Phase 8E geography constraints
 Use `docs/PHASE8E_COUNTY_MAPS.md` for national Census ZIP acquisition, external staging, state-specific map generation and review. Current candidate: Georgia map preserved; Florida official 2025 names/GEOIDs and text routes only. Never promote historical fixture data or infer verified coverage from geography. Additive `assets/county-index.js` and generated `assets/maps/counties/` are validated separately; preserve the original 201-file baseline and separate production authorization. Florida CSV drafts and adjacency excerpt do not establish provider eligibility. Do not activate a state until official geometry and crosswalks are validated and reviewed.
+
+## Phase 8E.1 nationwide map integration
+Read `docs/PHASE8E1_COMPLETION.md` and `docs/PHASE8E1_TEST_RESULTS.md`. Run `python scripts/phase8e1-national-test.py`, `node scripts/validate-explore-map.cjs` and inherited tests. New state/DC assets are current 2025; Georgia retains protected 2024 shapes. Preserve qualified Cook scope, adjacency/service-area distinction and release blockers. No production authorization.

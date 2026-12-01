@@ -1,0 +1,26 @@
+{
+  "counties": {
+    "33001": "Belknap County",
+    "33003": "Carroll County",
+    "33005": "Cheshire County",
+    "33007": "Coos County",
+    "33009": "Grafton County",
+    "33011": "Hillsborough County",
+    "33013": "Merrimack County",
+    "33015": "Rockingham County",
+    "33017": "Strafford County",
+    "33019": "Sullivan County"
+  },
+  "expected_count": 10,
+  "fixture": false,
+  "geometry": true,
+  "projection": "EPSG:5070",
+  "schema_version": 1,
+  "source_acquired": "2026-12-01",
+  "source_sha256": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+  "source_url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+  "source_vintage": "2025",
+  "state_code": "NH",
+  "state_fips": "33",
+  "state_name": "New Hampshire"
+}

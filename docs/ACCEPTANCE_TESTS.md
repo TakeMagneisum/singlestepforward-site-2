@@ -115,3 +115,6 @@ Run `python scripts/phase8d-test.py`: exact legacy roundtrip, UTF-8/BOM/multilin
 
 ## Phase 8E geography
 Run `python scripts/phase8e-geography-test.py` and `node scripts/validate-explore-map.cjs` in addition to inherited gates. Before activating new polygons, check source vintage/record identity and visually inspect pilot and exception jurisdictions in an actual browser, keyboard/touch alternatives, state-specific loading, missing geometry fallback, direct routes and separation of geography from service eligibility. Current Florida text routes do not satisfy polygon-map acceptance. Historical tests do not satisfy current source acceptance.
+
+## Phase 8E.1
+Run `python scripts/phase8e1-national-test.py` in addition to Phase 8E and inherited tests. All 50 new asset hashes, parent state IDs, 3,144 total US/DC GEOIDs, qualified Cook association, adjacency references and nested-path HTTP asset checks must pass. Preserve all original data hashes. Inspect actual map UI on permitted desktop/mobile browser, including Alaska/Hawaii distant islands, independent cities, Connecticut planning regions, pointer/keyboard, list fallback, history, no-JS and light/dark/Calm. Static contact sheet and simulated DOM are not browser acceptance. No production while open safety and browser gates remain.

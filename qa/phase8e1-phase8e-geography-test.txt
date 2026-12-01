@@ -1,0 +1,4 @@
+PASS Florida catalog hash, 67 county names, Georgia+Florida Phase 8D catalog, exact Volusia crosswalk, 17 scoped adjacency relationships.
+PASS deterministic polygon-with-hole and multipolygon generation; invalid geometry rejected.
+PASS adjacency zero-length/isolation checks, asymmetric rejection, fixture patch rejection, 67 draft research rows with zero fabricated services/placements.
+EXIT 0

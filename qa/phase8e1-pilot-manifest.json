@@ -1,0 +1,138 @@
+{
+  "elapsed_seconds": 1.397,
+  "fixture": false,
+  "generated": {
+    "CA": {
+      "catalog": "catalogs/CA.json",
+      "geometry": "staged-maps/CA.js",
+      "stats": {
+        "county_count": 58,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 74,
+        "vertex_count": 39490
+      }
+    },
+    "FL": {
+      "catalog": "catalogs/FL.json",
+      "geometry": "staged-maps/FL.js",
+      "stats": {
+        "county_count": 67,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 193,
+        "vertex_count": 27513
+      }
+    },
+    "IL": {
+      "catalog": "catalogs/IL.json",
+      "geometry": "staged-maps/IL.js",
+      "stats": {
+        "county_count": 102,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 102,
+        "vertex_count": 18046
+      }
+    },
+    "NC": {
+      "catalog": "catalogs/NC.json",
+      "geometry": "staged-maps/NC.js",
+      "stats": {
+        "county_count": 100,
+        "precision_digits": 3,
+        "projection": "EPSG:5070",
+        "ring_count": 113,
+        "vertex_count": 36296
+      }
+    },
+    "TX": {
+      "catalog": "catalogs/TX.json",
+      "geometry": "staged-maps/TX.js",
+      "stats": {
+        "county_count": 254,
+        "precision_digits": 2,
+        "projection": "EPSG:5070",
+        "ring_count": 299,
+        "vertex_count": 70198
+      }
+    }
+  },
+  "release_authorized": false,
+  "requested": [
+    "CA",
+    "FL",
+    "IL",
+    "NC",
+    "TX"
+  ],
+  "schema_version": 1,
+  "source": {
+    "fixture": false,
+    "geometry_policy": "Census generalized cartographic polygons; no independent simplification, no dropped rings. Common state projection, adaptive coordinate quantization with ring/polygon validity checks.",
+    "hash_scope": "Exact supplied national ZIP bytes",
+    "source_acquired": "2026-12-01",
+    "source_crs": "EPSG:4269",
+    "source_crs_wkt": "GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137,298.257222101]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.017453292519943295]]",
+    "source_file": "cb_2025_us_county_500k.zip",
+    "source_license": "U.S. Census Bureau federal geographic data; attribution retained. Check source metadata for any exceptions.",
+    "source_page": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.2025.html",
+    "source_record_count": 3235,
+    "source_scale": "500k",
+    "source_sha256": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+    "source_url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+    "source_vintage": "2025"
+  },
+  "states": [
+    {
+      "bytes": 367517,
+      "count": 67,
+      "detail": "193 rings; 27513 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 129629,
+      "seconds": 0.219,
+      "state_code": "FL",
+      "state_name": "Florida",
+      "status": "candidate"
+    },
+    {
+      "bytes": 966522,
+      "count": 254,
+      "detail": "299 rings; 70198 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 318859,
+      "seconds": 0.457,
+      "state_code": "TX",
+      "state_name": "Texas",
+      "status": "candidate"
+    },
+    {
+      "bytes": 561902,
+      "count": 100,
+      "detail": "113 rings; 36296 vertices; precision 3; unmatched existing county guide IDs: none",
+      "gzip_bytes": 216059,
+      "seconds": 0.308,
+      "state_code": "NC",
+      "state_name": "North Carolina",
+      "status": "candidate"
+    },
+    {
+      "bytes": 523791,
+      "count": 58,
+      "detail": "74 rings; 39490 vertices; precision 2; unmatched existing county guide IDs: none",
+      "gzip_bytes": 181185,
+      "seconds": 0.266,
+      "state_code": "CA",
+      "state_name": "California",
+      "status": "candidate"
+    },
+    {
+      "bytes": 244618,
+      "count": 102,
+      "detail": "102 rings; 18046 vertices; precision 2; unmatched existing county guide IDs: suburban-cook-county",
+      "gzip_bytes": 88001,
+      "seconds": 0.148,
+      "state_code": "IL",
+      "state_name": "Illinois",
+      "status": "candidate"
+    }
+  ]
+}

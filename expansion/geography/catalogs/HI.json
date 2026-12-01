@@ -1,0 +1,21 @@
+{
+  "counties": {
+    "15001": "Hawaii County",
+    "15003": "Honolulu County",
+    "15005": "Kalawao County",
+    "15007": "Kauai County",
+    "15009": "Maui County"
+  },
+  "expected_count": 5,
+  "fixture": false,
+  "geometry": true,
+  "projection": "+proj=laea +lat_0=21 +lon_0=-157 +datum=WGS84 +units=m +no_defs +type=crs",
+  "schema_version": 1,
+  "source_acquired": "2026-12-01",
+  "source_sha256": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+  "source_url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+  "source_vintage": "2025",
+  "state_code": "HI",
+  "state_fips": "15",
+  "state_name": "Hawaii"
+}

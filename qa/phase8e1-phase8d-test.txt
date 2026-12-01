@@ -1,0 +1,15 @@
+PASS exact roundtrip: 106 original guide metadata records, 3487 resource fields, IDs and order; 2108 exact-content groups.
+Observed shared exact-content group: 988 Suicide & Crisis Lifeline placements: 38
+PASS two county batches, one shared service, two evidence-backed placement records, deterministic repeat, UTF-8/BOM/quotes/multiline.
+PASS CLI previous-stage replay is byte-identical; conflicting update rejected, original data untouched.
+PASS ambiguous duplicate IDs, draft, bad URL, missing geography/evidence and dependent placements quarantined.
+PASS order-independent conflicting same-ID package rejection.
+PASS explicit synthetic adoption of inherited exact record preserves all 3487 historical aliases; no actual service-area approval implied.
+PASS generic staged state geometry/catalog construction (synthetic input, not Florida data).
+PASS staging output path protection.
+BENCH synthetic 100 counties x60 placements, candidate construction 0.011s; approx JSON payload 3,481,401 bytes; offline Python only.
+BENCH synthetic 500 counties x60 placements, candidate construction 0.059s; approx JSON payload 17,407,001 bytes; offline Python only.
+BENCH synthetic 1000 counties x60 placements, candidate construction 0.171s; approx JSON payload 34,814,001 bytes; offline Python only.
+BENCH synthetic 3144 counties x60 placements, candidate construction 1.047s; approx JSON payload 109,395,480 bytes; offline Python only.
+ALL expansion QA passed; no public data writes.
+EXIT 0

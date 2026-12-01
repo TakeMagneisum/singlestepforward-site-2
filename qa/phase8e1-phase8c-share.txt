@@ -1,0 +1,3 @@
+Future field test: email copy and source/service-area evidence dates retained in shared text (synthetic fixture).
+3487 distinct resource deep links and full public field parity; copy fields/card/link, share/cancel/fallback, QR toggle/link, deep-link focus/reset/unknown, native print preview and direct PDF executed, close/focus restored (simulated DOM).
+EXIT 0

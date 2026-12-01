@@ -1,57 +1,57 @@
-state_code,state_name,state_fips,installed_county_identity_count,installed_polygon_count,status,historical_fixture_count_NOT_CURRENT,historical_fixture_status_NOT_CURRENT
-AK,Alaska,02,0,0,Current county dataset not acquired,29,candidate
-AL,Alabama,01,0,0,Current county dataset not acquired,67,candidate
-AR,Arkansas,05,0,0,Current county dataset not acquired,75,candidate
-AS,American Samoa,60,0,0,Separate jurisdiction; no new county-equivalent activation,,not tested
-AZ,Arizona,04,0,0,Current county dataset not acquired,15,candidate
-CA,California,06,0,0,Current county dataset not acquired,58,candidate
-CO,Colorado,08,0,0,Current county dataset not acquired,64,candidate
-CT,Connecticut,09,0,0,Current county dataset not acquired,8,candidate
-DC,District of Columbia,11,0,0,Current county dataset not acquired,1,candidate
-DE,Delaware,10,0,0,Current county dataset not acquired,3,candidate
-FL,Florida,12,67,0,2025 text directory only; polygons blocked,67,candidate
-GA,Georgia,13,159,159,Preserved existing interactive geography (2024),159,preserved
-GU,Guam,66,0,0,Separate jurisdiction; no new county-equivalent activation,,not tested
-HI,Hawaii,15,0,0,Current county dataset not acquired,5,candidate
-IA,Iowa,19,0,0,Current county dataset not acquired,99,candidate
-ID,Idaho,16,0,0,Current county dataset not acquired,44,candidate
-IL,Illinois,17,0,0,Current county dataset not acquired,102,candidate
-IN,Indiana,18,0,0,Current county dataset not acquired,92,candidate
-KS,Kansas,20,0,0,Current county dataset not acquired,105,candidate
-KY,Kentucky,21,0,0,Current county dataset not acquired,120,candidate
-LA,Louisiana,22,0,0,Current county dataset not acquired,64,candidate
-MA,Massachusetts,25,0,0,Current county dataset not acquired,14,candidate
-MD,Maryland,24,0,0,Current county dataset not acquired,24,candidate
-ME,Maine,23,0,0,Current county dataset not acquired,16,candidate
-MI,Michigan,26,0,0,Current county dataset not acquired,83,candidate
-MN,Minnesota,27,0,0,Current county dataset not acquired,87,candidate
-MO,Missouri,29,0,0,Current county dataset not acquired,115,candidate
-MP,Northern Mariana Islands,69,0,0,Separate jurisdiction; no new county-equivalent activation,,not tested
-MS,Mississippi,28,0,0,Current county dataset not acquired,82,candidate
-MT,Montana,30,0,0,Current county dataset not acquired,56,candidate
-NC,North Carolina,37,0,0,Current county dataset not acquired,100,candidate
-ND,North Dakota,38,0,0,Current county dataset not acquired,53,candidate
-NE,Nebraska,31,0,0,Current county dataset not acquired,93,candidate
-NH,New Hampshire,33,0,0,Current county dataset not acquired,10,candidate
-NJ,New Jersey,34,0,0,Current county dataset not acquired,21,candidate
-NM,New Mexico,35,0,0,Current county dataset not acquired,33,candidate
-NV,Nevada,32,0,0,Current county dataset not acquired,17,candidate
-NY,New York,36,0,0,Current county dataset not acquired,62,candidate
-OH,Ohio,39,0,0,Current county dataset not acquired,88,candidate
-OK,Oklahoma,40,0,0,Current county dataset not acquired,77,candidate
-OR,Oregon,41,0,0,Current county dataset not acquired,36,candidate
-PA,Pennsylvania,42,0,0,Current county dataset not acquired,67,candidate
-PR,Puerto Rico,72,0,0,Separate jurisdiction; no new county-equivalent activation,78,territory candidate (offline only)
-RI,Rhode Island,44,0,0,Current county dataset not acquired,5,candidate
-SC,South Carolina,45,0,0,Current county dataset not acquired,46,candidate
-SD,South Dakota,46,0,0,Current county dataset not acquired,66,candidate
-TN,Tennessee,47,0,0,Current county dataset not acquired,95,candidate
-TX,Texas,48,0,0,Current county dataset not acquired,254,candidate
-UT,Utah,49,0,0,Current county dataset not acquired,29,candidate
-VA,Virginia,51,0,0,Current county dataset not acquired,134,candidate
-VI,U.S. Virgin Islands,78,0,0,Separate jurisdiction; no new county-equivalent activation,,not tested
-VT,Vermont,50,0,0,Current county dataset not acquired,14,candidate
-WA,Washington,53,0,0,Current county dataset not acquired,39,candidate
-WI,Wisconsin,55,0,0,Current county dataset not acquired,72,candidate
-WV,West Virginia,54,0,0,Current county dataset not acquired,55,candidate
-WY,Wyoming,56,0,0,Current county dataset not acquired,23,candidate
+state_code,state_name,count,status,bytes,gzip_bytes,detail
+FL,Florida,67,integrated development candidate,367517,129629,193 rings; 27513 vertices; precision 2; unmatched existing county guide IDs: none
+TX,Texas,254,integrated development candidate,966522,318859,299 rings; 70198 vertices; precision 2; unmatched existing county guide IDs: none
+NC,North Carolina,100,integrated development candidate,561902,216059,113 rings; 36296 vertices; precision 3; unmatched existing county guide IDs: none
+CA,California,58,integrated development candidate,523791,181185,74 rings; 39490 vertices; precision 2; unmatched existing county guide IDs: none
+IL,Illinois,102,integrated development candidate,244618,88001,102 rings; 18046 vertices; precision 2; unmatched existing county guide IDs: suburban-cook-county
+AK,Alaska,30,integrated development candidate,1662290,466839,596 rings; 121264 vertices; precision 2; unmatched existing county guide IDs: none
+AL,Alabama,67,integrated development candidate,283691,104076,73 rings; 21193 vertices; precision 2; unmatched existing county guide IDs: none
+AR,Arkansas,75,integrated development candidate,319233,114002,75 rings; 23601 vertices; precision 2; unmatched existing county guide IDs: none
+AS,American Samoa,5,territory candidate (offline only),13271,4863,11 rings; 1000 vertices; precision 2; unmatched existing county guide IDs: none
+AZ,Arizona,15,integrated development candidate,139065,47447,15 rings; 10283 vertices; precision 2; unmatched existing county guide IDs: none
+CO,Colorado,64,integrated development candidate,302856,117677,90 rings; 19308 vertices; precision 3; unmatched existing county guide IDs: none
+CT,Connecticut,9,integrated development candidate,40595,14672,19 rings; 2964 vertices; precision 2; unmatched existing county guide IDs: none
+DC,District of Columbia,1,integrated development candidate,3151,1623,1 rings; 225 vertices; precision 2; unmatched existing county guide IDs: none
+DE,Delaware,3,integrated development candidate,13475,5144,6 rings; 994 vertices; precision 2; unmatched existing county guide IDs: none
+GA,Georgia,159,preserved,0,0,Existing 2024 Georgia assets retained unchanged
+GU,Guam,1,territory candidate (offline only),7787,3679,2 rings; 573 vertices; precision 2; unmatched existing county guide IDs: none
+HI,Hawaii,5,integrated development candidate,39980,12775,28 rings; 2893 vertices; precision 2; unmatched existing county guide IDs: none
+IA,Iowa,99,integrated development candidate,130266,46770,99 rings; 9623 vertices; precision 2; unmatched existing county guide IDs: none
+ID,Idaho,44,integrated development candidate,292200,103566,44 rings; 21396 vertices; precision 2; unmatched existing county guide IDs: none
+IN,Indiana,92,integrated development candidate,170161,63906,92 rings; 12644 vertices; precision 2; unmatched existing county guide IDs: none
+KS,Kansas,105,integrated development candidate,129170,43345,105 rings; 9503 vertices; precision 2; unmatched existing county guide IDs: none
+KY,Kentucky,120,integrated development candidate,572976,203851,121 rings; 42139 vertices; precision 2; unmatched existing county guide IDs: none
+LA,Louisiana,64,integrated development candidate,465724,181390,112 rings; 30064 vertices; precision 3; unmatched existing county guide IDs: none
+MA,Massachusetts,14,integrated development candidate,74990,27049,47 rings; 5498 vertices; precision 2; unmatched existing county guide IDs: none
+MD,Maryland,24,integrated development candidate,173219,63637,41 rings; 12806 vertices; precision 2; unmatched existing county guide IDs: none
+ME,Maine,16,integrated development candidate,151759,54923,227 rings; 11137 vertices; precision 2; unmatched existing county guide IDs: none
+MI,Michigan,83,integrated development candidate,265332,95339,193 rings; 19302 vertices; precision 2; unmatched existing county guide IDs: none
+MN,Minnesota,87,integrated development candidate,261801,92056,90 rings; 19336 vertices; precision 2; unmatched existing county guide IDs: none
+MO,Missouri,115,integrated development candidate,274348,96972,115 rings; 20122 vertices; precision 2; unmatched existing county guide IDs: none
+MP,Northern Mariana Islands,4,territory candidate (offline only),16732,6114,19 rings; 1303 vertices; precision 2; unmatched existing county guide IDs: none
+MS,Mississippi,82,integrated development candidate,225195,82570,89 rings; 16695 vertices; precision 2; unmatched existing county guide IDs: none
+MT,Montana,56,integrated development candidate,363259,128489,56 rings; 26934 vertices; precision 2; unmatched existing county guide IDs: none
+ND,North Dakota,53,integrated development candidate,161472,58064,53 rings; 11845 vertices; precision 2; unmatched existing county guide IDs: none
+NE,Nebraska,93,integrated development candidate,143783,49512,93 rings; 10533 vertices; precision 2; unmatched existing county guide IDs: none
+NH,New Hampshire,10,integrated development candidate,38482,14535,13 rings; 2903 vertices; precision 2; unmatched existing county guide IDs: none
+NJ,New Jersey,21,integrated development candidate,106915,38428,23 rings; 7955 vertices; precision 2; unmatched existing county guide IDs: none
+NM,New Mexico,33,integrated development candidate,84452,29146,34 rings; 6222 vertices; precision 2; unmatched existing county guide IDs: none
+NV,Nevada,17,integrated development candidate,51787,16729,17 rings; 3841 vertices; precision 2; unmatched existing county guide IDs: none
+NY,New York,62,integrated development candidate,245308,86612,84 rings; 17933 vertices; precision 2; unmatched existing county guide IDs: none
+OH,Ohio,88,integrated development candidate,164027,61442,103 rings; 11960 vertices; precision 2; unmatched existing county guide IDs: none
+OK,Oklahoma,77,integrated development candidate,253005,92082,77 rings; 16177 vertices; precision 3; unmatched existing county guide IDs: none
+OR,Oregon,36,integrated development candidate,206727,72170,41 rings; 15174 vertices; precision 2; unmatched existing county guide IDs: none
+PA,Pennsylvania,67,integrated development candidate,245067,88502,68 rings; 17946 vertices; precision 2; unmatched existing county guide IDs: none
+PR,Puerto Rico,78,territory candidate (offline only),195918,73331,91 rings; 14955 vertices; precision 2; unmatched existing county guide IDs: none
+RI,Rhode Island,5,integrated development candidate,21001,8669,17 rings; 1522 vertices; precision 2; unmatched existing county guide IDs: none
+SC,South Carolina,46,integrated development candidate,322245,117836,51 rings; 23818 vertices; precision 2; unmatched existing county guide IDs: none
+SD,South Dakota,66,integrated development candidate,192408,71763,66 rings; 12253 vertices; precision 3; unmatched existing county guide IDs: none
+TN,Tennessee,95,integrated development candidate,409905,145577,106 rings; 30920 vertices; precision 2; unmatched existing county guide IDs: none
+UT,Utah,29,integrated development candidate,201850,69925,29 rings; 14728 vertices; precision 2; unmatched existing county guide IDs: none
+VA,Virginia,133,integrated development candidate,588933,207744,169 rings; 43106 vertices; precision 2; unmatched existing county guide IDs: none
+VI,U.S. Virgin Islands,3,territory candidate (offline only),28330,11865,44 rings; 2170 vertices; precision 2; unmatched existing county guide IDs: none
+VT,Vermont,14,integrated development candidate,36324,13759,14 rings; 2691 vertices; precision 2; unmatched existing county guide IDs: none
+WA,Washington,39,integrated development candidate,320256,126528,98 rings; 20549 vertices; precision 3; unmatched existing county guide IDs: none
+WI,Wisconsin,72,integrated development candidate,188585,69118,103 rings; 13821 vertices; precision 2; unmatched existing county guide IDs: none
+WV,West Virginia,55,integrated development candidate,279738,101328,55 rings; 20461 vertices; precision 2; unmatched existing county guide IDs: none
+WY,Wyoming,23,integrated development candidate,67241,22591,23 rings; 4961 vertices; precision 2; unmatched existing county guide IDs: none

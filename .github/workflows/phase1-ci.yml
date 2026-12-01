@@ -82,3 +82,5 @@ jobs:
           python scripts/phase7-source.py
       # The separately runnable phase7-urgent-review.cjs is a known failed release gate
       # (exit 2), not a regression test to mark green. No deployment workflow is enabled.
+      - name: Phase 8E.1 national geographic integrity
+        run: python scripts/phase8e1-national-test.py

@@ -1,0 +1,31 @@
+{
+  "counties": {
+    "04001": "Apache County",
+    "04003": "Cochise County",
+    "04005": "Coconino County",
+    "04007": "Gila County",
+    "04009": "Graham County",
+    "04011": "Greenlee County",
+    "04012": "La Paz County",
+    "04013": "Maricopa County",
+    "04015": "Mohave County",
+    "04017": "Navajo County",
+    "04019": "Pima County",
+    "04021": "Pinal County",
+    "04023": "Santa Cruz County",
+    "04025": "Yavapai County",
+    "04027": "Yuma County"
+  },
+  "expected_count": 15,
+  "fixture": false,
+  "geometry": true,
+  "projection": "EPSG:5070",
+  "schema_version": 1,
+  "source_acquired": "2026-12-01",
+  "source_sha256": "aa976c00b181939755d0da757f4c7c2dc0103c3b3b4530fb2a91c2bb62fc777c",
+  "source_url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip",
+  "source_vintage": "2025",
+  "state_code": "AZ",
+  "state_fips": "04",
+  "state_name": "Arizona"
+}
