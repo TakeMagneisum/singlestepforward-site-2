@@ -74,3 +74,22 @@ Implemented map-first DOM order on Explore by Map and moved the home map ahead o
 - Added shared screen-only Phase 8B typography/spacing/button/card layer; responsive category grid and more comfortable finder, discovery, map, header and learning-page rhythm. Extended Spanish UI labels. Regenerated styled templates and canonical finder aliases.
 - Added strict home structural and fragment simulation checks; registered exact versioned assets and the new finder asset count. No data, classifier, geometry, PDF engine, baseline or production changes.
 - Full offline regression passed; PDF software render and QR decode passed. Browser/AT, native print, human acceptance and independent urgent-language release gate remain open. See PHASE8B_TEST_RESULTS.md.
+
+## Phase 8C — resource portability and helping others (2026-11-29)
+
+- Permanently stack three homepage navigation panels; add compact learning shortcut.
+- Add local copy/contact/address/provider URL, whole-card text, stable guide-scoped links, native share, expandable SVG QR and individual print/PDF preview to reviewed cards; no new storage or private inputs exported.
+- Add English source-linked recognition/respond/connect and digital-safety guides with contextual Quick Exit and honest history/privacy warnings; independent review pending.
+- Preserve original data, classifier, geometry, selected-resource printing, CNAME, and workflow configuration. No production release. See PHASE8C_TEST_RESULTS.md and raw logs for exact results, prior CNAME conflict and browser/safety blockers.
+
+## Phase 8D — 2026-12-01
+- Restored saved Phase 8C patch over supplied 8B demo input; did not import production CNAME, static deployment workflow or .gitattributes.
+- Added offline regional/county research workbench: exact inherited record inventory, draft exports, three CSV templates, bulk staging, conflict and evidence review, stable aliases, candidate area/shards and maintenance queue.
+- Added generic offline state county candidate builder, six reusable prompts and Central Florida pilot strategy.
+- Future email copying and per-service/per-scope evidence in cards, sharing and handouts; narrow long-text reflow rules.
+- Preserved all protected data, maps, existing routes, original integrity baselines and demo release safeguards. No live guide expansion or infrastructure changes. See Phase 8D reports for actual checks and blockers.
+
+## Phase 8E — 2026-12-01 (partial geographic delivery)
+- Generalized Georgia's county navigation to a compact state metadata index and lazy state-specific geometry. Added Florida 67-name/GEOID text navigation, county-specific discovery and exact Volusia guide association. No new assistance claims.
+- Added national Census shapefile builder, staged review/patch workflow, optional adjacency validation and draft research packages. Official archive acquisition blocked; historical fixture only used for testing, not delivered or activated.
+- Original protected data and release gates remain unchanged. See `PHASE8E_COUNTY_MAPS.md`, `PHASE8E_TEST_RESULTS.md`, and `expansion/geography/state-completion.csv`.

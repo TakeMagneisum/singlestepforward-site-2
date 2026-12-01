@@ -1,0 +1,54 @@
+Historical NOAA/Basemap QA source only, unknown vintage: 3221 records Counter({'48': 254, '13': 159, '51': 134, '21': 120, '29': 115, '20': 105, '17': 102, '37': 100, '19': 99, '47': 95, '31': 93, '18': 92, '39': 88, '27': 87, '26': 83, '28': 82, '72': 78, '40': 77, '05': 75, '55': 72, '01': 67, '12': 67, '42': 67, '46': 66, '08': 64, '22': 64, '36': 62, '06': 58, '30': 56, '54': 55, '38': 53, '45': 46, '16': 44, '53': 39, '41': 36, '35': 33, '02': 29, '49': 29, '24': 24, '56': 23, '34': 21, '32': 17, '23': 16, '04': 15, '25': 14, '50': 14, '33': 10, '09': 8, '15': 5, '44': 5, '10': 3, '11': 1})
+FL candidate 67 354890 91 rings; 23117 vertices; precision 3; unmatched existing county guide IDs: none
+TX candidate 254 818045 287 rings; 59317 vertices; precision 2; unmatched existing county guide IDs: none
+NC candidate 100 403414 104 rings; 29952 vertices; precision 2; unmatched existing county guide IDs: none
+CA candidate 58 568153 72 rings; 37214 vertices; precision 3; unmatched existing county guide IDs: none
+IL candidate 102 237332 102 rings; 17530 vertices; precision 2; unmatched existing county guide IDs: suburban-cook-county
+AK candidate 29 407095 300 rings; 25869 vertices; precision 3; unmatched existing county guide IDs: none
+AL candidate 67 262232 71 rings; 19581 vertices; precision 2; unmatched existing county guide IDs: none
+AR candidate 75 296297 75 rings; 21890 vertices; precision 2; unmatched existing county guide IDs: none
+AZ candidate 15 130423 15 rings; 9631 vertices; precision 2; unmatched existing county guide IDs: none
+CO candidate 64 287333 87 rings; 18311 vertices; precision 3; unmatched existing county guide IDs: none
+CT candidate 8 29081 9 rings; 2132 vertices; precision 2; unmatched existing county guide IDs: none
+DC candidate 1 2003 1 rings; 140 vertices; precision 2; unmatched existing county guide IDs: none
+DE candidate 3 12898 5 rings; 951 vertices; precision 2; unmatched existing county guide IDs: none
+HI candidate 5 30156 28 rings; 2182 vertices; precision 2; unmatched existing county guide IDs: none
+IA candidate 99 143039 99 rings; 9191 vertices; precision 3; unmatched existing county guide IDs: none
+ID candidate 44 244347 44 rings; 17896 vertices; precision 2; unmatched existing county guide IDs: none
+IN candidate 92 155994 92 rings; 11566 vertices; precision 2; unmatched existing county guide IDs: none
+KS candidate 105 140687 105 rings; 9016 vertices; precision 3; unmatched existing county guide IDs: none
+KY candidate 120 510780 121 rings; 37548 vertices; precision 2; unmatched existing county guide IDs: none
+LA candidate 64 399063 76 rings; 25759 vertices; precision 3; unmatched existing county guide IDs: none
+MA candidate 14 76706 24 rings; 5616 vertices; precision 2; unmatched existing county guide IDs: none
+MD candidate 24 139372 31 rings; 10304 vertices; precision 2; unmatched existing county guide IDs: none
+ME candidate 16 118244 57 rings; 8675 vertices; precision 2; unmatched existing county guide IDs: none
+MI candidate 83 219581 119 rings; 15976 vertices; precision 2; unmatched existing county guide IDs: none
+MN candidate 87 230633 87 rings; 16963 vertices; precision 2; unmatched existing county guide IDs: none
+MO candidate 115 263478 115 rings; 19319 vertices; precision 2; unmatched existing county guide IDs: none
+MS candidate 82 215154 86 rings; 15971 vertices; precision 2; unmatched existing county guide IDs: none
+MT candidate 56 323245 56 rings; 23894 vertices; precision 2; unmatched existing county guide IDs: none
+ND candidate 53 138663 53 rings; 10173 vertices; precision 2; unmatched existing county guide IDs: none
+NE candidate 93 135976 93 rings; 9957 vertices; precision 2; unmatched existing county guide IDs: none
+NH candidate 10 34243 11 rings; 2583 vertices; precision 2; unmatched existing county guide IDs: none
+NJ candidate 21 110188 21 rings; 8205 vertices; precision 2; unmatched existing county guide IDs: none
+NM candidate 33 85936 34 rings; 6319 vertices; precision 2; unmatched existing county guide IDs: none
+NV candidate 17 50468 17 rings; 3746 vertices; precision 2; unmatched existing county guide IDs: none
+NY candidate 62 232581 72 rings; 17020 vertices; precision 2; unmatched existing county guide IDs: none
+OH candidate 88 163585 92 rings; 11925 vertices; precision 2; unmatched existing county guide IDs: none
+OK candidate 77 232125 77 rings; 14838 vertices; precision 3; unmatched existing county guide IDs: none
+OR candidate 36 179206 36 rings; 13144 vertices; precision 2; unmatched existing county guide IDs: none
+PA candidate 67 227460 68 rings; 16656 vertices; precision 2; unmatched existing county guide IDs: none
+PR territory candidate (offline only) 78 178698 89 rings; 13615 vertices; precision 2; unmatched existing county guide IDs: none
+RI candidate 5 12905 10 rings; 930 vertices; precision 2; unmatched existing county guide IDs: none
+SC candidate 46 281238 47 rings; 20781 vertices; precision 2; unmatched existing county guide IDs: none
+SD candidate 66 155905 66 rings; 11391 vertices; precision 2; unmatched existing county guide IDs: none
+TN candidate 95 371662 104 rings; 28012 vertices; precision 2; unmatched existing county guide IDs: none
+UT candidate 29 178678 29 rings; 13036 vertices; precision 2; unmatched existing county guide IDs: none
+VA candidate 134 500167 162 rings; 36607 vertices; precision 2; unmatched existing county guide IDs: none
+VT candidate 14 35522 14 rings; 2625 vertices; precision 2; unmatched existing county guide IDs: none
+WA candidate 39 233565 71 rings; 17187 vertices; precision 2; unmatched existing county guide IDs: none
+WI candidate 72 184391 95 rings; 13514 vertices; precision 2; unmatched existing county guide IDs: none
+WV candidate 55 250917 55 rings; 18355 vertices; precision 2; unmatched existing county guide IDs: none
+WY candidate 23 65313 23 rings; 4822 vertices; precision 2; unmatched existing county guide IDs: none
+Historical fixture summary Counter({'candidate': 50, 'preserved': 1, 'territory candidate (offline only)': 1})
+PASS fixture activation rejected: QA or unknown-source bundles cannot produce a website patch

@@ -15,9 +15,10 @@
   <script src="assets/i18n.js?v=phase8b" defer></script>
   <script src="assets/maps/world-overview.js" defer></script>
   <script src="assets/maps/georgia-county-names.js" defer></script>
+  <script src="assets/county-index.js?v=phase8e" defer></script>
   <script src="assets/phase3-postal.js" defer></script>
   <script src="assets/phase3-map-ui.js?v=phase8a2" defer></script>
-  <script src="assets/explore-map.js?v=phase8a2" defer></script>
+  <script src="assets/explore-map.js?v=phase8e" defer></script>
 <link rel="stylesheet" href="assets/phase3.css">
 <!-- SSF P4 ASSETS START --><link rel="stylesheet" href="assets/phase4.css"><script src="assets/phase4-preferences.js"></script><link rel="stylesheet" href="assets/phase8a.css"><link rel="stylesheet" href="assets/phase8a2.css?v=phase8a2"><link rel="stylesheet" href="assets/phase8b.css?v=phase8b"><!-- SSF P4 ASSETS END --></head>
 <body>
@@ -35,7 +36,7 @@
   <main id="main" tabindex="-1" class="shell map-page">
     <div class="ssf-map-toolbar"><h1>Explore by map</h1><p id="map-breadcrumb" aria-label="Current geographic location">World</p><p id="map-back" hidden><a href="explore-map.html">Back to world map</a></p>
     <p id="map-back-us" hidden><a href="explore-map.html?country=US">All US guides</a></p>
-    <p id="map-back-ga" hidden><a href="explore-map.html?country=US&amp;state=GA">All Georgia guides</a></p></div>
+    <p id="map-back-ga" hidden><a id="map-back-state-link" href="explore-map.html?country=US&amp;state=GA">All Georgia guides</a></p></div>
     <p id="geometry-status" role="status" hidden></p><a class="ssf-map-search-jump" id="map-search-jump" href="#map-list-title">Search or browse guides</a>
     <div class="map-layout">
       <section id="overview-map" class="map-panel" hidden aria-labelledby="overview-title">
@@ -74,15 +75,16 @@
         Contains Ordnance Survey data © Crown copyright and database right [2015].</p>
       </section>
       <section id="ga-map" class="map-panel" hidden aria-labelledby="ga-map-title">
-        <h2 id="ga-map-title">Georgia counties</h2>
+        <h2 id="ga-map-title">Counties and equivalents</h2>
         <div id="ga-map-graphic" hidden>
           <p><span class="state-legend-swatch" aria-hidden="true"></span> <span>Gold = published guides. Select a county, then select again or open its guide.</span></p>
-          <a class="geo-skip" href="#map-list-title">Skip map shapes to guide list</a><p id="county-geo-preview" class="geo-preview"></p><svg id="ga-map-svg" role="group" aria-label="Georgia county map"></svg><div class="geo-details"><p id="county-geo-selection" role="status">Choose a place to see its guide coverage.</p><a id="county-geo-action" class="button" hidden>Continue to selected place</a><details id="county-postal" hidden><summary>Existing guide ZIP suggestions</summary><p id="county-postal-text"></p><p>These are guide-level suggestions, not county ZIP lists. Postal delivery areas can cross county boundaries. A verified county crosswalk is not available.</p></details><details id="county-geo-guides" hidden><summary>View matching reviewed guides</summary><ul id="county-geo-guide-list" class="geo-guide-links"></ul></details><div id="county-geo-controls" class="geo-controls" hidden><button id="county-geo-zoom" type="button">Zoom in</button><button id="county-geo-zoom-reset" type="button">Reset zoom</button><button id="county-geo-clear" type="button" hidden>Clear selected place</button></div></div>
-          <p class="map-credit"><a href="https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html">County boundaries from the U.S. Census Bureau, 2024</a></p>
+          <a class="geo-skip" href="#county-search">Skip map shapes to county list</a><p id="county-geo-preview" class="geo-preview"></p><svg id="ga-map-svg" role="group" aria-label="County map"></svg><div class="geo-details"><p id="county-geo-selection" role="status">Choose a place to see its guide coverage.</p><a id="county-geo-action" class="button" hidden>Continue to selected place</a><details id="county-postal" hidden><summary>Existing guide ZIP suggestions</summary><p id="county-postal-text"></p><p>These are guide-level suggestions, not county ZIP lists. Postal delivery areas can cross county boundaries. A verified county crosswalk is not available.</p></details><details id="county-geo-guides" hidden><summary>View matching reviewed guides</summary><ul id="county-geo-guide-list" class="geo-guide-links"></ul></details><div id="county-geo-controls" class="geo-controls" hidden><button id="county-geo-zoom" type="button">Zoom in</button><button id="county-geo-zoom-reset" type="button">Reset zoom</button><button id="county-geo-clear" type="button" hidden>Clear selected place</button></div></div>
+          <p class="map-credit"><a id="county-map-credit" href="https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html">County boundaries from the U.S. Census Bureau, 2024</a></p>
         </div>
-        <details class="ssf-map-list"><summary>Find a Georgia county in the list</summary>
+        <p id="county-catalog-source" hidden class="map-credit"><a id="county-catalog-source-link" href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.2025.html">Census county names and identifiers</a></p>
+        <details class="ssf-map-list" open><summary>Find a county or equivalent in the list</summary>
         <div class="map-filters">
-          <label for="county-search">Find a Georgia county
+          <label for="county-search">Find a county or equivalent
             <input id="county-search" type="search">
           </label>
         </div>
@@ -102,10 +104,11 @@
     </div>
       <section class="map-panel" aria-labelledby="map-list-title">
         <h2 id="map-list-title" tabindex="-1"><span>Local guides</span><span id="map-state-title" hidden></span></h2>
-        <p id="map-status" role="status">All local guides are listed below. Interactive filtering requires JavaScript and the coverage index.</p>
+        <p id="county-unavailable" hidden>County boundaries have not been added for this state yet. State guides and ZIP discovery remain available.</p><p id="map-status" role="status">All local guides are listed below. Interactive filtering requires JavaScript and the coverage index.</p>
         <p id="map-coverage" hidden>Guides cover selected local areas. Each provider lists its own service area.</p>
         <p id="map-atlanta-scope" hidden>The Atlanta guide focuses on the city. Check each provider’s service area.</p>
         <p id="map-unpublished" hidden>No local guides published here yet. Assistance may still exist. Search official municipal or government sites for your place and type of need. <a href="discover.html#topics">Learn useful search terms</a> (prepared US service links are US-specific).</p>
+        <div id="county-discovery" hidden><h3>Explore assistance in <span id="county-discovery-place"></span></h3><p>Geography is not a guarantee of local service coverage. For an unreviewed area, start with prepared search terms and official local services. Confirm eligibility and availability with each provider.</p><p><a id="county-discovery-search" href="discover.html#topics" rel="noreferrer noopener">Search for official local assistance</a> · <a href="discover.html#topics">Assistance categories</a> · <a href="https://www.211.org/">US 211 starting point</a> · <a href="before-you-call.html">Before you call or visit</a></p><details id="county-other-guides" hidden><summary>Other reviewed guides in this state</summary><p>These are other local areas, not verified county coverage. Check each provider's service area.</p><ul id="county-other-guide-list"></ul></details></div>
         <p id="map-discover" hidden><a href="discover.html">Explore help by US ZIP code</a></p>
         <p id="map-empty" hidden>No matching guides. Try another place or reset the filters.</p>
         <ul id="map-guides">

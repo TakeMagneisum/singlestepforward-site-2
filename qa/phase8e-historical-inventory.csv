@@ -1,0 +1,53 @@
+state_code,state_name,count,status,bytes,gzip_bytes,seconds,detail
+FL,Florida,67,candidate,354890,135189,0.199,91 rings; 23117 vertices; precision 3; unmatched existing county guide IDs: none
+TX,Texas,254,candidate,818045,273937,0.394,287 rings; 59317 vertices; precision 2; unmatched existing county guide IDs: none
+NC,North Carolina,100,candidate,403414,144504,0.191,104 rings; 29952 vertices; precision 2; unmatched existing county guide IDs: none
+CA,California,58,candidate,568153,212719,0.258,72 rings; 37214 vertices; precision 3; unmatched existing county guide IDs: none
+IL,Illinois,102,candidate,237332,85189,0.109,102 rings; 17530 vertices; precision 2; unmatched existing county guide IDs: suburban-cook-county
+AK,Alaska,29,candidate,407095,147172,0.201,300 rings; 25869 vertices; precision 3; unmatched existing county guide IDs: none
+AL,Alabama,67,candidate,262232,96453,0.109,71 rings; 19581 vertices; precision 2; unmatched existing county guide IDs: none
+AR,Arkansas,75,candidate,296297,106232,0.124,75 rings; 21890 vertices; precision 2; unmatched existing county guide IDs: none
+AZ,Arizona,15,candidate,130423,45762,0.053,15 rings; 9631 vertices; precision 2; unmatched existing county guide IDs: none
+CO,Colorado,64,candidate,287333,111679,0.151,87 rings; 18311 vertices; precision 3; unmatched existing county guide IDs: none
+CT,Connecticut,8,candidate,29081,10343,0.013,9 rings; 2132 vertices; precision 2; unmatched existing county guide IDs: none
+DC,District of Columbia,1,candidate,2003,1102,0.002,1 rings; 140 vertices; precision 2; unmatched existing county guide IDs: none
+DE,Delaware,3,candidate,12898,4931,0.012,5 rings; 951 vertices; precision 2; unmatched existing county guide IDs: none
+GA,Georgia,159,preserved,0,0,0,Existing 2024 Georgia assets retained unchanged
+HI,Hawaii,5,candidate,30156,9721,0.15,28 rings; 2182 vertices; precision 2; unmatched existing county guide IDs: none
+IA,Iowa,99,candidate,143039,54407,0.113,99 rings; 9191 vertices; precision 3; unmatched existing county guide IDs: none
+ID,Idaho,44,candidate,244347,87989,0.101,44 rings; 17896 vertices; precision 2; unmatched existing county guide IDs: none
+IN,Indiana,92,candidate,155994,58097,0.11,92 rings; 11566 vertices; precision 2; unmatched existing county guide IDs: none
+KS,Kansas,105,candidate,140687,50402,0.078,105 rings; 9016 vertices; precision 3; unmatched existing county guide IDs: none
+KY,Kentucky,120,candidate,510780,183194,0.208,121 rings; 37548 vertices; precision 2; unmatched existing county guide IDs: none
+LA,Louisiana,64,candidate,399063,155699,0.219,76 rings; 25759 vertices; precision 3; unmatched existing county guide IDs: none
+MA,Massachusetts,14,candidate,76706,26995,0.037,24 rings; 5616 vertices; precision 2; unmatched existing county guide IDs: none
+MD,Maryland,24,candidate,139372,49938,0.054,31 rings; 10304 vertices; precision 2; unmatched existing county guide IDs: none
+ME,Maine,16,candidate,118244,42559,0.049,57 rings; 8675 vertices; precision 2; unmatched existing county guide IDs: none
+MI,Michigan,83,candidate,219581,77893,0.087,119 rings; 15976 vertices; precision 2; unmatched existing county guide IDs: none
+MN,Minnesota,87,candidate,230633,81519,0.11,87 rings; 16963 vertices; precision 2; unmatched existing county guide IDs: none
+MO,Missouri,115,candidate,263478,92971,0.154,115 rings; 19319 vertices; precision 2; unmatched existing county guide IDs: none
+MS,Mississippi,82,candidate,215154,78856,0.098,86 rings; 15971 vertices; precision 2; unmatched existing county guide IDs: none
+MT,Montana,56,candidate,323245,115105,0.143,56 rings; 23894 vertices; precision 2; unmatched existing county guide IDs: none
+ND,North Dakota,53,candidate,138663,50655,0.084,53 rings; 10173 vertices; precision 2; unmatched existing county guide IDs: none
+NE,Nebraska,93,candidate,135976,46808,0.097,93 rings; 9957 vertices; precision 2; unmatched existing county guide IDs: none
+NH,New Hampshire,10,candidate,34243,12948,0.024,11 rings; 2583 vertices; precision 2; unmatched existing county guide IDs: none
+NJ,New Jersey,21,candidate,110188,39101,0.055,21 rings; 8205 vertices; precision 2; unmatched existing county guide IDs: none
+NM,New Mexico,33,candidate,85936,29845,0.044,34 rings; 6319 vertices; precision 2; unmatched existing county guide IDs: none
+NV,Nevada,17,candidate,50468,16528,0.023,17 rings; 3746 vertices; precision 2; unmatched existing county guide IDs: none
+NY,New York,62,candidate,232581,81986,0.17,72 rings; 17020 vertices; precision 2; unmatched existing county guide IDs: none
+OH,Ohio,88,candidate,163585,60655,0.076,92 rings; 11925 vertices; precision 2; unmatched existing county guide IDs: none
+OK,Oklahoma,77,candidate,232125,84707,0.119,77 rings; 14838 vertices; precision 3; unmatched existing county guide IDs: none
+OR,Oregon,36,candidate,179206,62643,0.088,36 rings; 13144 vertices; precision 2; unmatched existing county guide IDs: none
+PA,Pennsylvania,67,candidate,227460,81088,0.093,68 rings; 16656 vertices; precision 2; unmatched existing county guide IDs: none
+PR,Puerto Rico,78,territory candidate (offline only),178698,66266,0.174,89 rings; 13615 vertices; precision 2; unmatched existing county guide IDs: none
+RI,Rhode Island,5,candidate,12905,5289,0.008,10 rings; 930 vertices; precision 2; unmatched existing county guide IDs: none
+SC,South Carolina,46,candidate,281238,103544,0.11,47 rings; 20781 vertices; precision 2; unmatched existing county guide IDs: none
+SD,South Dakota,66,candidate,155905,54169,0.069,66 rings; 11391 vertices; precision 2; unmatched existing county guide IDs: none
+TN,Tennessee,95,candidate,371662,132246,0.162,104 rings; 28012 vertices; precision 2; unmatched existing county guide IDs: none
+UT,Utah,29,candidate,178678,62401,0.073,29 rings; 13036 vertices; precision 2; unmatched existing county guide IDs: none
+VA,Virginia,134,candidate,500167,177559,0.255,162 rings; 36607 vertices; precision 2; unmatched existing county guide IDs: none
+VT,Vermont,14,candidate,35522,13370,0.026,14 rings; 2625 vertices; precision 2; unmatched existing county guide IDs: none
+WA,Washington,39,candidate,233565,86421,0.142,71 rings; 17187 vertices; precision 2; unmatched existing county guide IDs: none
+WI,Wisconsin,72,candidate,184391,67082,0.08,95 rings; 13514 vertices; precision 2; unmatched existing county guide IDs: none
+WV,West Virginia,55,candidate,250917,90637,0.102,55 rings; 18355 vertices; precision 2; unmatched existing county guide IDs: none
+WY,Wyoming,23,candidate,65313,22439,0.029,23 rings; 4822 vertices; precision 2; unmatched existing county guide IDs: none

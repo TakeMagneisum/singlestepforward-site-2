@@ -104,3 +104,14 @@ Run `python scripts/phase7-run.py`, `python scripts/phase8a1-header.py` (without
 ## Phase 8B checks
 
 Run Phase 7 regression plus `python scripts/phase8b-static.py [input ZIP]`, `node scripts/phase8b-home.cjs`, `python scripts/phase8a2-static.py`, `python scripts/phase8a1-header.py` and `node scripts/phase8a2-finder.cjs`. On authorized real browsers verify independent home map/picker and direct old anchors, no horizontal overflow, readable tiles at all requested sizes and text preferences, correct no-JS alternatives, Dawn link and selected guide jurisdiction, light/dark/Calm, keyboard and assistive technology. Compare native print and PDF. Measure task completion rather than screenshot density. The independent urgent-language gate remains blocking. See Phase 8B report for actual versus pending evidence.
+
+## Phase 8C
+
+Run `node scripts/phase8c-share.cjs <scratch-dir>`, `python scripts/phase8c-render.py <scratch-dir>` (optional renderer), `node scripts/phase8c-safety.cjs`, `python scripts/phase8c-static.py` plus existing regression gates. Verify manually with actual browser/device: stacked home disclosure, exact field copy, permission denial and native share cancellation, linked card focus and QR scanning, isolated single-card printing/direct PDF, unchanged multi-resource sheet, and Quick Exit limitations. Maintain no new storage and no visitor text in share URLs. Independently review safeguarding/medical content and retain the five open urgent-language cases. Demo-only CNAME guard remains in effect; run demo QA in an isolated copy, not by modifying the user's domain association.
+
+## Phase 8D
+
+Run `python scripts/phase8d-test.py`: exact legacy roundtrip, UTF-8/BOM/multiline, parallel package merge, duplicate/conflict quarantine, repeat import and prior-stage replay, explicit legacy adoption, county evidence/geometry checks, staging path protection and synthetic scaling. Run Phase 7 offline suite, 8A/B checks and 8C sharing/safety/render checks. Test optional email/provenance fields in future resource card; verify existing copied/printed fields and QR links remain unchanged. Candidate records must never enter active registries automatically. Verify actual source/service-area claims independently; keep original baseline and safety gate. Actual map activation and per-guide runtime sharding require separate migration QA, not implied by staged output.
+
+## Phase 8E geography
+Run `python scripts/phase8e-geography-test.py` and `node scripts/validate-explore-map.cjs` in addition to inherited gates. Before activating new polygons, check source vintage/record identity and visually inspect pilot and exception jurisdictions in an actual browser, keyboard/touch alternatives, state-specific loading, missing geometry fallback, direct routes and separation of geography from service eligibility. Current Florida text routes do not satisfy polygon-map acceptance. Historical tests do not satisfy current source acceptance.

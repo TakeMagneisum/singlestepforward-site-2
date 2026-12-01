@@ -105,6 +105,10 @@
     const phone = resource.phoneDisplay || resource.phone;
     if (phone) details.append(element("p", "Contact: " + phone));
     if (resource.address) details.append(element("p", "Location: " + resource.address));
+    if (resource.email) details.append(element("p", "Email: " + resource.email));
+    for (const [label, value] of [["Service source", resource.sourceUrl], ["Service source checked", resource.sourceCheckedOn], ["Service-area source", resource.serviceAreaSource], ["Service-area source checked", resource.serviceAreaCheckedOn]]) {
+      if (value) details.append(element("p", label + ": " + value));
+    }
     const link = element("a", resource.url);
     link.href = resource.url;
     link.rel = "noreferrer noopener";

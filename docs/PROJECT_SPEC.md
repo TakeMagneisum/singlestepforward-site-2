@@ -61,3 +61,10 @@ This intentionally supersedes the Phase 3 explicit-action-only map activation ru
 ## Phase 8B implementation
 
 Canonical home uses a short intro, single ZIP entry, compact Dawn link, independent map/guide disclosures and visible topic grid; longer educational/share/feedback content is optional. Shared screen design tokens refine 24 styled routes. Finder/map/discovery behavior remains Phase 8A.2; no change to protected data or urgency. See DESIGN_SYSTEM.md and PHASE8B_TEST_RESULTS.md. Browser and human acceptance remain mandatory; this is a demonstration candidate.
+
+## Phase 8D boundary
+
+Research and publication are separate. Stage regional services and independently evidenced county placements outside website, reuse stable IDs and preserve original public aliases. Existing guide data and map geometry stay immutable. Candidate data cannot be assumed reviewed/public; new geographic publication requires approved additive baseline and routing migration plus safety/accessibility acceptance.
+
+## Phase 8E geographic expansion
+Separate geographic catalog/shape availability from reviewed guide and provider eligibility. Generate county equivalents from authoritative Census data and load only state-specific geometry; preserve state, county and existing guide routes. Stage all new data offline and retain source provenance. No new polygon activation in the current candidate because the national archive was unavailable. See `PHASE8E_COUNTY_MAPS.md` for the acquisition and acceptance workflow.

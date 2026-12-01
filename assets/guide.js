@@ -185,6 +185,11 @@
       line.append(makeElement("strong", "", "Location: "), document.createTextNode(resource.address));
       contact.append(line);
     }
+    if (resource.email) {
+      const line = makeElement("p");
+      line.append(makeElement("strong", "", "Email: "), document.createTextNode(resource.email));
+      contact.append(line);
+    }
     const actions = makeElement("div", "resource-actions");
     // If the stored dial string is explicitly the text number, show sourced contact text,
     // not a voice call button. Do not derive a different dialing target from display text.
@@ -202,6 +207,10 @@
     disclosure.setAttribute("aria-label", "More details and preparation: " + resource.title);
     details.append(disclosure);
     const checked = makeElement("p", "resource-check", "Guide source checked " + (area.reviewed || "date not supplied") + " · Confirm current hours, requirements, and availability.");
+    if (resource.sourceCheckedOn) details.append(makeElement("p", "resource-check", "Service source checked: " + resource.sourceCheckedOn));
+    if (resource.sourceUrl) details.append(makeLink("Service source ↗", resource.sourceUrl, "", true));
+    if (resource.serviceAreaCheckedOn) details.append(makeElement("p", "resource-check", "Service-area source checked: " + resource.serviceAreaCheckedOn));
+    if (resource.serviceAreaSource) details.append(makeLink("Service-area source ↗", resource.serviceAreaSource, "", true));
     if (resource.publicIntakeSource && resource.address) {
       const directions = new URL("https://www.google.com/maps/dir/");
       directions.search = new URLSearchParams({ api: "1", destination: resource.address, travelmode: "transit" });
@@ -218,6 +227,7 @@
     card.append(summary, next, contact, actions, checked, details);
     card.append(makeElement("p", "phase6-print-url", "Website: " + resource.url));
     if (window.SSFHandout) card.append(window.SSFHandout.choice(area, resource));
+    if (window.SSFResourceShare) window.SSFResourceShare.attach(card, area, resource);
     currentCards.push({resource, details, disclosure});
     return card;
   }
@@ -534,4 +544,9 @@
   const initialCategory = Object.hasOwn(categoryAliases, requested) ? categoryAliases[requested] : requested;
   if (Object.hasOwn(categoryLabels, initialCategory) && initialCategory !== "all") activeCategories.add(initialCategory);
   browse(false);
+  if (window.SSFResourceShare) {
+    const openLink = () => window.SSFResourceShare.openTarget(grid, resources, () => { activeCategories.clear(); browse(false); });
+    openLink();
+    window.addEventListener("hashchange", openLink);
+  }
 })();

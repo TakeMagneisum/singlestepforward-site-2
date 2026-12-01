@@ -94,3 +94,14 @@ Static canonical finder alias generator avoids runtime redirects/fetches and dri
 ## Phase 8B presentation boundary
 
 `phase8b.css` is a screen-only final layer using existing semantic tokens, included by the display template and inlined for root 404. `phase8b-home.js` reveals existing home anchor destinations inside native disclosures; no new data dependencies, storage, network or history replacement. Home still uses metadata-only coverage, map and picker. `phase7-legacy.py` maintains canonical finder alias parity. No map, search, emergency, print or resource data refactor.
+
+## Phase 8C portability and education
+
+`assets/phase8c-share.js` is an optional finder module loaded before `guide.js` and attaches controls to sourced records only. Stable link contract uses existing area and resource IDs, script-relative root, and a resource hash; rendering resets filters only if a valid linked resource is absent from current cards. Existing `SSFHandout` selection remains independent. Single-card print preview lives outside the directory DOM and reuses `buildSheetPDF` and the local QR/font/PDF assets on explicit activation. Object URLs are revoked on preview close or pagehide; no new storage. `phase8c.css` owns stacking and new UI; `phase8c-safety.js` owns the new sensitive-page Quick Exit, not privacy guarantees. Two new static Learn pages require no JS for content and link to specialist sources. Existing demo guards remain active; user-supplied CNAME is preserved and conflicts with demo-only checks. See PHASE8C_TEST_RESULTS.md.
+
+## Phase 8D — offline expansion boundary
+
+`expansion/README.md` defines three UTF-8 CSV sheets and explicit publication gate. `scripts/expansion.py` extracts immutable runtime content via `scripts/phase8d-export.cjs`, groups exact payloads and preserves legacy placement IDs, date provenance and ordering, stages approved research with explicit source and county-scope evidence, and emits candidate data and per-county shards outside the site. No public runtime dependency on staging. New optional email and evidence links/dates are propagated by `guide.js`, `phase8c-share.js` and `handout.js`. See `docs/PHASE8D_EXPANSION_READINESS.md` for future baseline extension and lazy loading requirements.
+
+## Phase 8E additive geography
+The state county metadata lives in `assets/county-index.js`; the generalized map engine loads `assets/maps/counties/{STATE}.js` only on the relevant state view. Legacy GA remains separate and immutable. A missing geometry file is not lack of service coverage. Official-source generation and candidate patching are offline operations outside the repo. See `PHASE8E_COUNTY_MAPS.md`.

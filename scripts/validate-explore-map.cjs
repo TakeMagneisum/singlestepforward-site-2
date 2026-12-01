@@ -9,7 +9,7 @@ process.chdir(require('node:path').resolve(__dirname, '..'));
 const html=fs.readFileSync('explore-map.html','utf8');
 const files=[...html.matchAll(/<script src="([^"?]+)/g)].map(m=>m[1]);
 assert(!/\b(?:src|href)="https?:[^"]+"/.test(html.replace(/<a [^>]+>/g,'')));
-const run = async (query, missing = []) => {
+const run = async (query, missing = [], overrides = {}) => {
  const nodes = {}, get = id => nodes[id] ??= new Node();
  const country = get('map-country');
  country.options = [...html.match(/<select\b[^>]*id="map-country"[^>]*>([\s\S]*?)<\/select>/)[1].matchAll(/<option value="([^"]*)">([^<]*)<\/option>/g)]
@@ -28,7 +28,7 @@ const run = async (query, missing = []) => {
  const window = {addEventListener: document.addEventListener, location:{assign(href){location.assigned=href;}}};
  const history = {pushState(_, __, url) { location.search = new URL(url, 'file:///explore-map.html').search; }};
  const ctx = vm.createContext({window, document, location, history, URLSearchParams});
- const load = file => vm.runInContext(fs.readFileSync(file, 'utf8'), ctx, {filename:file});
+ const load = file => vm.runInContext((overrides[file] ?? fs.readFileSync(file, 'utf8')), ctx, {filename:file});
  for (const file of files) if (!/calm|i18n|phase4-preferences/.test(file) && !missing.includes(file)) load(file);
  events.DOMContentLoaded?.();
  await Promise.resolve();
@@ -228,4 +228,39 @@ const [,missingGeometry]=await run('?country=US',['assets/maps/us-state-boundari
 console.log('Phase 3 regional interaction simulation: state/county pointer and focus, select then continue, guide links, existing ZIP suggestions, Atlanta caveat, clear/reset and geometry failure.');
 
 console.log('159 Georgia county routes and shapes, crosswalk, Savannah search, ZIP fallback, Back and missing geometry passed.');
+const [flw, fl, flLocation, flEvents] = await run('?country=US&state=FL');
+assert.equal(fl('county-links').children.length,67);
+if(flw.SSFCountyIndex.states.FL.geometry){assert.equal(fl('ga-map-graphic').hidden,false);assert.equal(fl('ga-map-svg').children.length,67);}else{assert.equal(fl('ga-map-graphic').hidden,true);assert.equal(flw.SSFCountyGeometry_FL,undefined);}
+for (const row of fl('county-links').children) { const u=new URL(row.children[0].href,'file:///explore-map.html');assert.equal(u.searchParams.get('state'),'FL');assert.match(u.searchParams.get('county'),/^12\d{3}$/); }
+fl('county-search').value='12095';fl('county-search').handlers.input();assert.equal(fl('county-links').children.length,1);
+assert.match(fl('county-links').children[0].children[0].href,/county=12095$/);
+const [,orange]=await run('?country=US&state=FL&county=12095');assert.equal(orange('map-guides').children.length,0);assert.equal(orange('county-discovery').hidden,false);assert.match(orange('county-discovery-place').textContent,/Orange.*Florida/);assert.match(orange('county-discovery-search').href,/google.com\/search/);
+const [,volusia]=await run('?country=US&state=FL&county=12127');assert.deepEqual(volusia('map-guides').children.map(row=>row.children[0].href),['find-help.html?area=volusia']);
+const [,invalidFL]=await run('?country=US&state=FL&county=13051');assert.equal(invalidFL('county-discovery').hidden,true);
+flLocation.search='?country=US';flEvents.popstate();assert.equal(fl('ga-map').hidden,true);
+flLocation.search='?country=US&state=FL';flEvents.popstate();assert.equal(fl('county-links').children.length,67);
+console.log('Florida: 67 current county routes, GEOID search, Orange discovery, Volusia guide, cross-state rejection and Back/Forward passed.');
+const metadata=flw.SSFCountyIndex.states;const crypto=require('node:crypto');
+for(const [state,meta] of Object.entries(metadata)){
+ if(!meta.geometry)continue;
+ const asset='assets/maps/counties/'+state+'.js';
+ assert.equal(crypto.createHash('sha256').update(fs.readFileSync(asset)).digest('hex'),meta.geometry_sha256,state);
+ const [w,g]=await run('?country=US&state='+state);
+ assert.equal(g('ga-map-graphic').hidden,false,state);assert.equal(g('county-links').children.length,Object.keys(meta.counties).length,state);assert.equal(g('ga-map-svg').children.length,Object.keys(meta.counties).length,state);
+ assert.deepEqual(Object.keys(w).filter(k=>k.startsWith('SSFCountyGeometry_')),['SSFCountyGeometry_'+state],state);
+ const [,fail]=await run('?country=US&state='+state,[asset]);assert.equal(fail('ga-map-graphic').hidden,true,state);assert.equal(fail('county-links').children.length,Object.keys(meta.counties).length,state);
+}
+console.log('Installed generated map assets verified: '+Object.values(metadata).filter(m=>m.geometry).length+' (Georgia verified separately).');
+if(process.env.SSF_HISTORICAL_FIXTURE){
+ const path=require('node:path');const base=process.env.SSF_HISTORICAL_FIXTURE;
+ const manifest=JSON.parse(fs.readFileSync(path.join(base,'manifest.json'),'utf8'));assert.equal(manifest.fixture,true);
+ const idx=fs.readFileSync(path.join(base,'candidate-county-index.js'),'utf8');let count=0;
+ for(const [state,rec] of Object.entries(manifest.generated)){
+  const [w,g]=await run('?country=US&state='+state,[],{'assets/county-index.js':idx,['assets/maps/counties/'+state+'.js']:fs.readFileSync(path.join(base,rec.geometry),'utf8')});
+  assert.equal(g('ga-map-graphic').hidden,false,state);assert.equal(g('county-links').children.length,rec.stats.county_count,state);assert.equal(g('ga-map-svg').children.length,rec.stats.county_count,state);
+  assert.deepEqual(Object.keys(w).filter(k=>k.startsWith('SSFCountyGeometry_')),['SSFCountyGeometry_'+state],state);
+  const first=g('ga-map-svg').children[0];first.handlers.click({preventDefault(){}});assert.equal(first.attrs['aria-pressed'],'true');count+=rec.stats.county_count;
+ }
+ console.log('Historical fixture ONLY: '+Object.keys(manifest.generated).length+' state/DC lazy map simulations, '+count+' shapes, no other state geometry loaded. Not current geographic coverage.');
+}
 })().catch(error => { console.error(error); process.exitCode = 1; });

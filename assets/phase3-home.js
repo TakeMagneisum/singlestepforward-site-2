@@ -22,13 +22,24 @@
   svg.hidden=false;svg.removeAttribute('hidden');get('home-map-controls').hidden=false;status.textContent=tr("Select a country or territory on the map, or use the place search.","Selecciona un país o territorio en el mapa o usa la búsqueda de lugares.");
   }else status.textContent=tr("Map geometry or interaction could not load. Search available guide countries or browse the complete guide list instead.","No se pudo cargar el mapa interactivo. Busca países con guías disponibles o consulta la lista completa.");
   const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+  function countyMatch(q,name,state,abbr,code){
+    if(q===code)return true;
+    if(normalize(name).includes(q))return true;
+    const query=q.replace(/,/g,' ').split(/\s+/).filter(Boolean),county=normalize(name),context=normalize(name+' '+state+' '+abbr);
+    return query.length>1 && query.some(term=>county.includes(term)&&term!=='county') && query.every(term=>context.includes(term));
+  }
   function search(){
     const q=normalize(input.value), rows=[];
     for(const [code,name] of Object.entries(countries).sort((a,b)=>a[1].localeCompare(b[1])))if(q?normalize(name+' '+code).includes(q):coverage.countries[code]?.length)rows.push([name,url(code),count(coverage.countries[code]?.length||0)]);
     const regionIndex=window.SSF_REGION_SEARCH;
     if(q && regionIndex){
       for(const [code,name] of Object.entries(regionIndex.states))if(normalize(name).includes(q)||normalize(code)===q)rows.push([name+', United States','explore-map.html?country=US&state='+code,count(coverage.regions['US:'+code]?.length||0)]);
-      for(const [code,name] of Object.entries(regionIndex.counties))if(normalize(name+' county').includes(q))rows.push([name+' County, Georgia','explore-map.html?country=US&state=GA&county='+code,tr("County map","Mapa del condado")]);
+      for(const [code,name] of Object.entries(regionIndex.counties))if(countyMatch(q,name,'Georgia','GA',code))rows.push([name+', Georgia','explore-map.html?country=US&state=GA&county='+code,tr("County map","Mapa del condado")]);
+    }
+    if(q)for(const [state,meta] of Object.entries(window.SSFCountyIndex?.states||{})){
+      if(state==='GA')continue;
+      const stateName=regionIndex?.states?.[state]||state;
+      for(const [code,name] of Object.entries(meta.counties||{}))if(countyMatch(q,name,stateName,state,code))rows.push([name+', '+stateName,'explore-map.html?country=US&state='+state+'&county='+code,meta.geometry===true?tr("County map","Mapa del condado"):tr("County discovery (text)","Explorar condado (texto)")]);
     }
     if(q)for(const [id,g] of Object.entries(coverage.guides))if(normalize(g.label+' '+g.state+' '+g.stateCode).includes(q))rows.push([g.label,'find-help.html?area='+encodeURIComponent(id),tr("Local guide","Guía local")]);
     results.replaceChildren(...rows.slice(0,24).map(([label,href,description])=>{const li=document.createElement('li'),a=document.createElement('a'),small=document.createElement('small');a.href=href;a.textContent=label;small.textContent=description;li.append(a,small);return li;}));

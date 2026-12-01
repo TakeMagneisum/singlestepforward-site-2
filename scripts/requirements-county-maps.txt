@@ -1,0 +1,4 @@
+# Offline map generation only; no browser/runtime dependencies.
+pyshp>=2.3,<4
+pyproj>=3.6,<4
+shapely>=2.0,<3

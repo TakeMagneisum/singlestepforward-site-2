@@ -60,7 +60,10 @@ for p in sorted(ROOT.rglob('*.html')):
   phase82 = rel in {"index.html","explore-map.html","discover.html","find-help.html","assets/find-help.html","find-help/find-help.html"}
   s=re.sub(r'<link rel="stylesheet" href="[^"?]*phase8a2\.css\?v=phase8a2">',"",s)
   extra82=f'<link rel="stylesheet" href="{prefix}phase8a2.css?v=phase8a2">' if phase82 else ""
-  s=s.replace('</head>',f'<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="{prefix}phase4.css"><script src="{prefix}phase4-preferences.js"></script><link rel="stylesheet" href="{prefix}phase8a.css">{extra82}<link rel="stylesheet" href="{prefix}phase8b.css?v=phase8b"><!-- SSF P4 ASSETS END --></head>',1)
+  phase8c = rel in {"index.html","find-help.html","assets/find-help.html","find-help/find-help.html","learn/helping-others/index.html","learn/digital-safety/index.html"}
+  extra8c=f'<link rel="stylesheet" href="{prefix}phase8c.css?v=phase8c">' if phase8c else ""
+  s=re.sub(r'<link rel="stylesheet" href="[^"?]*phase8c\.css\?v=phase8c">',"",s)
+  s=s.replace('</head>',f'<!-- SSF P4 ASSETS START --><link rel="stylesheet" href="{prefix}phase4.css"><script src="{prefix}phase4-preferences.js"></script><link rel="stylesheet" href="{prefix}phase8a.css">{extra82}<link rel="stylesheet" href="{prefix}phase8b.css?v=phase8b">{extra8c}<!-- SSF P4 ASSETS END --></head>',1)
   s=re.sub(re.escape(QUICK_START)+r'.*?'+re.escape(QUICK_END),'',s,flags=re.S)
   if '<header' in s:
    # Legacy home/discovery retain their original section links, with the same disclosure behavior.

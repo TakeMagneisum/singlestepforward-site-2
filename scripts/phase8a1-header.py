@@ -48,7 +48,7 @@ for path in sorted(ROOT.rglob('*.html')):
   assert 'calm.js' in s
  assert 'data-ssf-pref-reset' in s and 'data-ssf-pref-close' in s
 print(f'{count} styled routes: unique Dawn links, accessible theme cycles, skip targets, 5 preference controls and menu/Calm separation. Root 404 standalone recovery retained.')
-assert count==24
+assert count==26
 css=(ROOT/'assets/phase8a.css').read_text();assert '@media screen' in css and '.skip-link:not(:focus)' in css and 'min-height:44px' in css and 'flex-wrap:wrap' in css and 'aria-expanded=false]+nav' in css
 if len(sys.argv)>1:
  with zipfile.ZipFile(sys.argv[1]) as z:

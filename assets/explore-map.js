@@ -84,8 +84,13 @@
   let selectedState = "";
   let selectedCounty = "";
   const countySearch = byId("county-search");
-  const counties = window.SSFGeorgiaCountyNames || {};
-  const countyEntries = Object.entries(counties).sort((a, b) => a[1].localeCompare(b[1]));
+  const countyIndex = window.SSFCountyIndex?.states || {};
+  let counties = {}, countyEntries = [];
+  const countyMetadata = state => Object.hasOwn(countyIndex,state) ? countyIndex[state] : null;
+  function setCountyState() {
+    counties = selectedState === "GA" ? (window.SSFGeorgiaCountyNames || {}) : (countyMetadata(selectedState)?.counties || {});
+    countyEntries = Object.entries(counties).sort((a,b)=>a[1].localeCompare(b[1]));
+  }
   // City of Atlanta coverage applies only within city limits in Fulton and DeKalb.
   const countyGuides = {
     "13051": ["savannah-chatham"],
@@ -93,8 +98,8 @@
     "13121": ["atlanta"],
     "13179": ["liberty"]
   };
-  const guidesForCounty = code => (countyGuides[code] || []).filter(id =>
-    registry[id]?.country === "US" && registry[id]?.stateCode === "GA"
+  const guidesForCounty = code => (selectedState === "GA" ? countyGuides[code] || [] : countyMetadata(selectedState)?.guides?.[code] || []).filter(id =>
+    registry[id]?.country === "US" && registry[id]?.stateCode === selectedState
   );
 
   const names = new Map(Array.from(country.options).filter(option => option.value)
@@ -116,7 +121,7 @@
         const script = document.createElement("script");
         script.src = path;
         script.onload = () => resolve(window[key]);
-        script.onerror = () => resolve(undefined);
+        script.onerror = () => {loadRequests.delete(key);resolve(undefined);};
         document.head.append(script);
       }));
     }
@@ -151,10 +156,13 @@
       registerCountryNames({ [code]: /^[A-Z]{2}$/.test(code) ? regionNames.of(code) : code });
     }
     country.value = names.has(code) ? code : "";
+    const previousState = selectedState;
     const state = (params.get("state") || "").toUpperCase();
     selectedState = country.value === "US" && Object.hasOwn(states, state) ? state : "";
     const county = params.get("county") || "";
-    selectedCounty = selectedState === "GA" && Object.hasOwn(counties, county) ? county : "";
+    if (previousState !== selectedState || county) countySearch.value = "";
+    setCountyState();
+    selectedCounty = Object.hasOwn(counties, county) ? county : "";
     region = !country.value && params.get("region") === "caribbean";
   }
 
@@ -204,6 +212,7 @@
       title.textContent = name + " · " + guideCount(stateCounts.get(code) || 0);
       const shape = element("path");
       shape.setAttribute("d", paths[code]);
+      shape.setAttribute("fill-rule", "evenodd");
       link.append(title, shape);
       control?.register(link,{label:name,count:stateCounts.get(code)||0,parent:'United States',href:stateURL(code),guides:entries.filter(([,g])=>g.country==='US'&&g.stateCode===code).map(([id,g])=>[id,g.label])});
       map.append(link);
@@ -220,12 +229,12 @@
   }
 
   function countyURL(code) {
-    return stateURL("GA") + "&county=" + code;
+    return stateURL(selectedState) + "&county=" + code;
   }
 
   function renderCountyLinks() {
     const value = normalize(countySearch.value);
-    const matches = countyEntries.filter(([, name]) => normalize(name).includes(value));
+    const matches = countyEntries.filter(([code, name]) => normalize(name).includes(value) || code.includes(value));
     byId("county-links").replaceChildren(...matches.map(([code, name]) => {
       const item = document.createElement("li");
       const link = document.createElement("a");
@@ -266,9 +275,10 @@
       title.textContent = name + " · " + guideCount(count);
       const shape = element("path");
       shape.setAttribute("d", paths[code]);
+      shape.setAttribute("fill-rule", "evenodd");
       link.append(title, shape);
       const ids=guidesForCounty(code);
-      const entry=control?.register(link,{label:name,count,parent:'Georgia, United States',href:ids.length===1?route(ids[0]):countyURL(code),actionLabel:ids.length===1?tr('Open local guide','Abrir guía local'):undefined,guides:ids.map(id=>[id,registry[id].label]),note:guidesForCounty(code).includes('atlanta')?'Atlanta city guide only; not county-wide coverage':'County ZIP list not available',onChoose:()=>showPostal(code)});
+      const entry=control?.register(link,{label:name,count,parent:states[selectedState]+', United States',href:ids.length===1?route(ids[0]):countyURL(code),actionLabel:ids.length===1?tr('Open local guide','Abrir guía local'):undefined,guides:ids.map(id=>[id,registry[id].label]),note:guidesForCounty(code).includes('atlanta')?'Atlanta city guide only; not county-wide coverage':'County ZIP list not available',onChoose:()=>showPostal(code)});
       if(code===selectedCounty && entry){control.choose(entry);showPostal(code);}
       map.append(link);
     }
@@ -333,7 +343,7 @@
   }
 
   function renderView() {
-    const view = selectedCounty ? "GA:" + selectedCounty : selectedState ? "US:" + selectedState : country.value || (region ? "caribbean" : "world");
+    const view = selectedCounty ? "US:" + selectedState + ":" + selectedCounty : selectedState ? "US:" + selectedState : country.value || (region ? "caribbean" : "world");
     if (view === renderedView) return;
     byId('map-breadcrumb').textContent=['World',region?'Caribbean':names.get(country.value),states[selectedState],counties[selectedCounty]].filter(Boolean).join(' / ');
     const geoStatus=byId('geometry-status'); geoStatus.hidden=true;
@@ -350,14 +360,47 @@
         if (version === viewVersion) { if(paths){drawStateMap(paths);geometryState("");}else geometryState(tr("State map could not load. Use the state list.","No se pudo cargar el mapa estatal. Usa la lista de estados.")); }
       });
     }
-    byId("ga-map").hidden = selectedState !== "GA";
+    const meta = countyMetadata(selectedState);
+    const hasCountyCatalog = selectedState === "GA" || !!meta;
+    byId("ga-map").hidden = !hasCountyCatalog;
     byId("map-back-ga").hidden = !selectedCounty;
-    if (selectedState === "GA") {
+    if (selectedCounty) {
+      byId("map-back-state-link").href = stateURL(selectedState);
+      byId("map-back-state-link").textContent = tr("All areas in ","Todas las áreas de ")+states[selectedState];
+    }
+    byId("county-unavailable").hidden = !selectedState || hasCountyCatalog;
+    byId("county-discovery").hidden = !selectedCounty;
+    if (selectedCounty) {
+      const place = counties[selectedCounty]+", "+states[selectedState]+", United States";
+      byId("county-discovery-place").textContent = place;
+      byId("county-discovery-search").href = "https://www.google.com/search?q="+encodeURIComponent(place+" official government human services assistance");
+      const elsewhere=entries.filter(([id,g])=>g.country==='US'&&g.stateCode===selectedState&&!guidesForCounty(selectedCounty).includes(id));
+      byId("county-other-guides").hidden=!elsewhere.length;
+      byId("county-other-guide-list").replaceChildren(...elsewhere.map(([id,g])=>{const li=document.createElement('li'),a=document.createElement('a');a.href=route(id);a.textContent=g.label;li.append(a);return li;}));
+    }
+    if (hasCountyCatalog) {
+      byId("ga-map-title").textContent = states[selectedState]+tr(" — counties and equivalents"," — condados y equivalentes");
+      byId("ga-map-svg").setAttribute("aria-label",states[selectedState]+tr(" county map"," mapa de condados"));
+      byId("county-map-credit").href = selectedState === "GA" ? "https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html" : meta.source_page || meta.source_url;
+      byId("county-map-credit").textContent = tr("County boundaries from the U.S. Census Bureau, ","Límites de la Oficina del Censo de EE. UU., ")+(selectedState === "GA" ? "2024" : meta.source_vintage);
+      byId("ga-map-graphic").hidden = true;
+      byId("ga-map-svg").replaceChildren();
       renderCountyLinks();
-      geometryState(tr("Loading county boundaries…","Cargando límites de condados…"));
-      loadMap("SSFGeorgiaCountyGeometry", "assets/maps/georgia-county-boundaries.js").then(geometry => {
-        if (version === viewVersion) {if(geometry){drawCountyMap(geometry);geometryState("");}else geometryState(tr("County map could not load. Use the county list.","No se pudo cargar el mapa de condados. Usa la lista de condados."));}
-      });
+      byId("county-catalog-source").hidden = selectedState === "GA" || meta.geometry === true;
+      if (selectedState !== "GA" && meta.geometry !== true) {
+        byId("county-catalog-source-link").href=meta.source_url;
+        byId("county-catalog-source-link").textContent=tr("Census county names and identifiers: ","Nombres e identificadores del Censo: ")+meta.source_vintage;
+        geometryState(tr("County boundaries are not installed yet. Select a county from the list.","Los límites todavía no están instalados. Elige un condado de la lista."));
+      } else {
+        geometryState(tr("Loading county boundaries…","Cargando límites de condados…"));
+        const key = selectedState === "GA" ? "SSFGeorgiaCountyGeometry" : "SSFCountyGeometry_"+selectedState;
+        const path = selectedState === "GA" ? "assets/maps/georgia-county-boundaries.js" : "assets/maps/counties/"+selectedState+".js";
+        loadMap(key, path).then(geometry => {
+          if (version !== viewVersion) return;
+          if (geometry && Object.keys(geometry.paths||{}).length===countyEntries.length && countyEntries.every(([code])=>typeof geometry.paths[code]==="string")) {drawCountyMap(geometry);geometryState("");}
+          else geometryState(tr("County map could not load. Use the county list.","No se pudo cargar el mapa de condados. Usa la lista de condados."));
+        });
+      }
     }
     panel.hidden = true;
     londonSelected=null;
@@ -464,6 +507,7 @@
     region = false;
     selectedState = "";
     selectedCounty = "";
+    setCountyState();
     writeURL();
     render();
   });
@@ -484,6 +528,7 @@
       country.value = "";
       selectedState = "";
       selectedCounty = "";
+      setCountyState();
       region = false;
       writeURL();
     }

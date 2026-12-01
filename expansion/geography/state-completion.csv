@@ -1,0 +1,57 @@
+state_code,state_name,state_fips,installed_county_identity_count,installed_polygon_count,status,historical_fixture_count_NOT_CURRENT,historical_fixture_status_NOT_CURRENT
+AK,Alaska,02,0,0,Current county dataset not acquired,29,candidate
+AL,Alabama,01,0,0,Current county dataset not acquired,67,candidate
+AR,Arkansas,05,0,0,Current county dataset not acquired,75,candidate
+AS,American Samoa,60,0,0,Separate jurisdiction; no new county-equivalent activation,,not tested
+AZ,Arizona,04,0,0,Current county dataset not acquired,15,candidate
+CA,California,06,0,0,Current county dataset not acquired,58,candidate
+CO,Colorado,08,0,0,Current county dataset not acquired,64,candidate
+CT,Connecticut,09,0,0,Current county dataset not acquired,8,candidate
+DC,District of Columbia,11,0,0,Current county dataset not acquired,1,candidate
+DE,Delaware,10,0,0,Current county dataset not acquired,3,candidate
+FL,Florida,12,67,0,2025 text directory only; polygons blocked,67,candidate
+GA,Georgia,13,159,159,Preserved existing interactive geography (2024),159,preserved
+GU,Guam,66,0,0,Separate jurisdiction; no new county-equivalent activation,,not tested
+HI,Hawaii,15,0,0,Current county dataset not acquired,5,candidate
+IA,Iowa,19,0,0,Current county dataset not acquired,99,candidate
+ID,Idaho,16,0,0,Current county dataset not acquired,44,candidate
+IL,Illinois,17,0,0,Current county dataset not acquired,102,candidate
+IN,Indiana,18,0,0,Current county dataset not acquired,92,candidate
+KS,Kansas,20,0,0,Current county dataset not acquired,105,candidate
+KY,Kentucky,21,0,0,Current county dataset not acquired,120,candidate
+LA,Louisiana,22,0,0,Current county dataset not acquired,64,candidate
+MA,Massachusetts,25,0,0,Current county dataset not acquired,14,candidate
+MD,Maryland,24,0,0,Current county dataset not acquired,24,candidate
+ME,Maine,23,0,0,Current county dataset not acquired,16,candidate
+MI,Michigan,26,0,0,Current county dataset not acquired,83,candidate
+MN,Minnesota,27,0,0,Current county dataset not acquired,87,candidate
+MO,Missouri,29,0,0,Current county dataset not acquired,115,candidate
+MP,Northern Mariana Islands,69,0,0,Separate jurisdiction; no new county-equivalent activation,,not tested
+MS,Mississippi,28,0,0,Current county dataset not acquired,82,candidate
+MT,Montana,30,0,0,Current county dataset not acquired,56,candidate
+NC,North Carolina,37,0,0,Current county dataset not acquired,100,candidate
+ND,North Dakota,38,0,0,Current county dataset not acquired,53,candidate
+NE,Nebraska,31,0,0,Current county dataset not acquired,93,candidate
+NH,New Hampshire,33,0,0,Current county dataset not acquired,10,candidate
+NJ,New Jersey,34,0,0,Current county dataset not acquired,21,candidate
+NM,New Mexico,35,0,0,Current county dataset not acquired,33,candidate
+NV,Nevada,32,0,0,Current county dataset not acquired,17,candidate
+NY,New York,36,0,0,Current county dataset not acquired,62,candidate
+OH,Ohio,39,0,0,Current county dataset not acquired,88,candidate
+OK,Oklahoma,40,0,0,Current county dataset not acquired,77,candidate
+OR,Oregon,41,0,0,Current county dataset not acquired,36,candidate
+PA,Pennsylvania,42,0,0,Current county dataset not acquired,67,candidate
+PR,Puerto Rico,72,0,0,Separate jurisdiction; no new county-equivalent activation,78,territory candidate (offline only)
+RI,Rhode Island,44,0,0,Current county dataset not acquired,5,candidate
+SC,South Carolina,45,0,0,Current county dataset not acquired,46,candidate
+SD,South Dakota,46,0,0,Current county dataset not acquired,66,candidate
+TN,Tennessee,47,0,0,Current county dataset not acquired,95,candidate
+TX,Texas,48,0,0,Current county dataset not acquired,254,candidate
+UT,Utah,49,0,0,Current county dataset not acquired,29,candidate
+VA,Virginia,51,0,0,Current county dataset not acquired,134,candidate
+VI,U.S. Virgin Islands,78,0,0,Separate jurisdiction; no new county-equivalent activation,,not tested
+VT,Vermont,50,0,0,Current county dataset not acquired,14,candidate
+WA,Washington,53,0,0,Current county dataset not acquired,39,candidate
+WI,Wisconsin,55,0,0,Current county dataset not acquired,72,candidate
+WV,West Virginia,54,0,0,Current county dataset not acquired,55,candidate
+WY,Wyoming,56,0,0,Current county dataset not acquired,23,candidate

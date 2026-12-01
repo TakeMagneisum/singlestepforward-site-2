@@ -1,0 +1,13 @@
+3487 distinct resource deep links and full public field parity; copy fields/card/link, share/cancel/fallback, QR toggle/link, deep-link focus/reset/unknown, native print preview and direct PDF executed, close/focus restored (simulated DOM).
+qr-0.svg: decoded exact resource URL
+qr-1.svg: decoded exact resource URL
+qr-2.svg: decoded exact resource URL
+individual.pdf: 1 rendered page(s), source fields intact, exact card QR decoded
+Quick Exit handler: explicit ordinary activation replaces current location; modified clicks retain native behavior. No history-clearing claim; browser test pending.
+Phase 8C static: stacked disclosure CSS, 44px controls, forced colors, isolated print, local-only portability, new pages, 10 structured lessons, Quick Exit link and safety notices; no new external runtime assets.
+26 styled routes: unique Dawn links, accessible theme cycles, skip targets, 5 preference controls and menu/Calm separation. Root 404 standalone recovery retained.
+Static contracts passed; actual computed layout, focus, AT and browser interactions require browser verification.
+Map DOM order, 106 static guide links, list disclosures, home map priority, finder Dawn disclosure/urgent links outside it, private field and aliases passed.
+Dawn disclosure simulation: default closed, direct hash open, same-hash link reopens and focuses, hashchange and reset reopen, unrelated click/hash unchanged.
+Home: one H1 and ZIP form; eight visible topic links; map and guide picker independent, closed by default; emergency banner remains visible; optional content disclosures and unique IDs. CSS source contains desktop/mobile/large-text/forced-colors rules (not rendered).
+Phase 8B home disclosure: default closed, direct fragment, nested fragment reveal, click, hashchange, unrelated and malformed fragments passed (simulation).

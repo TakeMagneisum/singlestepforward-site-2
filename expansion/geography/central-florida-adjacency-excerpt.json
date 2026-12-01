@@ -1,0 +1,31 @@
+{
+  "source_url": "https://www2.census.gov/geo/docs/reference/county_adjacency/county_adjacency2025.txt",
+  "source_vintage": "2025",
+  "accessed": "2026-12-01",
+  "scope": "Complete outgoing rows for Orange, Osceola and Seminole only; not a nationwide adjacency index. Zero = point contact. Shared boundaries may be in water. No service-area inference.",
+  "neighbors": {
+    "12095": {
+      "12009": 60043,
+      "12069": 73987,
+      "12097": 77952,
+      "12105": 0,
+      "12117": 68637,
+      "12127": 0
+    },
+    "12097": {
+      "12009": 58854,
+      "12055": 0,
+      "12061": 21863,
+      "12069": 0,
+      "12093": 26549,
+      "12095": 77952,
+      "12105": 170052
+    },
+    "12117": {
+      "12009": 0,
+      "12069": 14346,
+      "12095": 68637,
+      "12127": 76320
+    }
+  }
+}
