@@ -1,0 +1,118 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-73189d03a9a8a06fc26b7da7,12127,named_county_claim,Volusia,draft,https://feedhopenow.org/find-help/community-resources-volusia/
+svc-research-731c98fa48181ffd3730a250,12101,partial_county_claim,Pasco (East Pasco focus),draft,https://www.pascocountycoc.org/food-pantries/
+svc-research-7037bbf77fd972562d12e256,12017,named_county_claim,Citrus,draft,https://www.citruscounty.gov/departments/community_services/support_services/senior_centers_programs/senior_dining_program.php
+svc-research-6bc06848e784cf34885d1f15,12001,named_county_claim,Alachua,draft,https://alachuacounty.us/Depts/CSS/SocialServices/pages/services.aspx
+svc-research-6a1287307a69750c644cc220,12001,named_county_claim,Alachua,draft,https://namigainesville.org/resources/resource-list/
+svc-research-6df7d94d58747a140b666047,12031,qualified_unconfirmed,"Duval, Clay, Nassau (plus Baker, Flagler, Putnam, St. Johns)",draft,https://nfcaa.net/programs/
+svc-research-6df7d94d58747a140b666047,12019,qualified_unconfirmed,"Duval, Clay, Nassau (plus Baker, Flagler, Putnam, St. Johns)",draft,https://nfcaa.net/programs/
+svc-research-6df7d94d58747a140b666047,12089,qualified_unconfirmed,"Duval, Clay, Nassau (plus Baker, Flagler, Putnam, St. Johns)",draft,https://nfcaa.net/programs/
+svc-research-6df7d94d58747a140b666047,12003,regional_named_claim,"Duval, Clay, Nassau (plus Baker, Flagler, Putnam, St. Johns)",draft,https://nfcaa.net/programs/
+svc-research-6df7d94d58747a140b666047,12035,regional_named_claim,"Duval, Clay, Nassau (plus Baker, Flagler, Putnam, St. Johns)",draft,https://nfcaa.net/programs/
+svc-research-6df7d94d58747a140b666047,12107,regional_named_claim,"Duval, Clay, Nassau (plus Baker, Flagler, Putnam, St. Johns)",draft,https://nfcaa.net/programs/
+svc-research-6df7d94d58747a140b666047,12109,regional_named_claim,"Duval, Clay, Nassau (plus Baker, Flagler, Putnam, St. Johns)",draft,https://nfcaa.net/programs/
+svc-research-741040429adbe6f278f1133a,12031,named_county_claim,Duval,draft,https://www.fssjax.org/
+svc-research-6e0302389d3dc289e71e3b23,12031,named_county_claim,Duval,draft,https://nonprofits.jacksonville.gov/nonprofit-toolbox/city-departments
+svc-research-73c88cd231a0d576af29288c,12109,qualified_unconfirmed,"St. Johns, Putnam, Baker (plus 9 other Northeast Florida counties)",draft,https://feedingnefl.org/find-food-now/
+svc-research-73c88cd231a0d576af29288c,12107,qualified_unconfirmed,"St. Johns, Putnam, Baker (plus 9 other Northeast Florida counties)",draft,https://feedingnefl.org/find-food-now/
+svc-research-73c88cd231a0d576af29288c,12003,qualified_unconfirmed,"St. Johns, Putnam, Baker (plus 9 other Northeast Florida counties)",draft,https://feedingnefl.org/find-food-now/
+svc-research-6bf2e6742a22f1092aa67736,12023,named_county_claim,"Columbia, Union, Bradford",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-6bf2e6742a22f1092aa67736,12125,named_county_claim,"Columbia, Union, Bradford",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-6bf2e6742a22f1092aa67736,12007,named_county_claim,"Columbia, Union, Bradford",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-6da8c8039c506e694d60d608,12047,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus Jefferson, Madison, Taylor)",draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-6da8c8039c506e694d60d608,12121,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus Jefferson, Madison, Taylor)",draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-6da8c8039c506e694d60d608,12067,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus Jefferson, Madison, Taylor)",draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-6da8c8039c506e694d60d608,12065,regional_named_claim,"Hamilton, Suwannee, Lafayette (plus Jefferson, Madison, Taylor)",draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-6da8c8039c506e694d60d608,12079,regional_named_claim,"Hamilton, Suwannee, Lafayette (plus Jefferson, Madison, Taylor)",draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-6da8c8039c506e694d60d608,12123,regional_named_claim,"Hamilton, Suwannee, Lafayette (plus Jefferson, Madison, Taylor)",draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-724f0bf1bc3c4637ccf6b2b0,12029,qualified_unconfirmed,"Dixie, Gilchrist (plus Columbia and Union)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-724f0bf1bc3c4637ccf6b2b0,12041,qualified_unconfirmed,"Dixie, Gilchrist (plus Columbia and Union)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-724f0bf1bc3c4637ccf6b2b0,12023,regional_named_claim,"Dixie, Gilchrist (plus Columbia and Union)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-724f0bf1bc3c4637ccf6b2b0,12125,regional_named_claim,"Dixie, Gilchrist (plus Columbia and Union)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-717470f59ba80c8e75bf963a,12091,qualified_unconfirmed,"Okaloosa, Walton (plus Escambia and Santa Rosa)",draft,https://www.nwflaaa.org/
+svc-research-717470f59ba80c8e75bf963a,12131,qualified_unconfirmed,"Okaloosa, Walton (plus Escambia and Santa Rosa)",draft,https://www.nwflaaa.org/
+svc-research-717470f59ba80c8e75bf963a,12033,regional_named_claim,"Okaloosa, Walton (plus Escambia and Santa Rosa)",draft,https://www.nwflaaa.org/
+svc-research-717470f59ba80c8e75bf963a,12113,regional_named_claim,"Okaloosa, Walton (plus Escambia and Santa Rosa)",draft,https://www.nwflaaa.org/
+svc-research-6df94a0f57e026270aeaade8,12033,qualified_unconfirmed,"Escambia, Santa Rosa (Statewide)",draft,https://211nwfl.communityos.org/file-view/event/key/repositorydownloadajax/id/7/cid/1284/fid/77/1000
+svc-research-6df94a0f57e026270aeaade8,12113,qualified_unconfirmed,"Escambia, Santa Rosa (Statewide)",draft,https://211nwfl.communityos.org/file-view/event/key/repositorydownloadajax/id/7/cid/1284/fid/77/1000
+svc-research-72076d69a5d127545c003f88,12081,named_county_claim,Manatee,draft,https://mealsonwheelsplus.org/
+svc-research-71d9b8d6456b888f4bfc9410,12115,qualified_unconfirmed,Sarasota (Route 99 connects with Manatee County),draft,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/ride-route-99-bradenton-sarasota
+svc-research-7453005decb6ebb87988ccf5,12081,named_county_claim,Manatee,draft,https://tpmanatee.org/
+svc-research-6c33f5596b937adb383b3d06,12071,partial_county_claim,Lee (unincorporated Lee County),draft,https://www.leefl.gov/336/Financial-Assistance
+svc-research-6ce02a0b758e04bcdc7cc676,12085,named_county_claim,Martin,draft,https://www.martin.fl.us/martin-county-services/emergency-financial-assistance
+svc-research-6e38a587dddf1387acdfc7a9,12093,qualified_unconfirmed,"Okeechobee (plus DeSoto, Hardee, Highlands)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-6e38a587dddf1387acdfc7a9,12027,regional_named_claim,"Okeechobee (plus DeSoto, Hardee, Highlands)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-6e38a587dddf1387acdfc7a9,12049,regional_named_claim,"Okeechobee (plus DeSoto, Hardee, Highlands)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-6e38a587dddf1387acdfc7a9,12055,regional_named_claim,"Okeechobee (plus DeSoto, Hardee, Highlands)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-6bb5ae72760b0069e97c63a7,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bb5ae72760b0069e97c63a7,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwof.org/2-1-1
+svc-research-6bea515d8b9830fca54bbe3b,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.findhelp.org/dress-for-success--winter-park-fl--professional-clothing/6371685138825216
+svc-research-6bea515d8b9830fca54bbe3b,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.findhelp.org/dress-for-success--winter-park-fl--professional-clothing/6371685138825216
+svc-research-6bea515d8b9830fca54bbe3b,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.findhelp.org/dress-for-success--winter-park-fl--professional-clothing/6371685138825216
+svc-research-6a4c4e54350128ad38bf3e1f,12095,qualified_unconfirmed,Orange (plus Seminole outreach sites),draft,https://www.serviceandlovetogether.org/saltinthenews
+svc-research-6c2249870498b0b8b0b7f04a,12095,qualified_unconfirmed,Orange (verify current Seminole/Osceola service boundaries),draft,https://rtgfl.org/central-east-district/

@@ -1,0 +1,326 @@
+claim_id,service_id,claim_type,candidate_value,candidate_source,risk,review_interval_days,status
+claim-cbd7f02c400eea3768df4ff9,svc-research-8a1deaf21f7b1a237f6b34d8,organization,"People Helping People in Hernando County, Inc.",https://phphernando.org/,standard,365,not checked
+claim-04d4572dea9e7308be43a481,svc-research-8a1deaf21f7b1a237f6b34d8,program,HELP Center Showers for the Homeless,https://phphernando.org/,standard,365,not checked
+claim-23b76933d80b8cb534a4cb03,svc-research-8a1deaf21f7b1a237f6b34d8,description,Offers showers at the HELP Center in Spring Hill on Tuesdays and Fridays from 10:00 AM to 1:00 PM for unhoused residents.,https://phphernando.org/,standard,365,not checked
+claim-842ef3d966826c2e70dfbbc4,svc-research-8a1deaf21f7b1a237f6b34d8,website,https://phphernando.org/,https://phphernando.org/,standard,365,not checked
+claim-d2600f7e5d46c34d4be95ddf,svc-research-8a1deaf21f7b1a237f6b34d8,application_url,https://phphernando.org/,https://phphernando.org/,standard,90,not checked
+claim-dcbf614d2aef7fc228d39dd1,svc-research-8a1deaf21f7b1a237f6b34d8,phone,352-686-4466,https://phphernando.org/,standard,90,not checked
+claim-de997388ab39c152bc8c223c,svc-research-8a1deaf21f7b1a237f6b34d8,physical_location,1396 Kass Circle Spring Hill FL 34606,https://phphernando.org/,standard,90,not checked
+claim-8cbf39d4503efe4a6cd44458,svc-research-8a1deaf21f7b1a237f6b34d8,service_area,Hernando,https://phphernando.org/,standard,90,not checked
+claim-a2062ba43178072383a1ef8f,svc-research-8a1deaf21f7b1a237f6b34d8,eligibility,Individuals experiencing homelessness in Hernando County.,https://phphernando.org/,standard,90,not checked
+claim-a3cb6475c2b5ddd5554a0de4,svc-research-8a1deaf21f7b1a237f6b34d8,cost,Free,https://phphernando.org/,standard,30,not checked
+claim-34da1455b95028021ca1e54d,svc-research-8a1deaf21f7b1a237f6b34d8,availability,,https://phphernando.org/,standard,30,not checked
+claim-bb719d3f07e3937bdc342c21,svc-research-8a1deaf21f7b1a237f6b34d8,application_process,,https://phphernando.org/,standard,90,not checked
+claim-68e606d1f70552104ac0fc3a,svc-research-8a1deaf21f7b1a237f6b34d8,time_sensitive_conditions,,https://phphernando.org/,standard,30,not checked
+claim-1319da5faf7837b07969fdca,svc-research-8a42314a6c67b98d6e759d1d,organization,United Way of St. Johns County,https://www.unitedway-sjc.org/resources,standard,365,not checked
+claim-d5c6df7c4778c2a1b4b2bc0b,svc-research-8a42314a6c67b98d6e759d1d,program,2-1-1 Resource Navigation & Community Stabilization Referrals (St. Johns & Putnam),https://www.unitedway-sjc.org/resources,standard,365,not checked
+claim-21b345ed489a40aecb3c4210,svc-research-8a42314a6c67b98d6e759d1d,description,"Connects St. Johns and Putnam county residents to emergency rent, utility, food, shelter, and mental health resources.",https://www.unitedway-sjc.org/resources,standard,365,not checked
+claim-17a16019c10ac61fc5c3d08b,svc-research-8a42314a6c67b98d6e759d1d,website,https://www.unitedway-sjc.org,https://www.unitedway-sjc.org/resources,standard,365,not checked
+claim-2d5cd2d1245a89cd27483ca1,svc-research-8a42314a6c67b98d6e759d1d,application_url,https://www.unitedway-sjc.org/resources,https://www.unitedway-sjc.org/resources,standard,90,not checked
+claim-79ce54e45889d8e1b4c64e90,svc-research-8a42314a6c67b98d6e759d1d,phone,211 or 904-829-9721,https://www.unitedway-sjc.org/resources,standard,90,not checked
+claim-9fa0d59213881b4100230292,svc-research-8a42314a6c67b98d6e759d1d,physical_location,117 Bridge St St. Augustine FL 32084 (serves St. Johns and Putnam),https://www.unitedway-sjc.org/resources,standard,90,not checked
+claim-1aa3dcfe377e3937887cd41d,svc-research-8a42314a6c67b98d6e759d1d,service_area,"St. Johns, Putnam",https://www.unitedway-sjc.org/resources,standard,90,not checked
+claim-e552de9beadae678e1c66b29,svc-research-8a42314a6c67b98d6e759d1d,eligibility,Open to all residents of St. Johns and Putnam counties.,https://www.unitedway-sjc.org/resources,standard,90,not checked
+claim-9e96f93c40d3f634376c28ba,svc-research-8a42314a6c67b98d6e759d1d,cost,Free,https://www.unitedway-sjc.org/resources,standard,30,not checked
+claim-6e7c4be5ba2d6348fe68396b,svc-research-8a42314a6c67b98d6e759d1d,availability,,https://www.unitedway-sjc.org/resources,standard,30,not checked
+claim-60968d293f0a0462f9edcad1,svc-research-8a42314a6c67b98d6e759d1d,application_process,,https://www.unitedway-sjc.org/resources,standard,90,not checked
+claim-48e86435d230a5203aa48914,svc-research-8a42314a6c67b98d6e759d1d,time_sensitive_conditions,,https://www.unitedway-sjc.org/resources,standard,30,not checked
+claim-466d1eee1805b979d2e20098,svc-research-8a6db644b929b06d1c6a6517,organization,Jefferson County Government,https://jeffersoncountyfl.gov,standard,365,not checked
+claim-baf5537fdd18a79e48150fd2,svc-research-8a6db644b929b06d1c6a6517,program,Jefferson County Veterans Service Office,https://jeffersoncountyfl.gov,standard,365,not checked
+claim-2c641ff55bba14e062569a92,svc-research-8a6db644b929b06d1c6a6517,description,"Assists Jefferson County military veterans and surviving spouses at no cost in filing VA disability, pension, healthcare, and burial claims.",https://jeffersoncountyfl.gov,standard,365,not checked
+claim-c213cfcf6af431beb479ce8b,svc-research-8a6db644b929b06d1c6a6517,website,https://jeffersoncountyfl.gov,https://jeffersoncountyfl.gov,standard,365,not checked
+claim-8387c68d2a94b42c81e99542,svc-research-8a6db644b929b06d1c6a6517,application_url,unknown,https://jeffersoncountyfl.gov,standard,90,not checked
+claim-e6b49c04b8619cddc2a89fc2,svc-research-8a6db644b929b06d1c6a6517,phone,850-342-0287,https://jeffersoncountyfl.gov,standard,90,not checked
+claim-8ea0c2005f1396c0c511aa6f,svc-research-8a6db644b929b06d1c6a6517,physical_location,Monticello FL 32344,https://jeffersoncountyfl.gov,standard,90,not checked
+claim-eb0fd7fc0e88fef0705bc3c7,svc-research-8a6db644b929b06d1c6a6517,service_area,Jefferson,https://jeffersoncountyfl.gov,standard,90,not checked
+claim-8118dcf842da139ca2b28b8e,svc-research-8a6db644b929b06d1c6a6517,eligibility,Military veterans and eligible dependents residing in Jefferson County.,https://jeffersoncountyfl.gov,standard,90,not checked
+claim-2c1087a275ffff2e35742650,svc-research-8a6db644b929b06d1c6a6517,cost,Free,https://jeffersoncountyfl.gov,standard,30,not checked
+claim-f1ee5f9bf19dda59b97364da,svc-research-8a6db644b929b06d1c6a6517,availability,,https://jeffersoncountyfl.gov,standard,30,not checked
+claim-b9bdfdc3d67c309e2224c984,svc-research-8a6db644b929b06d1c6a6517,application_process,,https://jeffersoncountyfl.gov,standard,90,not checked
+claim-a5fa63f628852a799add2619,svc-research-8a6db644b929b06d1c6a6517,time_sensitive_conditions,,https://jeffersoncountyfl.gov,standard,30,not checked
+claim-fdda441330d078d91b93a5e7,svc-research-8b5c13d1d55ac3fa91b17960,organization,"Big Bend Transit, Inc.",https://www.fdot.gov/ctd/community-transportation-coordinators,standard,365,not checked
+claim-52a6b9f942254a49dafcde7d,svc-research-8b5c13d1d55ac3fa91b17960,program,Taylor County Demand-Response Public Transit & Transportation Disadvantaged Service,https://www.fdot.gov/ctd/community-transportation-coordinators,standard,365,not checked
+claim-ff7b4b8cad01af9f11e830da,svc-research-8b5c13d1d55ac3fa91b17960,description,Provides demand-response public transit and non-emergency medical/essential trip transportation for Taylor County residents.,https://www.fdot.gov/ctd/community-transportation-coordinators,standard,365,not checked
+claim-6a89dae56e16b671f9b6984f,svc-research-8b5c13d1d55ac3fa91b17960,website,unknown,https://www.fdot.gov/ctd/community-transportation-coordinators,standard,365,not checked
+claim-9f6897b879e0775d21e6aef1,svc-research-8b5c13d1d55ac3fa91b17960,application_url,unknown,https://www.fdot.gov/ctd/community-transportation-coordinators,standard,90,not checked
+claim-ed240dcce5ab6742edc8b3f6,svc-research-8b5c13d1d55ac3fa91b17960,phone,unknown,https://www.fdot.gov/ctd/community-transportation-coordinators,standard,90,not checked
+claim-d4e15d20360beffe6b9e9708,svc-research-8b5c13d1d55ac3fa91b17960,physical_location,Perry / Taylor County FL,https://www.fdot.gov/ctd/community-transportation-coordinators,standard,90,not checked
+claim-921ae969cae0557e6bdfe4f8,svc-research-8b5c13d1d55ac3fa91b17960,service_area,Taylor,https://www.fdot.gov/ctd/community-transportation-coordinators,standard,90,not checked
+claim-1409a93332499a9996e31601,svc-research-8b5c13d1d55ac3fa91b17960,eligibility,Taylor County residents; discounted/sponsored rides under Florida Transportation Disadvantaged program for eligible riders.,https://www.fdot.gov/ctd/community-transportation-coordinators,standard,90,not checked
+claim-e60388a9f3410ae6dec83aaf,svc-research-8b5c13d1d55ac3fa91b17960,cost,Low-cost per-trip fare / TD sponsorship,https://www.fdot.gov/ctd/community-transportation-coordinators,standard,30,not checked
+claim-75db6adbbc7fa15518f2ae2e,svc-research-8b5c13d1d55ac3fa91b17960,availability,,https://www.fdot.gov/ctd/community-transportation-coordinators,standard,30,not checked
+claim-e62835e1baa1f2d57929a77b,svc-research-8b5c13d1d55ac3fa91b17960,application_process,,https://www.fdot.gov/ctd/community-transportation-coordinators,standard,90,not checked
+claim-51b07e4e12bdb6e4e15247d5,svc-research-8b5c13d1d55ac3fa91b17960,time_sensitive_conditions,,https://www.fdot.gov/ctd/community-transportation-coordinators,standard,30,not checked
+claim-0b2b476b82473d8cc5b2a7c0,svc-research-8ccf45da3b3b1c4562cea6b1,organization,"Senior Connection Center, Inc.",https://seniorconnectioncenter.org/services/elder-helpline/,standard,365,not checked
+claim-53b6fb35859dc9885fbfb8ae,svc-research-8ccf45da3b3b1c4562cea6b1,program,"Polk County Elder Helpline, SHINE & Caregiver Support (TCARE)",https://seniorconnectioncenter.org/services/elder-helpline/,standard,365,not checked
+claim-01f01cd91eb5e885a2a466f5,svc-research-8ccf45da3b3b1c4562cea6b1,description,"Area Agency on Aging and Aging & Disability Resource Center for Polk County connecting seniors and caregivers to in-home care, meals, Medicare counseling, and caregiver support.",https://seniorconnectioncenter.org/services/elder-helpline/,standard,365,not checked
+claim-c56fb6aa4cab3005b92e09e6,svc-research-8ccf45da3b3b1c4562cea6b1,website,https://seniorconnectioncenter.org,https://seniorconnectioncenter.org/services/elder-helpline/,standard,365,not checked
+claim-bd7864a6d6c7d5c20c175076,svc-research-8ccf45da3b3b1c4562cea6b1,application_url,https://seniorconnectioncenter.org/services/elder-helpline/,https://seniorconnectioncenter.org/services/elder-helpline/,standard,90,not checked
+claim-e0c20c41a550029ba8da54f7,svc-research-8ccf45da3b3b1c4562cea6b1,phone,800-963-5337,https://seniorconnectioncenter.org/services/elder-helpline/,standard,90,not checked
+claim-ae13ee5a2db642db910d1168,svc-research-8ccf45da3b3b1c4562cea6b1,physical_location,8928 Brittany Way Tampa FL 33619 (serves Polk County),https://seniorconnectioncenter.org/services/elder-helpline/,standard,90,not checked
+claim-6bdd6c4d80803fd91f6ebd6b,svc-research-8ccf45da3b3b1c4562cea6b1,service_area,"Polk (plus Hillsborough, Manatee, Hardee, Highlands)",https://seniorconnectioncenter.org/services/elder-helpline/,standard,90,not checked
+claim-1d830c663160f0fcfbf2de40,svc-research-8ccf45da3b3b1c4562cea6b1,eligibility,"Adults aged 60 and older, adults with disabilities, and unpaid family caregivers.",https://seniorconnectioncenter.org/services/elder-helpline/,standard,90,not checked
+claim-489ab93173782f008c659f1c,svc-research-8ccf45da3b3b1c4562cea6b1,cost,Free,https://seniorconnectioncenter.org/services/elder-helpline/,standard,30,not checked
+claim-abc1a68c5a08af129cb4804b,svc-research-8ccf45da3b3b1c4562cea6b1,availability,,https://seniorconnectioncenter.org/services/elder-helpline/,standard,30,not checked
+claim-b4bd31842975d210a6f15e1a,svc-research-8ccf45da3b3b1c4562cea6b1,application_process,,https://seniorconnectioncenter.org/services/elder-helpline/,standard,90,not checked
+claim-76a8213cec6eef058c5ad7ec,svc-research-8ccf45da3b3b1c4562cea6b1,time_sensitive_conditions,,https://seniorconnectioncenter.org/services/elder-helpline/,standard,30,not checked
+claim-79dd830dacc8d9d86487ee7b,svc-research-8d29bc0e59887de05159fb7a,organization,Early Learning Coalition of Osceola County,https://www.elcosceola.org,standard,365,not checked
+claim-48eba6b99d2f09a5430fad21,svc-research-8d29bc0e59887de05159fb7a,program,School Readiness & VPK Programs,https://www.elcosceola.org,standard,365,not checked
+claim-7b58c62995787ba9c323e775,svc-research-8d29bc0e59887de05159fb7a,description,Administers subsidized childcare financial aid and universal free VPK in Osceola County.,https://www.elcosceola.org,standard,365,not checked
+claim-510ff7eed339161f332fcccd,svc-research-8d29bc0e59887de05159fb7a,website,https://www.elcosceola.org,https://www.elcosceola.org,standard,365,not checked
+claim-f817d92caf92b226dedc08c4,svc-research-8d29bc0e59887de05159fb7a,application_url,https://familyservices.floridaearlylearning.com,https://www.elcosceola.org,standard,90,not checked
+claim-9634b5ae7ccb9cbbde9025be,svc-research-8d29bc0e59887de05159fb7a,phone,407-933-5353,https://www.elcosceola.org,standard,90,not checked
+claim-1b494c48a4ebaf50c75f889d,svc-research-8d29bc0e59887de05159fb7a,physical_location,1631 E Vine St Suite E Kissimmee FL 34744,https://www.elcosceola.org,standard,90,not checked
+claim-19034b8bdec04c49fd362af6,svc-research-8d29bc0e59887de05159fb7a,service_area,Osceola,https://www.elcosceola.org,standard,90,not checked
+claim-384c3bd435264e7b539f2a2b,svc-research-8d29bc0e59887de05159fb7a,eligibility,Osceola County residency; income and work/training requirements for School Readiness; age 4 for VPK.,https://www.elcosceola.org,standard,90,not checked
+claim-18cc234b648b52d55c7019e8,svc-research-8d29bc0e59887de05159fb7a,cost,VPK is free; School Readiness has sliding-scale co-pays,https://www.elcosceola.org,standard,30,not checked
+claim-247cd03600b773bb311ab3ad,svc-research-8d29bc0e59887de05159fb7a,availability,,https://www.elcosceola.org,standard,30,not checked
+claim-d7126ace7a0fc4e265f559c8,svc-research-8d29bc0e59887de05159fb7a,application_process,,https://www.elcosceola.org,standard,90,not checked
+claim-71e3ac61afc50600b4524c86,svc-research-8d29bc0e59887de05159fb7a,time_sensitive_conditions,,https://www.elcosceola.org,standard,30,not checked
+claim-675ff0f9acd456cd12fed5db,svc-research-8d2fd04d3535d1cc02fc527c,organization,Habitat for Humanity of Lake-Sumter,https://feedhopenow.org/find-help/community-resources-lake/,standard,365,not checked
+claim-9b8c96908f6f9aa728eb01f2,svc-research-8d2fd04d3535d1cc02fc527c,program,Home Preservation & Critical Repair Program,https://feedhopenow.org/find-help/community-resources-lake/,standard,365,not checked
+claim-992e56119e4523714976ec35,svc-research-8d2fd04d3535d1cc02fc527c,description,"Partners with low-income homeowners in Lake and Sumter counties to complete critical exterior repairs, roof repairs, and accessibility modifications.",https://feedhopenow.org/find-help/community-resources-lake/,standard,365,not checked
+claim-7439eababdae81a3be0a4cab,svc-research-8d2fd04d3535d1cc02fc527c,website,https://www.habitatls.org,https://feedhopenow.org/find-help/community-resources-lake/,standard,365,not checked
+claim-092a75e0cfe099d6eb9746ca,svc-research-8d2fd04d3535d1cc02fc527c,application_url,unknown,https://feedhopenow.org/find-help/community-resources-lake/,standard,90,not checked
+claim-d946960caf3a85531644ebb6,svc-research-8d2fd04d3535d1cc02fc527c,phone,352-483-0410,https://feedhopenow.org/find-help/community-resources-lake/,standard,90,not checked
+claim-c45e7684a7f574560ab33a29,svc-research-8d2fd04d3535d1cc02fc527c,physical_location,710 S Bay St Eustis FL 32726,https://feedhopenow.org/find-help/community-resources-lake/,standard,90,not checked
+claim-1f2d974cb1b19880277f300d,svc-research-8d2fd04d3535d1cc02fc527c,service_area,"Lake, Sumter",https://feedhopenow.org/find-help/community-resources-lake/,standard,90,not checked
+claim-0a6d9e954b417205b12600e4,svc-research-8d2fd04d3535d1cc02fc527c,eligibility,Owner-occupied homeowners in Lake or Sumter counties meeting income thresholds (typically 30%–80% AMI) and willing to partner with Habitat.,https://feedhopenow.org/find-help/community-resources-lake/,standard,90,not checked
+claim-011b56c0f609f50f8225fd59,svc-research-8d2fd04d3535d1cc02fc527c,cost,Low-cost / zero-interest repayment or grant,https://feedhopenow.org/find-help/community-resources-lake/,standard,30,not checked
+claim-782d73b573ff39d6613d013a,svc-research-8d2fd04d3535d1cc02fc527c,availability,,https://feedhopenow.org/find-help/community-resources-lake/,standard,30,not checked
+claim-38967bf16f128cfb7cd14270,svc-research-8d2fd04d3535d1cc02fc527c,application_process,,https://feedhopenow.org/find-help/community-resources-lake/,standard,90,not checked
+claim-f177e9e72fb85fa75ec8a5c8,svc-research-8d2fd04d3535d1cc02fc527c,time_sensitive_conditions,,https://feedhopenow.org/find-help/community-resources-lake/,standard,30,not checked
+claim-b51b6af5eee3a188eb4daa6b,svc-research-8e85f13a1c5339bc1122a279,organization,Our Daily Bread of Bradenton (at Turning Points),https://tpmanatee.org/,standard,365,not checked
+claim-6d6c4d33f2519afa2b6ad308,svc-research-8e85f13a1c5339bc1122a279,program,Daily Hot Community Lunches & Continental Breakfast,https://tpmanatee.org/,standard,365,not checked
+claim-1ae86298d11fa343702808e8,svc-research-8e85f13a1c5339bc1122a279,description,Serves daily continental breakfast and hot midday lunches to unhoused and low-income individuals on the Turning Points campus in Bradenton.,https://tpmanatee.org/,standard,365,not checked
+claim-d7a4010fa161a8354d9c7148,svc-research-8e85f13a1c5339bc1122a279,website,https://tpmanatee.org/,https://tpmanatee.org/,standard,365,not checked
+claim-3aca47b77f882cadee6fbe58,svc-research-8e85f13a1c5339bc1122a279,application_url,https://tpmanatee.org/,https://tpmanatee.org/,standard,90,not checked
+claim-78cbfeb372e8a48b5bb4ec1d,svc-research-8e85f13a1c5339bc1122a279,phone,941-747-1509,https://tpmanatee.org/,standard,90,not checked
+claim-e005501edb99b19680707d6a,svc-research-8e85f13a1c5339bc1122a279,physical_location,701 17th Ave W Bradenton FL 34205,https://tpmanatee.org/,standard,90,not checked
+claim-01d8cf71f42d93138e2d8582,svc-research-8e85f13a1c5339bc1122a279,service_area,Manatee,https://tpmanatee.org/,standard,90,not checked
+claim-921a91f79b7e815eff2caaec,svc-research-8e85f13a1c5339bc1122a279,eligibility,Open to anyone experiencing hunger or homelessness; no ID required for daily meal service.,https://tpmanatee.org/,standard,90,not checked
+claim-eb5376c98c43c6da8b5ae925,svc-research-8e85f13a1c5339bc1122a279,cost,Free,https://tpmanatee.org/,standard,30,not checked
+claim-b4e9abba71617439966a95c0,svc-research-8e85f13a1c5339bc1122a279,availability,,https://tpmanatee.org/,standard,30,not checked
+claim-956a3af0535273d6c57f5136,svc-research-8e85f13a1c5339bc1122a279,application_process,,https://tpmanatee.org/,standard,90,not checked
+claim-cfdae5e78ad5a24bf15f2f3f,svc-research-8e85f13a1c5339bc1122a279,time_sensitive_conditions,,https://tpmanatee.org/,standard,30,not checked
+claim-bae849357877577b9d7249ad,svc-research-8eccb26524b90fd0e9785cec,organization,"Interfaith Emergency Services, Inc.",https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,365,not checked
+claim-aeb94c764bb69d50d2ef190f,svc-research-8eccb26524b90fd0e9785cec,program,Food Distribution Center & Food 4 Kids,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,365,not checked
+claim-73eb1e818e5723aaebd26d96,svc-research-8eccb26524b90fd0e9785cec,description,"Provides emergency grocery boxes, fresh food distributions, and weekend kid-friendly food packs for Marion County residents.",https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,365,not checked
+claim-3c603a0de5933debf3a83107,svc-research-8eccb26524b90fd0e9785cec,website,https://www.iesmarion.org,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,365,not checked
+claim-06a5608fb0319395950c4608,svc-research-8eccb26524b90fd0e9785cec,application_url,unknown,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,90,not checked
+claim-0938b1ed80ec6597b5a38d42,svc-research-8eccb26524b90fd0e9785cec,phone,352-629-8868,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,90,not checked
+claim-aa8abc2ceea018198aa35851,svc-research-8eccb26524b90fd0e9785cec,physical_location,450 NW 2nd St Ocala FL 34475,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,90,not checked
+claim-f585fb9bb9861cf3d61bbbec,svc-research-8eccb26524b90fd0e9785cec,service_area,Marion,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,90,not checked
+claim-d1b1b221f6a88a6bb2de256b,svc-research-8eccb26524b90fd0e9785cec,eligibility,Marion County residency; photo ID and basic household intake required.,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,90,not checked
+claim-33c17fada281cd40232bf992,svc-research-8eccb26524b90fd0e9785cec,cost,Free,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,30,not checked
+claim-0ea3ff82d6ba6555533eda24,svc-research-8eccb26524b90fd0e9785cec,availability,,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,30,not checked
+claim-4093460fb383844ae4ad6909,svc-research-8eccb26524b90fd0e9785cec,application_process,,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,90,not checked
+claim-f2f0483db3f53dcc52a2a255,svc-research-8eccb26524b90fd0e9785cec,time_sensitive_conditions,,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,standard,30,not checked
+claim-6a52d8d3e87bc3091f1e198c,svc-research-8ee8f9fd596cf8950f7a592d,organization,Pasco County Government,https://www.pascocountyfl.gov/services/human_services/index.php,standard,365,not checked
+claim-8db66cf775c04dcf0f474f6a,svc-research-8ee8f9fd596cf8950f7a592d,program,"Pasco County Veteran Services (New Port Richey, Dade City & Land O' Lakes)",https://www.pascocountyfl.gov/services/human_services/index.php,standard,365,not checked
+claim-d80c420377eaa9be176f550b,svc-research-8ee8f9fd596cf8950f7a592d,description,"Assists Pasco County military veterans and surviving spouses at no cost in filing VA disability, pension, healthcare, and burial claims.",https://www.pascocountyfl.gov/services/human_services/index.php,standard,365,not checked
+claim-046dfa49c8d28f4c0941e802,svc-research-8ee8f9fd596cf8950f7a592d,website,https://www.pascocountyfl.gov,https://www.pascocountyfl.gov/services/human_services/index.php,standard,365,not checked
+claim-0d3dc6de63cf3bdf49837ee4,svc-research-8ee8f9fd596cf8950f7a592d,application_url,https://www.pascocountyfl.gov/services/human_services/index.php,https://www.pascocountyfl.gov/services/human_services/index.php,standard,90,not checked
+claim-66ed6e588acde3f371679bf2,svc-research-8ee8f9fd596cf8950f7a592d,phone,727-834-3282,https://www.pascocountyfl.gov/services/human_services/index.php,standard,90,not checked
+claim-4ba98d125f7ea9c46b748926,svc-research-8ee8f9fd596cf8950f7a592d,physical_location,8620 Galen Wilson Blvd Port Richey FL 34668 (plus Dade City and Land O' Lakes offices),https://www.pascocountyfl.gov/services/human_services/index.php,standard,90,not checked
+claim-be4ebf0d2b75edfb57132828,svc-research-8ee8f9fd596cf8950f7a592d,service_area,Pasco,https://www.pascocountyfl.gov/services/human_services/index.php,standard,90,not checked
+claim-09d7336a8d1b1d8379961419,svc-research-8ee8f9fd596cf8950f7a592d,eligibility,Veterans and eligible dependents residing in Pasco County.,https://www.pascocountyfl.gov/services/human_services/index.php,standard,90,not checked
+claim-5e85ac4b9b623f4925e5b572,svc-research-8ee8f9fd596cf8950f7a592d,cost,Free,https://www.pascocountyfl.gov/services/human_services/index.php,standard,30,not checked
+claim-a28ee0ec2da1291cc5666e91,svc-research-8ee8f9fd596cf8950f7a592d,availability,,https://www.pascocountyfl.gov/services/human_services/index.php,standard,30,not checked
+claim-3ac3b9ecd9939aaf71058774,svc-research-8ee8f9fd596cf8950f7a592d,application_process,,https://www.pascocountyfl.gov/services/human_services/index.php,standard,90,not checked
+claim-6d6b1cb2284720666a478b5f,svc-research-8ee8f9fd596cf8950f7a592d,time_sensitive_conditions,,https://www.pascocountyfl.gov/services/human_services/index.php,standard,30,not checked
+claim-09b946f63fa11b2ae86641e2,svc-research-8f09669d1f7ecdc8e77cf9c1,organization,Early Learning Coalition of Northwest Florida,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,365,not checked
+claim-9b1f30e25fb2c00b139355a3,svc-research-8f09669d1f7ecdc8e77cf9c1,program,"Bay, Jackson & Washington School Readiness (Childcare Subsidy) & VPK Programs",https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,365,not checked
+claim-c048562df1d501a36615999c,svc-research-8f09669d1f7ecdc8e77cf9c1,description,"Administers state School Readiness childcare tuition subsidies for working low-income families and universal free Voluntary Prekindergarten (VPK) across Bay, Jackson, and Washington counties.",https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,365,not checked
+claim-2e8ce2e840d4b75b47dacc87,svc-research-8f09669d1f7ecdc8e77cf9c1,website,https://elcnwf.org,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,365,not checked
+claim-2921001633d5eaee07b2015a,svc-research-8f09669d1f7ecdc8e77cf9c1,application_url,https://elcnwf.org/,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,90,not checked
+claim-8925c9e94dfb1754c4dd9aa0,svc-research-8f09669d1f7ecdc8e77cf9c1,phone,850-747-5400,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,90,not checked
+claim-87955bb76c3a8c188f726acf,svc-research-8f09669d1f7ecdc8e77cf9c1,physical_location,"703 W 15th St Panama City FL 32401 (serves Bay, Jackson, and Washington counties)",https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,90,not checked
+claim-533425054130c0c08633b299,svc-research-8f09669d1f7ecdc8e77cf9c1,service_area,"Bay, Jackson, Washington (plus Calhoun, Franklin, Gulf, Holmes)",https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,90,not checked
+claim-1e636af1d42f444a388534cb,svc-research-8f09669d1f7ecdc8e77cf9c1,eligibility,County residency; work/education and income eligibility for School Readiness; age 4 for VPK.,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,90,not checked
+claim-5baf1bf1411891aaed20a55d,svc-research-8f09669d1f7ecdc8e77cf9c1,cost,VPK is free; School Readiness requires sliding-scale parent co-pay,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,30,not checked
+claim-89026edaf97e4fe1c5c04373,svc-research-8f09669d1f7ecdc8e77cf9c1,availability,,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,30,not checked
+claim-fb6cdd25a6675dfd5f957c63,svc-research-8f09669d1f7ecdc8e77cf9c1,application_process,,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,90,not checked
+claim-60426aa880c223a84fa0d9f9,svc-research-8f09669d1f7ecdc8e77cf9c1,time_sensitive_conditions,,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf,standard,30,not checked
+claim-1289cf7629561d51e7021095,svc-research-8f09f5c56f94b9725ef00581,organization,GoPasco (Pasco County Public Transportation),https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,365,not checked
+claim-48b6a62e1ca829936df4945e,svc-research-8f09f5c56f94b9725ef00581,program,GoPasco Fixed-Route Bus & Demand-Response Paratransit (TD / ADA / OAA),https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,365,not checked
+claim-cc907992f0e6f1f3b1f51219,svc-research-8f09f5c56f94b9725ef00581,description,"Operates public bus routes across Pasco County plus door-to-door paratransit rides for Transportation Disadvantaged (TD), ADA disabled, and senior (60+) riders.",https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,365,not checked
+claim-c67158062be166af8a7dc747,svc-research-8f09f5c56f94b9725ef00581,website,https://www.pascocountyfl.gov,https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,365,not checked
+claim-d1c9def295feb6f4d6236fd3,svc-research-8f09f5c56f94b9725ef00581,application_url,https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,90,not checked
+claim-39a531fb4b6b9c78fbbca125,svc-research-8f09f5c56f94b9725ef00581,phone,727-834-3322,https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,90,not checked
+claim-be0e1dbe74e4aa325f184b1a,svc-research-8f09f5c56f94b9725ef00581,physical_location,8620 Galen Wilson Blvd Port Richey FL 34668,https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,90,not checked
+claim-a7211eb1b4c3f6b5499bb8eb,svc-research-8f09f5c56f94b9725ef00581,service_area,Pasco,https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,90,not checked
+claim-ed348e94f4f5b7dc824b562b,svc-research-8f09f5c56f94b9725ef00581,eligibility,"Fixed routes open to general public; paratransit requires mailed paper application and income (TD), disability (ADA), or age 60+ (OAA) verification.",https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,90,not checked
+claim-b3495a54122fde3dd584bba1,svc-research-8f09f5c56f94b9725ef00581,cost,$0 to $3.00 per paratransit trip (cash only); TD fixed-route bus passes mailed to approved riders,https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,30,not checked
+claim-f1abc0a115b8feed1523cbac,svc-research-8f09f5c56f94b9725ef00581,availability,,https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,30,not checked
+claim-2f3787e46785c57f1243dff8,svc-research-8f09f5c56f94b9725ef00581,application_process,,https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,90,not checked
+claim-266a9c8abeb40ac26fa9aa59,svc-research-8f09f5c56f94b9725ef00581,time_sensitive_conditions,,https://www.pascocountyfl.gov/services/gopasco/paratransit/index.php,standard,30,not checked
+claim-6eac04978087811987430933,svc-research-8f8a490f52545f637cd200d4,organization,"LEASH, Inc. (Lake County Animal Shelter Support)",https://www.uwls.org/help-in-lake-county-florida/,standard,365,not checked
+claim-f144f6dbb19b5270aff17c36,svc-research-8f8a490f52545f637cd200d4,program,Low-Cost Spay/Neuter & Community Pet Support,https://www.uwls.org/help-in-lake-county-florida/,standard,365,not checked
+claim-a13cee8c6f5430a8843dcb3f,svc-research-8f8a490f52545f637cd200d4,description,"Nonprofit partner supporting Lake County Animal Shelter with spay/neuter vouchers, emergency veterinary medical funds, and pet retention resources.",https://www.uwls.org/help-in-lake-county-florida/,standard,365,not checked
+claim-95ed4525013e755bd8aa2a10,svc-research-8f8a490f52545f637cd200d4,website,https://www.leashinc.org,https://www.uwls.org/help-in-lake-county-florida/,standard,365,not checked
+claim-21c3114ecbd31fc351183a91,svc-research-8f8a490f52545f637cd200d4,application_url,unknown,https://www.uwls.org/help-in-lake-county-florida/,standard,90,not checked
+claim-1f68556a264e9b9cd40b08e1,svc-research-8f8a490f52545f637cd200d4,phone,352-343-9688,https://www.uwls.org/help-in-lake-county-florida/,standard,90,not checked
+claim-67b0efd93244f7fbd23ac936,svc-research-8f8a490f52545f637cd200d4,physical_location,12280 County Rd 448 Tavares FL 32778,https://www.uwls.org/help-in-lake-county-florida/,standard,90,not checked
+claim-edc4ecf327a1c7bbbc1ab2ef,svc-research-8f8a490f52545f637cd200d4,service_area,Lake,https://www.uwls.org/help-in-lake-county-florida/,standard,90,not checked
+claim-22e5b64f46d97fcc851c2922,svc-research-8f8a490f52545f637cd200d4,eligibility,Lake County residents; financial need screening for subsidized spay/neuter or emergency medical grants.,https://www.uwls.org/help-in-lake-county-florida/,standard,90,not checked
+claim-3d007fb987e897a273c8734b,svc-research-8f8a490f52545f637cd200d4,cost,Free or low-cost subsidized fees,https://www.uwls.org/help-in-lake-county-florida/,standard,30,not checked
+claim-23abc1fbb0622b62972841ac,svc-research-8f8a490f52545f637cd200d4,availability,,https://www.uwls.org/help-in-lake-county-florida/,standard,30,not checked
+claim-e9e5290efa4436e50096f5b9,svc-research-8f8a490f52545f637cd200d4,application_process,,https://www.uwls.org/help-in-lake-county-florida/,standard,90,not checked
+claim-eb0780e7a5b8d0da2a2ce9d9,svc-research-8f8a490f52545f637cd200d4,time_sensitive_conditions,,https://www.uwls.org/help-in-lake-county-florida/,standard,30,not checked
+claim-b08e223cefc38e53f4cd4432,svc-research-8fadadbc3dd8e9e8a04cbb31,organization,"Suwannee River Economic Council, Inc. (SREC)",https://srecinc.org/service-areas/lafayette-county/,standard,365,not checked
+claim-833c64d5a7ee52b5025bb8ff,svc-research-8fadadbc3dd8e9e8a04cbb31,program,Lafayette County Transportation Disadvantaged Door-to-Door Transit,https://srecinc.org/service-areas/lafayette-county/,standard,365,not checked
+claim-9615c6b6b1aaec3969f18beb,svc-research-8fadadbc3dd8e9e8a04cbb31,description,"Designated Community Transportation Coordinator providing advance-reservation door-to-door rides for medical appointments, meal sites, pharmacies, and shopping in Lafayette County.",https://srecinc.org/service-areas/lafayette-county/,standard,365,not checked
+claim-3914bb12247950f1c01912b1,svc-research-8fadadbc3dd8e9e8a04cbb31,website,https://srecinc.org,https://srecinc.org/service-areas/lafayette-county/,standard,365,not checked
+claim-ac6ea53e81a931ba48b1cc3a,svc-research-8fadadbc3dd8e9e8a04cbb31,application_url,https://srecinc.org/service-areas/lafayette-county/,https://srecinc.org/service-areas/lafayette-county/,standard,90,not checked
+claim-45a49506d86a2d12624e5a83,svc-research-8fadadbc3dd8e9e8a04cbb31,phone,844-496-0624,https://srecinc.org/service-areas/lafayette-county/,standard,90,not checked
+claim-2eb8c119a19bec4191985114,svc-research-8fadadbc3dd8e9e8a04cbb31,physical_location,114 SW Community Circle Mayo FL 32066,https://srecinc.org/service-areas/lafayette-county/,standard,90,not checked
+claim-f8cda2326256597b9cd3db75,svc-research-8fadadbc3dd8e9e8a04cbb31,service_area,"Lafayette (plus Bradford, Dixie, Gilchrist, Union)",https://srecinc.org/service-areas/lafayette-county/,standard,90,not checked
+claim-f540c393b55aa8bae0c01f47,svc-research-8fadadbc3dd8e9e8a04cbb31,eligibility,"Lafayette County residents who are elderly, disabled, or low-income Transportation Disadvantaged riders.",https://srecinc.org/service-areas/lafayette-county/,standard,90,not checked
+claim-4b9d6f6f3fda28a20778dc9c,svc-research-8fadadbc3dd8e9e8a04cbb31,cost,Low-cost per-trip fare / TD sponsorship,https://srecinc.org/service-areas/lafayette-county/,standard,30,not checked
+claim-c1a6d8660f50e47ddc23db7d,svc-research-8fadadbc3dd8e9e8a04cbb31,availability,,https://srecinc.org/service-areas/lafayette-county/,standard,30,not checked
+claim-90b57a05d0c878df6ea85951,svc-research-8fadadbc3dd8e9e8a04cbb31,application_process,,https://srecinc.org/service-areas/lafayette-county/,standard,90,not checked
+claim-b7e57b46005870196097cc1c,svc-research-8fadadbc3dd8e9e8a04cbb31,time_sensitive_conditions,,https://srecinc.org/service-areas/lafayette-county/,standard,30,not checked
+claim-0b3ccdf5bd04275f750d52ae,svc-research-8fe203158439b9bf50ae7543,organization,Northeast Florida Community Action Agency (NFCAA),https://nfcaa.net/programs/,standard,365,not checked
+claim-35cd1a40a76c2b8b91a63249,svc-research-8fe203158439b9bf50ae7543,program,"Low-Income Home Energy Assistance Program (LIHEAP) — St. Johns, Putnam & Baker",https://nfcaa.net/programs/,standard,365,not checked
+claim-eb581b31aad9966b3c4185e9,svc-research-8fe203158439b9bf50ae7543,description,"Administers federal LIHEAP utility bill payments and Family Self-Sufficiency support for low-income households across St. Johns, Putnam, and Baker counties.",https://nfcaa.net/programs/,standard,365,not checked
+claim-4c2e49c811efc76e9ebe4a1f,svc-research-8fe203158439b9bf50ae7543,website,https://nfcaa.net/,https://nfcaa.net/programs/,standard,365,not checked
+claim-7b8a85bdd7aab467c6db2c00,svc-research-8fe203158439b9bf50ae7543,application_url,https://nfcaa.net/programs/,https://nfcaa.net/programs/,standard,90,not checked
+claim-0cb393090d8f6c93b88af38b,svc-research-8fe203158439b9bf50ae7543,phone,904-362-8052,https://nfcaa.net/programs/,standard,90,not checked
+claim-1e3877c824ac0d25fb6b967e,svc-research-8fe203158439b9bf50ae7543,physical_location,Baker County Service Center: 84 W Lowder St Macclenny FL 32063 (Putnam office: 386-385-3954; St. Johns outreach),https://nfcaa.net/programs/,standard,90,not checked
+claim-df14fd2bc2b033e608219a63,svc-research-8fe203158439b9bf50ae7543,service_area,"St. Johns, Putnam, Baker (plus Clay, Duval, Flagler, Nassau)",https://nfcaa.net/programs/,standard,90,not checked
+claim-d10aac8fcae0ee3dfb576c7c,svc-research-8fe203158439b9bf50ae7543,eligibility,Residency in covered counties; household income within federal LIHEAP/CSBG poverty guidelines; active residential utility bill.,https://nfcaa.net/programs/,standard,90,not checked
+claim-aeca0d5b36f11bb78e89aaf1,svc-research-8fe203158439b9bf50ae7543,cost,Free,https://nfcaa.net/programs/,standard,30,not checked
+claim-5cc815e825c1b53661073020,svc-research-8fe203158439b9bf50ae7543,availability,,https://nfcaa.net/programs/,standard,30,not checked
+claim-c285dc935021d217c5f44259,svc-research-8fe203158439b9bf50ae7543,application_process,,https://nfcaa.net/programs/,standard,90,not checked
+claim-53899e90c64d62af241b8509,svc-research-8fe203158439b9bf50ae7543,time_sensitive_conditions,,https://nfcaa.net/programs/,standard,30,not checked
+claim-6922ff235b958d608ed473ce,svc-research-9011c3daef93e02a2d34c86d,organization,"Area Agency on Aging of Pasco-Pinellas, Inc. (AAAPP)",https://agingcarefl.org/get-help/,standard,365,not checked
+claim-450483fd941ae39454a4f5d0,svc-research-9011c3daef93e02a2d34c86d,program,"Pasco & Pinellas Elder Helpline, SHINE & Caregiver Support",https://agingcarefl.org/get-help/,standard,365,not checked
+claim-2da14bb7bced39a099a9ba8f,svc-research-9011c3daef93e02a2d34c86d,description,"Designated Aging & Disability Resource Center for Pasco and Pinellas counties providing resource navigation, SHINE Medicare counseling, caregiver support, and long-term care screening.",https://agingcarefl.org/get-help/,standard,365,not checked
+claim-ee220d1bfe9e52193c4dea84,svc-research-9011c3daef93e02a2d34c86d,website,https://agingcarefl.org,https://agingcarefl.org/get-help/,standard,365,not checked
+claim-4423317f96eea40f478657d5,svc-research-9011c3daef93e02a2d34c86d,application_url,https://agingcarefl.org/get-help/,https://agingcarefl.org/get-help/,standard,90,not checked
+claim-23e2f4a3fbadf84287b2da70,svc-research-9011c3daef93e02a2d34c86d,phone,800-963-5337,https://agingcarefl.org/get-help/,standard,90,not checked
+claim-5ebeee16e29f504c7a8549ea,svc-research-9011c3daef93e02a2d34c86d,physical_location,9549 Koger Blvd Suite 100 St. Petersburg FL 33702 (serves Pasco and Pinellas),https://agingcarefl.org/get-help/,standard,90,not checked
+claim-0ac50881dec8ed36faca1646,svc-research-9011c3daef93e02a2d34c86d,service_area,"Pinellas, Pasco",https://agingcarefl.org/get-help/,standard,90,not checked
+claim-1eefa9566f69d7165d3a5b31,svc-research-9011c3daef93e02a2d34c86d,eligibility,"Adults aged 60 and older, adults with disabilities, and family caregivers in Pasco or Pinellas counties.",https://agingcarefl.org/get-help/,standard,90,not checked
+claim-36d55537d4df0d9a68e92da1,svc-research-9011c3daef93e02a2d34c86d,cost,Free,https://agingcarefl.org/get-help/,standard,30,not checked
+claim-3631b46c2aa389cd4277bb99,svc-research-9011c3daef93e02a2d34c86d,availability,,https://agingcarefl.org/get-help/,standard,30,not checked
+claim-04d43c02881c166bc758c366,svc-research-9011c3daef93e02a2d34c86d,application_process,,https://agingcarefl.org/get-help/,standard,90,not checked
+claim-2e9052d621a0320d71206c3e,svc-research-9011c3daef93e02a2d34c86d,time_sensitive_conditions,,https://agingcarefl.org/get-help/,standard,30,not checked
+claim-581f4da7b47165cbc1e0b287,svc-research-90713e806852c457d10477cb,organization,Lutheran Services Florida (LSF),https://www.lsfnet.org,standard,365,not checked
+claim-dddf5e3433ebf42ee87e7184,svc-research-90713e806852c457d10477cb,program,"Statewide Refugee/Entrant Assistance, Head Start, Guardianship & Behavioral Health Network",https://www.lsfnet.org,standard,365,not checked
+claim-81908cdead3e6121977fb688,svc-research-90713e806852c457d10477cb,description,"Statewide human services nonprofit providing refugee/Cuban-Haitian entrant cash, employment, ESOL, and immigration support alongside Head Start, public guardianship, and substance use/mental health programs across Florida.",https://www.lsfnet.org,standard,365,not checked
+claim-ee58f172c5752aada7dddda3,svc-research-90713e806852c457d10477cb,website,https://www.lsfnet.org,https://www.lsfnet.org,standard,365,not checked
+claim-1ee8dea9cef4fcd7c7b09c95,svc-research-90713e806852c457d10477cb,application_url,unknown,https://www.lsfnet.org,standard,90,not checked
+claim-311dfa3a91f94333e5bcb9ab,svc-research-90713e806852c457d10477cb,phone,813-875-1408,https://www.lsfnet.org,standard,90,not checked
+claim-d4578f64e8dcd9adae2ee717,svc-research-90713e806852c457d10477cb,physical_location,3627 W Waters Ave Tampa FL 33614 (regional service centers across Florida),https://www.lsfnet.org,standard,90,not checked
+claim-bb20d83336e51509d70941ae,svc-research-90713e806852c457d10477cb,service_area,"Statewide (regional offices across North, Central, Southwest, and South Florida)",https://www.lsfnet.org,standard,90,not checked
+claim-b7da281e5f05962deb933d55,svc-research-90713e806852c457d10477cb,eligibility,Eligibility varies by program (refugee/entrant status for refugee services; low-income criteria for Head Start; court appointment for guardianship).,https://www.lsfnet.org,standard,90,not checked
+claim-33eb87c5bcef84334e82d8ad,svc-research-90713e806852c457d10477cb,cost,Free (nominal fees may apply for select immigration filings),https://www.lsfnet.org,standard,30,not checked
+claim-937ea6b118040cb882db4d5b,svc-research-90713e806852c457d10477cb,availability,,https://www.lsfnet.org,standard,30,not checked
+claim-a7fbd606e0aa48a9e0ef2da1,svc-research-90713e806852c457d10477cb,application_process,,https://www.lsfnet.org,standard,90,not checked
+claim-1163329e806c911291cd9ad2,svc-research-90713e806852c457d10477cb,time_sensitive_conditions,,https://www.lsfnet.org,standard,30,not checked
+claim-e254284bc98ad67d204a6d9d,svc-research-908b8586fbe9a3cbdfce59e9,organization,Habitat for Humanity of Lee and Hendry Counties,https://swfl-coalition.org/lee-county/lee-county-resources/,standard,365,not checked
+claim-18e400d741136d9ac4121db8,svc-research-908b8586fbe9a3cbdfce59e9,program,"Owner-Occupied Home Repair, Hurricane Recovery, Housing Counseling & Affordable/Senior Housing",https://swfl-coalition.org/lee-county/lee-county-resources/,standard,365,not checked
+claim-2b450828391dd0c9457df303,svc-research-908b8586fbe9a3cbdfce59e9,description,"Provides owner-occupied home repair, hurricane recovery, housing counseling, affordable homebuyer programs, and senior housing rentals (55+) across Lee and Hendry counties.",https://swfl-coalition.org/lee-county/lee-county-resources/,standard,365,not checked
+claim-420d2379b506850021bb8836,svc-research-908b8586fbe9a3cbdfce59e9,website,https://habitat4humanity.org,https://swfl-coalition.org/lee-county/lee-county-resources/,standard,365,not checked
+claim-2fb98fc59c75ed839c8ce22e,svc-research-908b8586fbe9a3cbdfce59e9,application_url,unknown,https://swfl-coalition.org/lee-county/lee-county-resources/,standard,90,not checked
+claim-5e508c5dc9633659a61e2c53,svc-research-908b8586fbe9a3cbdfce59e9,phone,239-652-0434,https://swfl-coalition.org/lee-county/lee-county-resources/,standard,90,not checked
+claim-79ce0d936276cd52cfb6e028,svc-research-908b8586fbe9a3cbdfce59e9,physical_location,Serves Lee and Hendry counties,https://swfl-coalition.org/lee-county/lee-county-resources/,standard,90,not checked
+claim-047d5d46679b82ecba8e7ae4,svc-research-908b8586fbe9a3cbdfce59e9,service_area,"Lee, Hendry",https://swfl-coalition.org/lee-county/lee-county-resources/,standard,90,not checked
+claim-9f657951f9fa516ff47fbd31,svc-research-908b8586fbe9a3cbdfce59e9,eligibility,"Eligible low-income homeowners, seniors (55+ for senior rentals), or homebuyers meeting program criteria; hours listed as Mon–Fri 8:00 AM–4:30 PM.",https://swfl-coalition.org/lee-county/lee-county-resources/,standard,90,not checked
+claim-d20f2f88124b04e66031441e,svc-research-908b8586fbe9a3cbdfce59e9,cost,Program-dependent (low-cost/subsidized or free repair/recovery grants),https://swfl-coalition.org/lee-county/lee-county-resources/,standard,30,not checked
+claim-69c120ef308140bb1a358d4f,svc-research-908b8586fbe9a3cbdfce59e9,availability,,https://swfl-coalition.org/lee-county/lee-county-resources/,standard,30,not checked
+claim-a46c33588194c65fe8094b8f,svc-research-908b8586fbe9a3cbdfce59e9,application_process,,https://swfl-coalition.org/lee-county/lee-county-resources/,standard,90,not checked
+claim-ce6febff9b6dd95633f8e0a8,svc-research-908b8586fbe9a3cbdfce59e9,time_sensitive_conditions,,https://swfl-coalition.org/lee-county/lee-county-resources/,standard,30,not checked
+claim-01b07888ea8625fc3cf82ec2,svc-research-90d3767fddca662e5dd17293,organization,Brevard County Government,https://feedhopenow.org/find-help/community-resources-brevard/,standard,365,not checked
+claim-cfd7028b60a10d4ed156a4be,svc-research-90d3767fddca662e5dd17293,program,Brevard County Veterans Services Office,https://feedhopenow.org/find-help/community-resources-brevard/,standard,365,not checked
+claim-79b314d777fdc36afdf50048,svc-research-90d3767fddca662e5dd17293,description,"Accredited County Veteran Service Officers provide free assistance with VA disability claims, pensions, healthcare enrollment, and survivor benefits.",https://feedhopenow.org/find-help/community-resources-brevard/,standard,365,not checked
+claim-4235f211a425cfa3ba03fce5,svc-research-90d3767fddca662e5dd17293,website,https://www.brevardfl.gov,https://feedhopenow.org/find-help/community-resources-brevard/,standard,365,not checked
+claim-41d7699d9975e6845370b20f,svc-research-90d3767fddca662e5dd17293,application_url,https://www.brevardfl.gov/VeteransServices,https://feedhopenow.org/find-help/community-resources-brevard/,standard,90,not checked
+claim-953e0447212b128687c6669a,svc-research-90d3767fddca662e5dd17293,phone,321-633-2012,https://feedhopenow.org/find-help/community-resources-brevard/,standard,90,not checked
+claim-169934374118e4e36b714b5b,svc-research-90d3767fddca662e5dd17293,physical_location,2725 Judge Fran Jamieson Way Building B Suite 205 Viera FL 32940,https://feedhopenow.org/find-help/community-resources-brevard/,standard,90,not checked
+claim-d2274b5d037aa41157033b97,svc-research-90d3767fddca662e5dd17293,service_area,Brevard,https://feedhopenow.org/find-help/community-resources-brevard/,standard,90,not checked
+claim-a7c7c517d78a3b43eacde605,svc-research-90d3767fddca662e5dd17293,eligibility,Military veterans and eligible spouses/dependents residing in Brevard County.,https://feedhopenow.org/find-help/community-resources-brevard/,standard,90,not checked
+claim-caf4ecad443aa7ed93c99328,svc-research-90d3767fddca662e5dd17293,cost,Free,https://feedhopenow.org/find-help/community-resources-brevard/,standard,30,not checked
+claim-f44dec4a11e3c385d592a8d9,svc-research-90d3767fddca662e5dd17293,availability,,https://feedhopenow.org/find-help/community-resources-brevard/,standard,30,not checked
+claim-c57eb969234f1becb8f21efe,svc-research-90d3767fddca662e5dd17293,application_process,,https://feedhopenow.org/find-help/community-resources-brevard/,standard,90,not checked
+claim-afcc1f4a43b43f2f865fd478,svc-research-90d3767fddca662e5dd17293,time_sensitive_conditions,,https://feedhopenow.org/find-help/community-resources-brevard/,standard,30,not checked
+claim-aed4e8071f56300fb4882479,svc-research-92e0540da2de74057455d080,organization,First United Methodist Church of Port St. Joe,https://gulffranklin.com/food/,standard,365,not checked
+claim-284d3c9ad056a850f493ae8c,svc-research-92e0540da2de74057455d080,program,Two Fish Food Market,https://gulffranklin.com/food/,standard,365,not checked
+claim-1e5bd0e753ad5e09819ebb63,svc-research-92e0540da2de74057455d080,description,Local food pantry ministry distributing groceries and pantry staples in Port St. Joe.,https://gulffranklin.com/food/,standard,365,not checked
+claim-b14eddd4e5880a4d000d9c7e,svc-research-92e0540da2de74057455d080,website,unknown,https://gulffranklin.com/food/,standard,365,not checked
+claim-eb2e820c6a9110e7aae1388a,svc-research-92e0540da2de74057455d080,application_url,unknown,https://gulffranklin.com/food/,standard,90,not checked
+claim-9edc5202cf0c28d446adfdc0,svc-research-92e0540da2de74057455d080,phone,850-227-1724,https://gulffranklin.com/food/,standard,90,not checked
+claim-eb7806fb278199d39a219004,svc-research-92e0540da2de74057455d080,physical_location,212 Williams Ave Port St. Joe FL 32456,https://gulffranklin.com/food/,standard,90,not checked
+claim-73d8e3b5f8f8193f5d79a4a5,svc-research-92e0540da2de74057455d080,service_area,Gulf (Port St. Joe / South Gulf focus),https://gulffranklin.com/food/,standard,90,not checked
+claim-efafe5b52593ed455c4ca750,svc-research-92e0540da2de74057455d080,eligibility,Gulf County residents experiencing food insecurity.,https://gulffranklin.com/food/,standard,90,not checked
+claim-c7defeb5cb8ffdd6e43e5497,svc-research-92e0540da2de74057455d080,cost,Free,https://gulffranklin.com/food/,standard,30,not checked
+claim-c456fb3ab65a6dd2af11be59,svc-research-92e0540da2de74057455d080,availability,,https://gulffranklin.com/food/,standard,30,not checked
+claim-3cc2bf2b9320108be0b85c0b,svc-research-92e0540da2de74057455d080,application_process,,https://gulffranklin.com/food/,standard,90,not checked
+claim-2b332b92f89d0661613992a8,svc-research-92e0540da2de74057455d080,time_sensitive_conditions,,https://gulffranklin.com/food/,standard,30,not checked
+claim-85e83db0126336b1826ce42c,svc-research-930c54f042f678b53c208f0c,organization,Florida Department of Elder Affairs (DOEA),https://www.floridashine.org/Contact-Us.aspx,standard,365,not checked
+claim-5ad1a2fcfb2c4538b8f1d859,svc-research-930c54f042f678b53c208f0c,program,SHINE (Serving Health Insurance Needs of Elders — Free Medicare Counseling),https://www.floridashine.org/Contact-Us.aspx,standard,365,not checked
+claim-33f1a03e4acbc6ba9762bff1,svc-research-930c54f042f678b53c208f0c,description,"Provides free, unbiased, one-on-one Medicare, Medigap, Medicare Advantage, Part D prescription drug, and Medicare Savings Program / Extra Help counseling via trained volunteer counselors statewide.",https://www.floridashine.org/Contact-Us.aspx,standard,365,not checked
+claim-b2bc315a4dd3bcdd635cbdde,svc-research-930c54f042f678b53c208f0c,website,https://www.floridashine.org,https://www.floridashine.org/Contact-Us.aspx,standard,365,not checked
+claim-cf8a304afc79bfaf7b1eebaa,svc-research-930c54f042f678b53c208f0c,application_url,https://www.floridashine.org/Contact-Us.aspx,https://www.floridashine.org/Contact-Us.aspx,standard,90,not checked
+claim-2f2f9f15de9a6ee93b2d7841,svc-research-930c54f042f678b53c208f0c,phone,800-963-5337,https://www.floridashine.org/Contact-Us.aspx,standard,90,not checked
+claim-b1725a80e450ff667b4cf750,svc-research-930c54f042f678b53c208f0c,physical_location,"Statewide via telephone, virtual counseling, and local Aging & Disability Resource Centers",https://www.floridashine.org/Contact-Us.aspx,standard,90,not checked
+claim-317a459dc846233f07cb9fc6,svc-research-930c54f042f678b53c208f0c,service_area,Statewide (All 67 Florida counties),https://www.floridashine.org/Contact-Us.aspx,standard,90,not checked
+claim-b06b35c2fdd4de57d6809da7,svc-research-930c54f042f678b53c208f0c,eligibility,"Medicare beneficiaries, individuals approaching Medicare eligibility, and family caregivers in Florida.",https://www.floridashine.org/Contact-Us.aspx,standard,90,not checked
+claim-adaa91b3a77d0ed1373d0ffc,svc-research-930c54f042f678b53c208f0c,cost,Free,https://www.floridashine.org/Contact-Us.aspx,standard,30,not checked
+claim-6cb1903e76e535b7084f5e52,svc-research-930c54f042f678b53c208f0c,availability,,https://www.floridashine.org/Contact-Us.aspx,standard,30,not checked
+claim-442b913b4747a0c805c73da1,svc-research-930c54f042f678b53c208f0c,application_process,,https://www.floridashine.org/Contact-Us.aspx,standard,90,not checked
+claim-3a5ccfcf619c44c06aaa4a3d,svc-research-930c54f042f678b53c208f0c,time_sensitive_conditions,,https://www.floridashine.org/Contact-Us.aspx,standard,30,not checked
+claim-c2ba80bda18e7aa1e6b2e53d,svc-research-93c5979b6eb8478a98b5f4e0,organization,"Florida Department of Health in St. Johns, Putnam & Baker Counties",https://www.floridahealth.gov/programs-and-services/wic/,standard,365,not checked
+claim-5a64e48580e6501277049c51,svc-research-93c5979b6eb8478a98b5f4e0,program,"Special Supplemental Nutrition Program for Women, Infants, and Children (WIC)",https://www.floridahealth.gov/programs-and-services/wic/,standard,365,not checked
+claim-3d323bd0bfe767e5edfd0ea3,svc-research-93c5979b6eb8478a98b5f4e0,description,"Provides nutrition counseling, breastfeeding support, and EBT benefits for healthy groceries and infant formula at county health department WIC offices.",https://www.floridahealth.gov/programs-and-services/wic/,standard,365,not checked
+claim-2e3891b5c5eab80f2d8cfc85,svc-research-93c5979b6eb8478a98b5f4e0,website,https://www.floridahealth.gov,https://www.floridahealth.gov/programs-and-services/wic/,standard,365,not checked
+claim-360bce43e0d8df7b704bfd2c,svc-research-93c5979b6eb8478a98b5f4e0,application_url,https://www.floridahealth.gov/programs-and-services/wic/,https://www.floridahealth.gov/programs-and-services/wic/,standard,90,not checked
+claim-ffacbbbf89c271f870ce0c32,svc-research-93c5979b6eb8478a98b5f4e0,phone,800-342-3556,https://www.floridahealth.gov/programs-and-services/wic/,standard,90,not checked
+claim-8c59a855fe38ad0167aedc62,svc-research-93c5979b6eb8478a98b5f4e0,physical_location,"County Health Department WIC clinics in St. Augustine (904-209-3250), Palatka, and Macclenny",https://www.floridahealth.gov/programs-and-services/wic/,standard,90,not checked
+claim-19f2caac55a1625a198cc47c,svc-research-93c5979b6eb8478a98b5f4e0,service_area,"St. Johns, Putnam, Baker (Statewide)",https://www.floridahealth.gov/programs-and-services/wic/,standard,90,not checked
+claim-b64503219230c843483adeef,svc-research-93c5979b6eb8478a98b5f4e0,eligibility,"Pregnant, postpartum, or breastfeeding women, infants, and children under age 5; Florida residency; income at or below 185% FPL or enrollment in Medicaid/SNAP/TANF.",https://www.floridahealth.gov/programs-and-services/wic/,standard,90,not checked
+claim-069a03b21324c1949a1ccb2d,svc-research-93c5979b6eb8478a98b5f4e0,cost,Free,https://www.floridahealth.gov/programs-and-services/wic/,standard,30,not checked
+claim-9cc4d222cb4064cdf8381f58,svc-research-93c5979b6eb8478a98b5f4e0,availability,,https://www.floridahealth.gov/programs-and-services/wic/,standard,30,not checked
+claim-98ea4a8d94e6399c2fe8bba1,svc-research-93c5979b6eb8478a98b5f4e0,application_process,,https://www.floridahealth.gov/programs-and-services/wic/,standard,90,not checked
+claim-6a7998c92940b70760552392,svc-research-93c5979b6eb8478a98b5f4e0,time_sensitive_conditions,,https://www.floridahealth.gov/programs-and-services/wic/,standard,30,not checked
+claim-ad486a9c7fe1f3d469b3c3f8,svc-research-93ece22fa9f706d3c7e4c83d,organization,First Methodist Church of Wauchula / St. Michael Outreach Center,https://pd10.org/hardee-community-resources-2/,standard,365,not checked
+claim-bd3a161f3e6a31797931e282,svc-research-93ece22fa9f706d3c7e4c83d,program,Wauchula Local Food Pantries,https://pd10.org/hardee-community-resources-2/,standard,365,not checked
+claim-c9a0c1c46b25bb2657faa224,svc-research-93ece22fa9f706d3c7e4c83d,description,Local church food pantries distributing supplemental groceries to Hardee County families in Wauchula (First Methodist at 207 N 7th Ave; St. Michael Outreach at 408 Heard Bridge Rd).,https://pd10.org/hardee-community-resources-2/,standard,365,not checked
+claim-ea9d9935d58e64c7d979863a,svc-research-93ece22fa9f706d3c7e4c83d,website,unknown,https://pd10.org/hardee-community-resources-2/,standard,365,not checked
+claim-5b680cd913805ed728be4ffd,svc-research-93ece22fa9f706d3c7e4c83d,application_url,unknown,https://pd10.org/hardee-community-resources-2/,standard,90,not checked
+claim-ad56f1346a7a8eebd123ac10,svc-research-93ece22fa9f706d3c7e4c83d,phone,863-444-1484,https://pd10.org/hardee-community-resources-2/,standard,90,not checked
+claim-3bc069e311a6cc9d31002b04,svc-research-93ece22fa9f706d3c7e4c83d,physical_location,"207 N 7th Ave Wauchula FL 33873 (and 408 Heard Bridge Rd Wauchula FL 33873, 863-832-6904)",https://pd10.org/hardee-community-resources-2/,standard,90,not checked
+claim-bd5f12177164b7b3b888af2b,svc-research-93ece22fa9f706d3c7e4c83d,service_area,Hardee,https://pd10.org/hardee-community-resources-2/,standard,90,not checked
+claim-3fe4c75e00a454adcefa5ea0,svc-research-93ece22fa9f706d3c7e4c83d,eligibility,Hardee County residents experiencing food insecurity.,https://pd10.org/hardee-community-resources-2/,standard,90,not checked
+claim-06b16c41bc1871fa1570039d,svc-research-93ece22fa9f706d3c7e4c83d,cost,Free,https://pd10.org/hardee-community-resources-2/,standard,30,not checked
+claim-d84b3cc6354039b89adb31da,svc-research-93ece22fa9f706d3c7e4c83d,availability,,https://pd10.org/hardee-community-resources-2/,standard,30,not checked
+claim-848d31455a6e8a29a9a8368c,svc-research-93ece22fa9f706d3c7e4c83d,application_process,,https://pd10.org/hardee-community-resources-2/,standard,90,not checked
+claim-87bd395213a4d8791461b5f7,svc-research-93ece22fa9f706d3c7e4c83d,time_sensitive_conditions,,https://pd10.org/hardee-community-resources-2/,standard,30,not checked
+claim-3c05370dfa54bedb517e7ac2,svc-research-944aa05672abcdd3b0371725,organization,Gateway to Hope Ministries,https://mchdt.org/all-resources/page/8/,standard,365,not checked
+claim-346bedd46ce3caa5cda92509,svc-research-944aa05672abcdd3b0371725,program,Drive-Through Free Food Distribution,https://mchdt.org/all-resources/page/8/,standard,365,not checked
+claim-b141a8686ab23c953c872a05,svc-research-944aa05672abcdd3b0371725,description,"Christ-based nonprofit ministry offering drive-through free food pickup for unhoused, elderly, and low-income individuals and families in Greater Ocala.",https://mchdt.org/all-resources/page/8/,standard,365,not checked
+claim-c253cfc0bf2b46ff675362a4,svc-research-944aa05672abcdd3b0371725,website,unknown,https://mchdt.org/all-resources/page/8/,standard,365,not checked
+claim-56625346bdc2333cbdbd4367,svc-research-944aa05672abcdd3b0371725,application_url,unknown,https://mchdt.org/all-resources/page/8/,standard,90,not checked
+claim-16f3828749e1bfaf68fbfd89,svc-research-944aa05672abcdd3b0371725,phone,unknown,https://mchdt.org/all-resources/page/8/,standard,90,not checked
+claim-c2959de5b3bbc31f72361f6c,svc-research-944aa05672abcdd3b0371725,physical_location,3803 NE 7th St Ocala FL 34470,https://mchdt.org/all-resources/page/8/,standard,90,not checked
+claim-d9514ab2a6d28fc0559b32e8,svc-research-944aa05672abcdd3b0371725,service_area,Marion,https://mchdt.org/all-resources/page/8/,standard,90,not checked
+claim-8b2150340d15da878d489ce4,svc-research-944aa05672abcdd3b0371725,eligibility,Individuals and families in need in the Greater Ocala area.,https://mchdt.org/all-resources/page/8/,standard,90,not checked
+claim-25fb2d46c8be8df3ced13f8c,svc-research-944aa05672abcdd3b0371725,cost,Free,https://mchdt.org/all-resources/page/8/,standard,30,not checked
+claim-485f3da77a6c7047f7e1db43,svc-research-944aa05672abcdd3b0371725,availability,,https://mchdt.org/all-resources/page/8/,standard,30,not checked
+claim-5f196252e5dc14b6d9d29920,svc-research-944aa05672abcdd3b0371725,application_process,,https://mchdt.org/all-resources/page/8/,standard,90,not checked
+claim-0a7b37186e39f0d63351544b,svc-research-944aa05672abcdd3b0371725,time_sensitive_conditions,,https://mchdt.org/all-resources/page/8/,standard,30,not checked
+claim-648d83f1ce1fbb76cfb0f86a,svc-research-94c219d5d2aa2a47ba84703e,organization,Community Food Bank | Feed352,https://feed352.org/,standard,365,not checked
+claim-7149598d7aacf00245977592,svc-research-94c219d5d2aa2a47ba84703e,program,Nature Coast Hunger Relief & Partner Pantry Distribution,https://feed352.org/,standard,365,not checked
+claim-5bdfdfe3cac07b7fbd69471b,svc-research-94c219d5d2aa2a47ba84703e,description,"Regional food bank distributing groceries, produce, and meal support across Citrus, Hernando, and Sumter counties.",https://feed352.org/,standard,365,not checked
+claim-947628bd3654d6f7d7cd7a8f,svc-research-94c219d5d2aa2a47ba84703e,website,https://feed352.org/,https://feed352.org/,standard,365,not checked
+claim-5ccf6aea2bc4c6ad2b3374f0,svc-research-94c219d5d2aa2a47ba84703e,application_url,https://feed352.org/,https://feed352.org/,standard,90,not checked
+claim-e6e08889878a6f767285cc69,svc-research-94c219d5d2aa2a47ba84703e,phone,unknown,https://feed352.org/,standard,90,not checked
+claim-a264f1aeef8a5a4df6084b82,svc-research-94c219d5d2aa2a47ba84703e,physical_location,5259 W Cardinal St Homosassa FL 34446,https://feed352.org/,standard,90,not checked
+claim-90e52630e9007a9f6d5bb1b9,svc-research-94c219d5d2aa2a47ba84703e,service_area,"Citrus, Hernando (plus Sumter)",https://feed352.org/,standard,90,not checked
+claim-33128c943f8ba99ef83a77e9,svc-research-94c219d5d2aa2a47ba84703e,eligibility,Varies by partner pantry or mobile distribution site; basic household need criteria apply.,https://feed352.org/,standard,90,not checked
+claim-3e679d173f78bc720edc4ff3,svc-research-94c219d5d2aa2a47ba84703e,cost,Free,https://feed352.org/,standard,30,not checked
+claim-f4950875e54a0e8a781c82ae,svc-research-94c219d5d2aa2a47ba84703e,availability,,https://feed352.org/,standard,30,not checked
+claim-f84b7d055671fd4db203b4f6,svc-research-94c219d5d2aa2a47ba84703e,application_process,,https://feed352.org/,standard,90,not checked
+claim-9a6294d3224e06ca634520e5,svc-research-94c219d5d2aa2a47ba84703e,time_sensitive_conditions,,https://feed352.org/,standard,30,not checked

@@ -1,0 +1,112 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-2d37502d4be0907a878975a3,12105,named_county_claim,Polk,draft,https://lakelandmom.com/community-resources-assistance-programs/
+svc-research-2eaa01581f84e768a1f57cfd,12105,qualified_unconfirmed,"Polk (plus Glades, Hendry, Highlands, St. Lucie)",draft,https://alpi.org/liheap/
+svc-research-2eaa01581f84e768a1f57cfd,12043,regional_named_claim,"Polk (plus Glades, Hendry, Highlands, St. Lucie)",draft,https://alpi.org/liheap/
+svc-research-2eaa01581f84e768a1f57cfd,12051,regional_named_claim,"Polk (plus Glades, Hendry, Highlands, St. Lucie)",draft,https://alpi.org/liheap/
+svc-research-2eaa01581f84e768a1f57cfd,12055,regional_named_claim,"Polk (plus Glades, Hendry, Highlands, St. Lucie)",draft,https://alpi.org/liheap/
+svc-research-2eaa01581f84e768a1f57cfd,12111,regional_named_claim,"Polk (plus Glades, Hendry, Highlands, St. Lucie)",draft,https://alpi.org/liheap/
+svc-research-2be60ddb6a1f115dd6ee2e13,12105,named_county_claim,Polk,draft,https://www.spcaflorida.org/food-assistance
+svc-research-2e21008e526d5fbfbd7186e5,12127,qualified_unconfirmed,"Volusia, Flagler (plus Baker, Clay, Duval, Nassau, St. Johns)",draft,https://www.flaglercounty.gov/County-Services/Senior-Services
+svc-research-2e21008e526d5fbfbd7186e5,12035,qualified_unconfirmed,"Volusia, Flagler (plus Baker, Clay, Duval, Nassau, St. Johns)",draft,https://www.flaglercounty.gov/County-Services/Senior-Services
+svc-research-2e21008e526d5fbfbd7186e5,12003,regional_named_claim,"Volusia, Flagler (plus Baker, Clay, Duval, Nassau, St. Johns)",draft,https://www.flaglercounty.gov/County-Services/Senior-Services
+svc-research-2e21008e526d5fbfbd7186e5,12019,regional_named_claim,"Volusia, Flagler (plus Baker, Clay, Duval, Nassau, St. Johns)",draft,https://www.flaglercounty.gov/County-Services/Senior-Services
+svc-research-2e21008e526d5fbfbd7186e5,12031,regional_named_claim,"Volusia, Flagler (plus Baker, Clay, Duval, Nassau, St. Johns)",draft,https://www.flaglercounty.gov/County-Services/Senior-Services
+svc-research-2e21008e526d5fbfbd7186e5,12089,regional_named_claim,"Volusia, Flagler (plus Baker, Clay, Duval, Nassau, St. Johns)",draft,https://www.flaglercounty.gov/County-Services/Senior-Services
+svc-research-2e21008e526d5fbfbd7186e5,12109,regional_named_claim,"Volusia, Flagler (plus Baker, Clay, Duval, Nassau, St. Johns)",draft,https://www.flaglercounty.gov/County-Services/Senior-Services
+svc-research-2b838d7cb1488753432cd1d5,12127,named_county_claim,Volusia,draft,https://www.volusia.org/services/community-services/veterans-services/
+svc-research-3239f35938eec252a6ab59ff,12127,named_county_claim,Volusia,draft,https://www.volusia.org/services/community-services/community-assistance/
+svc-research-2fb2d9510c45ebea9397c7d6,12101,qualified_unconfirmed,Pasco (plus Hernando),draft,https://www.pascocountyfl.gov/services/human_services/index.php
+svc-research-2fb2d9510c45ebea9397c7d6,12053,regional_named_claim,Pasco (plus Hernando),draft,https://www.pascocountyfl.gov/services/human_services/index.php
+svc-research-330833e11902469e15aa0867,12103,named_county_claim,Pinellas,draft,http://pinellashousing.com/resident_services/helpful_agencies___programs.php
+svc-research-2ee4db789aaf1d33f324455c,12031,named_county_claim,Duval,draft,https://www.fssjax.org/
+svc-research-2ce055a5ec41f93b2f7d412e,12007,qualified_unconfirmed,"Bradford (Keystone Heights/Melrose area; plus Clay, Putnam, Alachua)",draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-3079613d8f8a06a6bcf41e82,12047,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (Statewide)",draft,https://lafayette.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/family-health/
+svc-research-3079613d8f8a06a6bcf41e82,12121,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (Statewide)",draft,https://lafayette.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/family-health/
+svc-research-3079613d8f8a06a6bcf41e82,12067,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (Statewide)",draft,https://lafayette.floridahealth.gov/programs-and-services/clinical-and-nutrition-services/family-health/
+svc-research-30945fc28791754d73e7e59d,12029,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-30945fc28791754d73e7e59d,12041,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-30945fc28791754d73e7e59d,12123,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-30443fd0a2ad0f2d539f8e22,12123,qualified_unconfirmed,Taylor (plus Big Bend region counties),draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-2f4c20e79ce0713cb7d17b02,12129,named_county_claim,Wakulla,draft,https://wakullaseniorcitizens.com
+svc-research-331823bb0f52066e7d9e2e21,12073,named_county_claim,Leon,draft,https://www.leoncountyhumane.org
+svc-research-30e468dcd94d86971644a234,12079,named_county_claim,Madison,draft,https://floridaseniorsupport.com/directory/senior-citizens-council-of-madison-county-madison-senior-center/
+svc-research-2fcf00e806d83617a4c95187,12005,partial_county_claim,Bay (Panama City Beach focus),draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-32c2a289cbaa01725f43014e,12133,qualified_unconfirmed,"Washington (plus Holmes, Okaloosa, Santa Rosa, Walton)",draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-32c2a289cbaa01725f43014e,12059,regional_named_claim,"Washington (plus Holmes, Okaloosa, Santa Rosa, Walton)",draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-32c2a289cbaa01725f43014e,12091,regional_named_claim,"Washington (plus Holmes, Okaloosa, Santa Rosa, Walton)",draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-32c2a289cbaa01725f43014e,12113,regional_named_claim,"Washington (plus Holmes, Okaloosa, Santa Rosa, Walton)",draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-32c2a289cbaa01725f43014e,12131,regional_named_claim,"Washington (plus Holmes, Okaloosa, Santa Rosa, Walton)",draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-2f804acae7228c5689f1bd1b,12091,partial_county_claim,Okaloosa (North Okaloosa / Crestview focus),draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-32bd56edd6d57f7ce35708ba,12071,named_county_claim,Lee,draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-2dcf5564c7098fa992cdcac8,12027,named_county_claim,DeSoto,draft,https://allfaithsfoodbank.org/desoto-food-and-resource-center/
+svc-research-3322292833626033481b6b4d,12011,named_county_claim,Broward,draft,https://www.elcbroward.org/
+svc-research-2b6778ecb403e6eb39bc714b,12061,qualified_unconfirmed,"Indian River, Okeechobee (Statewide)",draft,https://indianriver.floridahealth.gov/about-us/human-services-program/
+svc-research-2b6778ecb403e6eb39bc714b,12093,qualified_unconfirmed,"Indian River, Okeechobee (Statewide)",draft,https://indianriver.floridahealth.gov/about-us/human-services-program/
+svc-research-2c0730593c038abb2d405670,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-2c0730593c038abb2d405670,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.farmshare.org
+svc-research-32cfd1717be1d7647d5fec0c,12095,qualified_unconfirmed,Orange (primary); verify Seminole/Osceola outreach,draft,https://www.christianservicecenter.org

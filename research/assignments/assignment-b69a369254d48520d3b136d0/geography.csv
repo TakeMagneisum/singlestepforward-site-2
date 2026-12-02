@@ -1,0 +1,124 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-02d6ae4b4cd7bf59355a516d,12105,partial_county_claim,Polk (Fort Meade / South Polk focus),draft,https://lakelandmom.com/community-resources-assistance-programs/
+svc-research-051e71c42872294779dd0d5d,12009,partial_county_claim,"Brevard (North Brevard: Titusville, Mims, Scottsmoor, Port St. John)",draft,https://feedhopenow.org/find-help/community-resources-brevard/
+svc-research-09af8f78a46c14b7639eb661,12017,named_county_claim,Citrus,draft,https://ccfrc.org/
+svc-research-00d71433cb0c0e12e26da7bc,12017,qualified_unconfirmed,Citrus (plus Lake and Sumter),draft,https://www.lsbc.net
+svc-research-00d71433cb0c0e12e26da7bc,12069,regional_named_claim,Citrus (plus Lake and Sumter),draft,https://www.lsbc.net
+svc-research-00d71433cb0c0e12e26da7bc,12119,regional_named_claim,Citrus (plus Lake and Sumter),draft,https://www.lsbc.net
+svc-research-09d396bf92c8d124599ce9bd,12109,qualified_unconfirmed,"St. Johns, Putnam (plus Flagler)",draft,https://www.ccbstaug.org/emergency-financial-assistance
+svc-research-09d396bf92c8d124599ce9bd,12107,qualified_unconfirmed,"St. Johns, Putnam (plus Flagler)",draft,https://www.ccbstaug.org/emergency-financial-assistance
+svc-research-09d396bf92c8d124599ce9bd,12035,regional_named_claim,"St. Johns, Putnam (plus Flagler)",draft,https://www.ccbstaug.org/emergency-financial-assistance
+svc-research-092f7aff0305d467ab0d4956,12109,qualified_unconfirmed,"St. Johns (plus Clay, Duval, Nassau)",draft,https://stjohnsclerk.com/minrec/agendas/2020/110320cd/11-03-20CON25a.pdf
+svc-research-092f7aff0305d467ab0d4956,12019,regional_named_claim,"St. Johns (plus Clay, Duval, Nassau)",draft,https://stjohnsclerk.com/minrec/agendas/2020/110320cd/11-03-20CON25a.pdf
+svc-research-092f7aff0305d467ab0d4956,12031,regional_named_claim,"St. Johns (plus Clay, Duval, Nassau)",draft,https://stjohnsclerk.com/minrec/agendas/2020/110320cd/11-03-20CON25a.pdf
+svc-research-092f7aff0305d467ab0d4956,12089,regional_named_claim,"St. Johns (plus Clay, Duval, Nassau)",draft,https://stjohnsclerk.com/minrec/agendas/2020/110320cd/11-03-20CON25a.pdf
+svc-research-0e535969a8a10e6796d39db8,12109,named_county_claim,St. Johns,draft,https://www.sjcfl.us/rehabilitation-program/
+svc-research-0da4cd187425eea1c0bb8bb8,12125,qualified_unconfirmed,"Union, Bradford (plus Alachua, Dixie, Gilchrist, Levy, Putnam)",draft,https://keystohome.org/help/union/
+svc-research-0da4cd187425eea1c0bb8bb8,12007,qualified_unconfirmed,"Union, Bradford (plus Alachua, Dixie, Gilchrist, Levy, Putnam)",draft,https://keystohome.org/help/union/
+svc-research-0da4cd187425eea1c0bb8bb8,12001,regional_named_claim,"Union, Bradford (plus Alachua, Dixie, Gilchrist, Levy, Putnam)",draft,https://keystohome.org/help/union/
+svc-research-0da4cd187425eea1c0bb8bb8,12029,regional_named_claim,"Union, Bradford (plus Alachua, Dixie, Gilchrist, Levy, Putnam)",draft,https://keystohome.org/help/union/
+svc-research-0da4cd187425eea1c0bb8bb8,12041,regional_named_claim,"Union, Bradford (plus Alachua, Dixie, Gilchrist, Levy, Putnam)",draft,https://keystohome.org/help/union/
+svc-research-0da4cd187425eea1c0bb8bb8,12075,regional_named_claim,"Union, Bradford (plus Alachua, Dixie, Gilchrist, Levy, Putnam)",draft,https://keystohome.org/help/union/
+svc-research-0da4cd187425eea1c0bb8bb8,12107,regional_named_claim,"Union, Bradford (plus Alachua, Dixie, Gilchrist, Levy, Putnam)",draft,https://keystohome.org/help/union/
+svc-research-0269fd9840d7d76a72782b9e,12023,qualified_unconfirmed,"Columbia, Union, Bradford (plus 14 other North Florida counties)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-0269fd9840d7d76a72782b9e,12125,qualified_unconfirmed,"Columbia, Union, Bradford (plus 14 other North Florida counties)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-0269fd9840d7d76a72782b9e,12007,qualified_unconfirmed,"Columbia, Union, Bradford (plus 14 other North Florida counties)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-09e74ede3277d47fe3285236,12029,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (plus Alachua, Bradford, Columbia, Hamilton, Lafayette, Levy, Madison, Suwannee, Union)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-09e74ede3277d47fe3285236,12041,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (plus Alachua, Bradford, Columbia, Hamilton, Lafayette, Levy, Madison, Suwannee, Union)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-09e74ede3277d47fe3285236,12123,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (plus Alachua, Bradford, Columbia, Hamilton, Lafayette, Levy, Madison, Suwannee, Union)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-09e74ede3277d47fe3285236,12001,regional_named_claim,"Dixie, Gilchrist, Taylor (plus Alachua, Bradford, Columbia, Hamilton, Lafayette, Levy, Madison, Suwannee, Union)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-09e74ede3277d47fe3285236,12007,regional_named_claim,"Dixie, Gilchrist, Taylor (plus Alachua, Bradford, Columbia, Hamilton, Lafayette, Levy, Madison, Suwannee, Union)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-09e74ede3277d47fe3285236,12023,regional_named_claim,"Dixie, Gilchrist, Taylor (plus Alachua, Bradford, Columbia, Hamilton, Lafayette, Levy, Madison, Suwannee, Union)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-09e74ede3277d47fe3285236,12047,regional_named_claim,"Dixie, Gilchrist, Taylor (plus Alachua, Bradford, Columbia, Hamilton, Lafayette, Levy, Madison, Suwannee, Union)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-09e74ede3277d47fe3285236,12067,regional_named_claim,"Dixie, Gilchrist, Taylor (plus Alachua, Bradford, Columbia, Hamilton, Lafayette, Levy, Madison, Suwannee, Union)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-09e74ede3277d47fe3285236,12075,regional_named_claim,"Dixie, Gilchrist, Taylor (plus Alachua, Bradford, Columbia, Hamilton, Lafayette, Levy, Madison, Suwannee, Union)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-09e74ede3277d47fe3285236,12079,regional_named_claim,"Dixie, Gilchrist, Taylor (plus Alachua, Bradford, Columbia, Hamilton, Lafayette, Levy, Madison, Suwannee, Union)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-09e74ede3277d47fe3285236,12121,regional_named_claim,"Dixie, Gilchrist, Taylor (plus Alachua, Bradford, Columbia, Hamilton, Lafayette, Levy, Madison, Suwannee, Union)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-09e74ede3277d47fe3285236,12125,regional_named_claim,"Dixie, Gilchrist, Taylor (plus Alachua, Bradford, Columbia, Hamilton, Lafayette, Levy, Madison, Suwannee, Union)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-0283e7fe94a8cf1d192cb01a,12045,qualified_unconfirmed,"Gulf, Calhoun (plus Bay, Holmes, Jackson, Liberty, Walton, Washington)",draft,https://pancarefl.org/about/learn-more-about-pancare/
+svc-research-0283e7fe94a8cf1d192cb01a,12013,qualified_unconfirmed,"Gulf, Calhoun (plus Bay, Holmes, Jackson, Liberty, Walton, Washington)",draft,https://pancarefl.org/about/learn-more-about-pancare/
+svc-research-0283e7fe94a8cf1d192cb01a,12005,regional_named_claim,"Gulf, Calhoun (plus Bay, Holmes, Jackson, Liberty, Walton, Washington)",draft,https://pancarefl.org/about/learn-more-about-pancare/
+svc-research-0283e7fe94a8cf1d192cb01a,12059,regional_named_claim,"Gulf, Calhoun (plus Bay, Holmes, Jackson, Liberty, Walton, Washington)",draft,https://pancarefl.org/about/learn-more-about-pancare/
+svc-research-0283e7fe94a8cf1d192cb01a,12063,regional_named_claim,"Gulf, Calhoun (plus Bay, Holmes, Jackson, Liberty, Walton, Washington)",draft,https://pancarefl.org/about/learn-more-about-pancare/
+svc-research-0283e7fe94a8cf1d192cb01a,12077,regional_named_claim,"Gulf, Calhoun (plus Bay, Holmes, Jackson, Liberty, Walton, Washington)",draft,https://pancarefl.org/about/learn-more-about-pancare/
+svc-research-0283e7fe94a8cf1d192cb01a,12131,regional_named_claim,"Gulf, Calhoun (plus Bay, Holmes, Jackson, Liberty, Walton, Washington)",draft,https://pancarefl.org/about/learn-more-about-pancare/
+svc-research-0283e7fe94a8cf1d192cb01a,12133,regional_named_claim,"Gulf, Calhoun (plus Bay, Holmes, Jackson, Liberty, Walton, Washington)",draft,https://pancarefl.org/about/learn-more-about-pancare/
+svc-research-07e036e1ee931944bd48f136,12091,named_county_claim,"Okaloosa, Walton",draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-07e036e1ee931944bd48f136,12131,named_county_claim,"Okaloosa, Walton",draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-000fd671f536ba113adfbcf3,12033,qualified_unconfirmed,"Escambia, Santa Rosa (plus Northwest Florida region)",draft,https://www.santarosa.fl.gov/823/Rental-Opportunities-and-Assistance
+svc-research-000fd671f536ba113adfbcf3,12113,qualified_unconfirmed,"Escambia, Santa Rosa (plus Northwest Florida region)",draft,https://www.santarosa.fl.gov/823/Rental-Opportunities-and-Assistance
+svc-research-0711e417910259cb268f71d8,12071,named_county_claim,Lee,draft,https://www.leefl.gov/336/Financial-Assistance
+svc-research-0323f6c3513e989f4400f508,12051,named_county_claim,Hendry,draft,https://www.hendryfla.net/ship_housing_program/social_services.php
+svc-research-0482bd90a340b11bd423c13f,12049,named_county_claim,Hardee,draft,https://pd10.org/hardee-community-resources-2/
+svc-research-0a5295dc4d88c29c1ccee77f,12055,qualified_unconfirmed,"Highlands, Hardee (plus Polk)",draft,https://www.southflorida.edu/community/services-community/highlands-county-resources
+svc-research-0a5295dc4d88c29c1ccee77f,12049,qualified_unconfirmed,"Highlands, Hardee (plus Polk)",draft,https://www.southflorida.edu/community/services-community/highlands-county-resources
+svc-research-0a5295dc4d88c29c1ccee77f,12105,regional_named_claim,"Highlands, Hardee (plus Polk)",draft,https://www.southflorida.edu/community/services-community/highlands-county-resources
+svc-research-0e25bd571a9711f06d8e1c77,12099,named_county_claim,Palm Beach,draft,https://discover.pbc.gov/communityservices/communityaction/pages/utility-assistance.aspx
+svc-research-07e47b4171743432003c859e,12093,named_county_claim,Okeechobee,draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-0b83e4fe50abb29109cb9c3e,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation
+svc-research-0b83e4fe50abb29109cb9c3e,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/victim-compensation

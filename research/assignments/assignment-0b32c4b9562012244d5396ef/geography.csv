@@ -1,0 +1,167 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-614b7584892f0e0ec6de6e2a,12119,named_county_claim,Sumter,draft,https://www.sumtercountyfl.gov/87/Housing
+svc-research-5f70dd73b45026f637852527,12069,partial_county_claim,Lake (South Lake focus),draft,https://nbcfl.org/about/
+svc-research-66fe71f53589c4bb29114da5,12069,named_county_claim,Lake,draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-5bc169da1f2662f6a41fd946,12127,named_county_claim,Volusia,draft,https://feedhopenow.org/find-help/community-resources-volusia/
+svc-research-5c95119c40b229adc5ff3be6,12053,named_county_claim,Hernando,draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-65be49afb517706342b50f78,12017,named_county_claim,Citrus,draft,https://www.citrusunitedway.org/
+svc-research-66155d32dcabcefe5fc89f10,12001,qualified_unconfirmed,Alachua (plus Bradford and Union; verify Levy outreach),draft,https://namigainesville.org/resources/resource-list/
+svc-research-66155d32dcabcefe5fc89f10,12007,regional_named_claim,Alachua (plus Bradford and Union; verify Levy outreach),draft,https://namigainesville.org/resources/resource-list/
+svc-research-63cadcfe55eb24ce0ff592f9,12107,partial_county_claim,Putnam (South Putnam focus),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Putnam-County-Resource-Guide-052424.pdf
+svc-research-5b7b90673aebd9e84be1fefc,12107,qualified_unconfirmed,"Putnam (plus Alachua, Bradford, Dixie, Gilchrist, Levy, Union)",draft,https://keystohome.org/
+svc-research-5b7b90673aebd9e84be1fefc,12001,regional_named_claim,"Putnam (plus Alachua, Bradford, Dixie, Gilchrist, Levy, Union)",draft,https://keystohome.org/
+svc-research-5b7b90673aebd9e84be1fefc,12007,regional_named_claim,"Putnam (plus Alachua, Bradford, Dixie, Gilchrist, Levy, Union)",draft,https://keystohome.org/
+svc-research-5b7b90673aebd9e84be1fefc,12029,regional_named_claim,"Putnam (plus Alachua, Bradford, Dixie, Gilchrist, Levy, Union)",draft,https://keystohome.org/
+svc-research-5b7b90673aebd9e84be1fefc,12041,regional_named_claim,"Putnam (plus Alachua, Bradford, Dixie, Gilchrist, Levy, Union)",draft,https://keystohome.org/
+svc-research-5b7b90673aebd9e84be1fefc,12075,regional_named_claim,"Putnam (plus Alachua, Bradford, Dixie, Gilchrist, Levy, Union)",draft,https://keystohome.org/
+svc-research-5b7b90673aebd9e84be1fefc,12125,regional_named_claim,"Putnam (plus Alachua, Bradford, Dixie, Gilchrist, Levy, Union)",draft,https://keystohome.org/
+svc-research-59f8ccb115339fb4b8429223,12023,qualified_unconfirmed,Columbia (plus Hamilton),draft,https://columbia.floridahealth.gov/wp-content/uploads/sites/15/2025/04/Columbia_Community_Resource_Guide_DEC2018.pdf
+svc-research-59f8ccb115339fb4b8429223,12047,regional_named_claim,Columbia (plus Hamilton),draft,https://columbia.floridahealth.gov/wp-content/uploads/sites/15/2025/04/Columbia_Community_Resource_Guide_DEC2018.pdf
+svc-research-59973f37ad9871cf0fbd4067,12067,named_county_claim,Lafayette,draft,https://lafayette.floridahealth.gov/location/medical-clinic/
+svc-research-59fe2e653cc1d467c76b98e4,12045,named_county_claim,Gulf,draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bdf38a6d8346f3b00c450fe,12005,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-5bdf38a6d8346f3b00c450fe,12063,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-5bdf38a6d8346f3b00c450fe,12133,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-5bdf38a6d8346f3b00c450fe,12013,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-5bdf38a6d8346f3b00c450fe,12045,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-5bdf38a6d8346f3b00c450fe,12059,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-63d41b887e26230dd7ac64fc,12033,named_county_claim,Escambia,draft,https://capc-pensacola.org/support-services/
+svc-research-5c4d66edf855487436452899,12071,named_county_claim,Lee,draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-64024af5dafeff89d733d16f,12011,named_county_claim,Broward,draft,https://www.immigrationadvocates.org/probono/volunteer/organization.276775-Legal_Aid_Service_of_Broward_CountyCoast_to_Coast_Legal_Aid_of_South_Florid
+svc-research-6588631ad28ab5ad486ea71f,12093,named_county_claim,Okeechobee,draft,https://www.okeechobeecountyfl.gov/departments/community-services/veterans-services
+svc-research-5bafbc226f88699652b38ba7,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-5bafbc226f88699652b38ba7,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-6029fa61a432b8bb6d9996d4,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-6029fa61a432b8bb6d9996d4,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.redcross.org
+svc-research-665c8971b70de6a86fb1dc92,12095,qualified_unconfirmed,"Orange, Seminole (verify Osceola)",draft,https://www.chcfl.org
+svc-research-665c8971b70de6a86fb1dc92,12117,qualified_unconfirmed,"Orange, Seminole (verify Osceola)",draft,https://www.chcfl.org

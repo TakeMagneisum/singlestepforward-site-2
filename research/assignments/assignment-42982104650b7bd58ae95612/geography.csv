@@ -1,0 +1,95 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-d0acb827bd4b5ae85ddab742,12105,named_county_claim,Polk,draft,https://www.wrcfl.org/
+svc-research-d0a37a9c56c222ab8e383136,12105,named_county_claim,Polk,draft,https://lakelandmom.com/community-resources-assistance-programs/
+svc-research-d81272bd5bb52fb4d875a0c7,12127,named_county_claim,Volusia,draft,https://feedhopenow.org/find-help/community-resources-volusia/
+svc-research-d39e2f0b4c3a0ce1920710c9,12009,named_county_claim,Brevard,draft,https://feedhopenow.org/find-help/community-resources-brevard/
+svc-research-d827983e25803734683bb290,12127,named_county_claim,Volusia,draft,https://www.volusia.org/services/community-services/community-assistance/human-services/human-services-programs.stml
+svc-research-db67a16c2e690abc45b74de2,12001,named_county_claim,Alachua,draft,https://namigainesville.org/resources/resource-list/
+svc-research-d4466ee28eda2d4de087fdc9,12001,named_county_claim,Alachua,draft,https://alachuacounty.us/Depts/CSS/SocialServices/pages/services.aspx
+svc-research-dc60abb22c56a214ee683d57,12031,named_county_claim,Duval,draft,https://www.sulzbacherjax.org/
+svc-research-d3c5a8d4faeac65fc6d87c86,12031,named_county_claim,Duval,draft,https://nonprofits.jacksonville.gov/nonprofit-toolbox/city-departments
+svc-research-d1b0249ff971c75e53a01c10,12109,named_county_claim,St. Johns,draft,https://www.sjcfl.us/departments/social-services/
+svc-research-d9d36079a23fc38461dfe8fa,12047,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus Columbia)",draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-d9d36079a23fc38461dfe8fa,12121,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus Columbia)",draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-d9d36079a23fc38461dfe8fa,12067,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus Columbia)",draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-d9d36079a23fc38461dfe8fa,12023,regional_named_claim,"Hamilton, Suwannee, Lafayette (plus Columbia)",draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-dc80ed48b892a52ee723f47c,12029,named_county_claim,Dixie,draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-d84b70cac8d4f82f78752a65,12005,named_county_claim,Bay,draft,https://familyserviceagencypc.org/
+svc-research-d02b994a7b19e990971b7888,12033,qualified_unconfirmed,"Escambia, Santa Rosa (military installation service area)",draft,https://myescambia.com/our-services/neighborhood-human-services/human-assistance/community-resource-centers
+svc-research-d02b994a7b19e990971b7888,12113,qualified_unconfirmed,"Escambia, Santa Rosa (military installation service area)",draft,https://myescambia.com/our-services/neighborhood-human-services/human-assistance/community-resource-centers
+svc-research-cf2cb76b6683ae2969ed75ca,12071,qualified_unconfirmed,"Lee, Collier, Hendry (plus 10 other South/Central Florida counties)",draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-cf2cb76b6683ae2969ed75ca,12021,qualified_unconfirmed,"Lee, Collier, Hendry (plus 10 other South/Central Florida counties)",draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-cf2cb76b6683ae2969ed75ca,12051,qualified_unconfirmed,"Lee, Collier, Hendry (plus 10 other South/Central Florida counties)",draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-d977ff5e7b8a8ae6068fa798,12011,municipality_specific_claim,Broward (City of Sunrise residents),draft,https://www.sunrisefl.gov/i-want-to/social-services
+svc-research-d2dca89714c2222fbf3d2579,12111,named_county_claim,St. Lucie,draft,https://www.stlucieco.gov/departments-and-services/community-services/housing/rental-assistance-program
+svc-research-d4efb70a41c21cbefc8f5f49,12099,named_county_claim,Palm Beach,draft,https://pbc.gov/Veterans/
+svc-research-dcb871ef61c4b3b0c951b96b,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-dcb871ef61c4b3b0c951b96b,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://namiflorida.org/crisis-info/
+svc-research-d8dab082f85ab84694117145,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://zebrayouth.org/programs-services/youth-drop-in-center/
+svc-research-d8dab082f85ab84694117145,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://zebrayouth.org/programs-services/youth-drop-in-center/
+svc-research-d8dab082f85ab84694117145,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://zebrayouth.org/programs-services/youth-drop-in-center/

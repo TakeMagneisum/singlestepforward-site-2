@@ -1,0 +1,47 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-3f0117858c83c8910eb252cf,12069,qualified_unconfirmed,Lake (verify Sumter acceptance),draft,https://cflcc.org/css/st-luke-medical-dental-clinic/
+svc-research-3a794120755df514a9fd73bc,12069,qualified_unconfirmed,"Lake (Eustis, Tavares, Umatilla)",draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-3dbb54f7caee870a1cabe14f,12127,named_county_claim,Volusia,draft,https://www.volusia.org/services/community-services/community-assistance/human-services/human-services-programs.stml
+svc-research-3b50d43a8e0a43297cbfaeb4,12101,named_county_claim,Pasco,draft,https://pascosheriff.com/wp-content/uploads/2026/09/PSO-2026-Community-Resource-Guide-091026.pdf
+svc-research-3fa8d8d34ac617b5a36d693d,12017,named_county_claim,Citrus,draft,https://www.citruscounty.gov/departments/community_services/index.php
+svc-research-3fd5b5bf063532c277889d9c,12017,qualified_unconfirmed,Citrus (plus 11 other Central Florida counties),draft,https://www.clsmf.org/get-help/
+svc-research-39df2e74ab128df008beac1a,12109,qualified_unconfirmed,"St. Johns, Putnam (plus Alachua and Clay)",draft,https://www.unitedway-sjc.org/resources
+svc-research-39df2e74ab128df008beac1a,12107,qualified_unconfirmed,"St. Johns, Putnam (plus Alachua and Clay)",draft,https://www.unitedway-sjc.org/resources
+svc-research-39df2e74ab128df008beac1a,12001,regional_named_claim,"St. Johns, Putnam (plus Alachua and Clay)",draft,https://www.unitedway-sjc.org/resources
+svc-research-39df2e74ab128df008beac1a,12019,regional_named_claim,"St. Johns, Putnam (plus Alachua and Clay)",draft,https://www.unitedway-sjc.org/resources
+svc-research-40ac6f6fbd191018e944126e,12107,named_county_claim,Putnam,draft,https://www.unitedway-sjc.org/resources
+svc-research-3835c8c93f5df17491ec7971,12023,qualified_unconfirmed,"Columbia (plus Hamilton, Lafayette, Suwannee)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-3835c8c93f5df17491ec7971,12047,regional_named_claim,"Columbia (plus Hamilton, Lafayette, Suwannee)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-3835c8c93f5df17491ec7971,12067,regional_named_claim,"Columbia (plus Hamilton, Lafayette, Suwannee)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-3835c8c93f5df17491ec7971,12121,regional_named_claim,"Columbia (plus Hamilton, Lafayette, Suwannee)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-3b357a166740b2a336900272,12023,qualified_unconfirmed,"Columbia (plus Alachua, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Madison, Suwannee)",draft,https://palmsmg.org
+svc-research-3b357a166740b2a336900272,12001,regional_named_claim,"Columbia (plus Alachua, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Madison, Suwannee)",draft,https://palmsmg.org
+svc-research-3b357a166740b2a336900272,12029,regional_named_claim,"Columbia (plus Alachua, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Madison, Suwannee)",draft,https://palmsmg.org
+svc-research-3b357a166740b2a336900272,12041,regional_named_claim,"Columbia (plus Alachua, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Madison, Suwannee)",draft,https://palmsmg.org
+svc-research-3b357a166740b2a336900272,12047,regional_named_claim,"Columbia (plus Alachua, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Madison, Suwannee)",draft,https://palmsmg.org
+svc-research-3b357a166740b2a336900272,12067,regional_named_claim,"Columbia (plus Alachua, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Madison, Suwannee)",draft,https://palmsmg.org
+svc-research-3b357a166740b2a336900272,12075,regional_named_claim,"Columbia (plus Alachua, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Madison, Suwannee)",draft,https://palmsmg.org
+svc-research-3b357a166740b2a336900272,12079,regional_named_claim,"Columbia (plus Alachua, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Madison, Suwannee)",draft,https://palmsmg.org
+svc-research-3b357a166740b2a336900272,12121,regional_named_claim,"Columbia (plus Alachua, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Madison, Suwannee)",draft,https://palmsmg.org
+svc-research-3bcb1a553dcabc51291e5ca1,12123,named_county_claim,Taylor,draft,https://www.taylorcountygov.com/residents/information_for_residents/there_are_many_community_organizations_dedicated_to_serving_the_residents_of_taylor_county_and_the_surrounding_communities.php
+svc-research-361d72e95273673b3639928b,12073,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus Gadsden)",draft,https://capmed.org/we-care-network/
+svc-research-361d72e95273673b3639928b,12129,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus Gadsden)",draft,https://capmed.org/we-care-network/
+svc-research-361d72e95273673b3639928b,12065,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus Gadsden)",draft,https://capmed.org/we-care-network/
+svc-research-361d72e95273673b3639928b,12039,regional_named_claim,"Leon, Wakulla, Jefferson (plus Gadsden)",draft,https://capmed.org/we-care-network/
+svc-research-3934c30a90169da2d08181e4,12039,qualified_unconfirmed,"Gadsden, Liberty (plus Jefferson, Madison, Taylor, Wakulla)",draft,https://nfmc.org
+svc-research-3934c30a90169da2d08181e4,12077,qualified_unconfirmed,"Gadsden, Liberty (plus Jefferson, Madison, Taylor, Wakulla)",draft,https://nfmc.org
+svc-research-3934c30a90169da2d08181e4,12065,regional_named_claim,"Gadsden, Liberty (plus Jefferson, Madison, Taylor, Wakulla)",draft,https://nfmc.org
+svc-research-3934c30a90169da2d08181e4,12079,regional_named_claim,"Gadsden, Liberty (plus Jefferson, Madison, Taylor, Wakulla)",draft,https://nfmc.org
+svc-research-3934c30a90169da2d08181e4,12123,regional_named_claim,"Gadsden, Liberty (plus Jefferson, Madison, Taylor, Wakulla)",draft,https://nfmc.org
+svc-research-3934c30a90169da2d08181e4,12129,regional_named_claim,"Gadsden, Liberty (plus Jefferson, Madison, Taylor, Wakulla)",draft,https://nfmc.org
+svc-research-39127aa634c51495bcdb95d9,12081,named_county_claim,Manatee,draft,https://www.mymanatee.org/departments/community-and-veterans-services-department/community-development-division
+svc-research-3789d66ad184fde07eb32f56,12115,named_county_claim,"Sarasota, Manatee",draft,https://www.pd12.org/es/resources/veteran-s-services
+svc-research-3789d66ad184fde07eb32f56,12081,named_county_claim,"Sarasota, Manatee",draft,https://www.pd12.org/es/resources/veteran-s-services
+svc-research-3f333e218780483e25fd95d4,12071,named_county_claim,Lee,draft,https://www.leefl.gov/336/Financial-Assistance
+svc-research-360a2b38b5a53a3367cddf54,12021,named_county_claim,Collier,draft,https://www.colliercountyhousing.com/collier-community-assistance-programs/
+svc-research-39a2d9c3292e7c84b768db2e,12087,named_county_claim,Monroe,draft,https://fkoc.org/homelessness-prevention/
+svc-research-371a93f79a692dc713d007d4,12099,named_county_claim,Palm Beach,draft,https://feedam.org/resource/263
+svc-research-40a31001ec3a84ab15e6e238,12061,qualified_unconfirmed,"Indian River, Okeechobee (plus Martin and St. Lucie)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-40a31001ec3a84ab15e6e238,12093,qualified_unconfirmed,"Indian River, Okeechobee (plus Martin and St. Lucie)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-40a31001ec3a84ab15e6e238,12085,regional_named_claim,"Indian River, Okeechobee (plus Martin and St. Lucie)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-40a31001ec3a84ab15e6e238,12111,regional_named_claim,"Indian River, Okeechobee (plus Martin and St. Lucie)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources

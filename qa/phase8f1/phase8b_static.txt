@@ -1,0 +1,1 @@
+Home: one H1 and ZIP form; eight visible topic links; map and guide picker independent, closed by default; emergency banner remains visible; optional content disclosures and unique IDs. CSS source contains desktop/mobile/large-text/forced-colors rules (not rendered).

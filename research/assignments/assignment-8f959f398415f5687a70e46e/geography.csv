@@ -1,0 +1,41 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-7ff9eece3c4cab3359879093,12105,named_county_claim,Polk,draft,https://www.polkfl.gov/services/community-health-care/
+svc-research-836e029e91e1e070b07c0f60,12069,named_county_claim,Lake,draft,https://www.lakecountyfl.gov/214/Community-Services
+svc-research-7c3630f6cffb51fb4b2d7436,12009,named_county_claim,Brevard,draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-83127853b2335fef8ced03fd,12127,named_county_claim,"Volusia, Flagler",draft,https://www.flaglercares.org/resources/
+svc-research-83127853b2335fef8ced03fd,12035,named_county_claim,"Volusia, Flagler",draft,https://www.flaglercares.org/resources/
+svc-research-772470f63a974670c074f2db,12057,named_county_claim,Hillsborough,draft,https://www.thhi.org/
+svc-research-79ae95b0e00bdb869ee02b41,12001,qualified_unconfirmed,"Alachua, Levy (plus Bradford, Gilchrist, Putnam, Union)",draft,https://keystohome.org/help/levy/
+svc-research-79ae95b0e00bdb869ee02b41,12075,qualified_unconfirmed,"Alachua, Levy (plus Bradford, Gilchrist, Putnam, Union)",draft,https://keystohome.org/help/levy/
+svc-research-79ae95b0e00bdb869ee02b41,12007,regional_named_claim,"Alachua, Levy (plus Bradford, Gilchrist, Putnam, Union)",draft,https://keystohome.org/help/levy/
+svc-research-79ae95b0e00bdb869ee02b41,12041,regional_named_claim,"Alachua, Levy (plus Bradford, Gilchrist, Putnam, Union)",draft,https://keystohome.org/help/levy/
+svc-research-79ae95b0e00bdb869ee02b41,12107,regional_named_claim,"Alachua, Levy (plus Bradford, Gilchrist, Putnam, Union)",draft,https://keystohome.org/help/levy/
+svc-research-79ae95b0e00bdb869ee02b41,12125,regional_named_claim,"Alachua, Levy (plus Bradford, Gilchrist, Putnam, Union)",draft,https://keystohome.org/help/levy/
+svc-research-7d9a1b69d61c11c9815a19f9,12083,named_county_claim,Marion,draft,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/
+svc-research-7a7e68a0e428bb1d246fc799,12109,named_county_claim,St. Johns,draft,https://www.sjcfl.us/departments/social-services/
+svc-research-7b86193300eeb77abaafab25,12121,named_county_claim,Suwannee,draft,https://suwanneecountyfl.gov/ship-housing/
+svc-research-7821c46db5db21373258f686,12121,qualified_unconfirmed,Suwannee (plus 11 other North Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida/suwannee
+svc-research-82838941bba7262909f272b7,12047,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus 8 other North Central Florida counties)",draft,https://www.mbhci.org
+svc-research-82838941bba7262909f272b7,12121,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus 8 other North Central Florida counties)",draft,https://www.mbhci.org
+svc-research-82838941bba7262909f272b7,12067,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus 8 other North Central Florida counties)",draft,https://www.mbhci.org
+svc-research-7e99317ca1c2481793b7e5a3,12029,named_county_claim,Dixie,draft,https://srecinc.org/service-areas/dixie-county/
+svc-research-79ad9dc63d4d476b820442c9,12029,qualified_unconfirmed,"Dixie, Gilchrist (plus 7 other North Central Florida counties)",draft,https://palmsmg.org
+svc-research-79ad9dc63d4d476b820442c9,12041,qualified_unconfirmed,"Dixie, Gilchrist (plus 7 other North Central Florida counties)",draft,https://palmsmg.org
+svc-research-7dd1323c38c1f593d51c8c07,12079,qualified_unconfirmed,"Madison (plus Alachua, Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://palmsmg.org
+svc-research-7dd1323c38c1f593d51c8c07,12001,regional_named_claim,"Madison (plus Alachua, Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://palmsmg.org
+svc-research-7dd1323c38c1f593d51c8c07,12023,regional_named_claim,"Madison (plus Alachua, Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://palmsmg.org
+svc-research-7dd1323c38c1f593d51c8c07,12029,regional_named_claim,"Madison (plus Alachua, Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://palmsmg.org
+svc-research-7dd1323c38c1f593d51c8c07,12041,regional_named_claim,"Madison (plus Alachua, Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://palmsmg.org
+svc-research-7dd1323c38c1f593d51c8c07,12047,regional_named_claim,"Madison (plus Alachua, Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://palmsmg.org
+svc-research-7dd1323c38c1f593d51c8c07,12067,regional_named_claim,"Madison (plus Alachua, Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://palmsmg.org
+svc-research-7dd1323c38c1f593d51c8c07,12075,regional_named_claim,"Madison (plus Alachua, Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://palmsmg.org
+svc-research-7dd1323c38c1f593d51c8c07,12121,regional_named_claim,"Madison (plus Alachua, Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://palmsmg.org
+svc-research-7ab2993cc83e973d9633c9cb,12079,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus 5 other Big Bend counties)",draft,https://apalacheecenter.org
+svc-research-7ab2993cc83e973d9633c9cb,12039,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus 5 other Big Bend counties)",draft,https://apalacheecenter.org
+svc-research-7ab2993cc83e973d9633c9cb,12077,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus 5 other Big Bend counties)",draft,https://apalacheecenter.org
+svc-research-82837957326f2308f84c4458,12131,named_county_claim,Walton,draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-81a64bd0405aaec07232a37d,12091,zip_specific_claim,"Okaloosa (Baker, Holt, Milligan zip codes only)",draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-78d371e743a238c602cbae4d,12086,named_county_claim,Miami-Dade,draft,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf
+svc-research-79f057b9aafc1dec4d587aa4,12085,qualified_unconfirmed,"Martin, St. Lucie (plus 11 other South/Central Florida counties)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-79f057b9aafc1dec4d587aa4,12111,qualified_unconfirmed,"Martin, St. Lucie (plus 11 other South/Central Florida counties)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-77abd3bc5dbdc0c97badd6b0,12095,named_county_claim,Orange,draft,https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx

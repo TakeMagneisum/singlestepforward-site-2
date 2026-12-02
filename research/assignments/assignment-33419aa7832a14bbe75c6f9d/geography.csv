@@ -1,0 +1,317 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-f7aebb729f86d1d807a8e566,12105,qualified_unconfirmed,Polk (plus Hardee and Highlands),draft,https://lakelandmom.com/community-resources-assistance-programs/
+svc-research-f7aebb729f86d1d807a8e566,12049,regional_named_claim,Polk (plus Hardee and Highlands),draft,https://lakelandmom.com/community-resources-assistance-programs/
+svc-research-f7aebb729f86d1d807a8e566,12055,regional_named_claim,Polk (plus Hardee and Highlands),draft,https://lakelandmom.com/community-resources-assistance-programs/
+svc-research-faa2cb4c1da3732ae50b23a4,12127,named_county_claim,Volusia,draft,https://www.coavolusia.org/contact/index
+svc-research-f425a5653c5d68952ef1fb69,12009,named_county_claim,Brevard,draft,https://feedhopenow.org/find-help/community-resources-brevard/
+svc-research-f1cf608f551b443cbeede187,12057,qualified_unconfirmed,"Hillsborough (plus Polk, Manatee, Hardee, Highlands)",draft,https://eldercare.acl.gov/resources?state=FL
+svc-research-f1cf608f551b443cbeede187,12105,regional_named_claim,"Hillsborough (plus Polk, Manatee, Hardee, Highlands)",draft,https://eldercare.acl.gov/resources?state=FL
+svc-research-f1cf608f551b443cbeede187,12081,regional_named_claim,"Hillsborough (plus Polk, Manatee, Hardee, Highlands)",draft,https://eldercare.acl.gov/resources?state=FL
+svc-research-f1cf608f551b443cbeede187,12049,regional_named_claim,"Hillsborough (plus Polk, Manatee, Hardee, Highlands)",draft,https://eldercare.acl.gov/resources?state=FL
+svc-research-f1cf608f551b443cbeede187,12055,regional_named_claim,"Hillsborough (plus Polk, Manatee, Hardee, Highlands)",draft,https://eldercare.acl.gov/resources?state=FL
+svc-research-f08304998e3915f3b37ddf77,12089,named_county_claim,Nassau,draft,https://www.nassaucountyfl.com/DocumentCenter/View/28730/No-Closed-Doors-Community-Resource-Guide
+svc-research-eebded7bab37b4eb71c9fd85,12003,named_county_claim,Baker,draft,https://www.bakercoa.org/
+svc-research-f449c231b1c318e95fa2acb4,12067,named_county_claim,Lafayette,draft,https://srecinc.org/service-areas/lafayette-county/
+svc-research-f8a7aff599ddfa5d4abd6c3e,12077,named_county_claim,Liberty,draft,https://www.fdot.gov/ctd/community-transportation-coordinators
+svc-research-eee0986729e963f49aa4b6c8,12079,qualified_unconfirmed,"Madison (plus Hamilton, Jefferson, Lafayette, Suwannee, Taylor)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-eee0986729e963f49aa4b6c8,12047,regional_named_claim,"Madison (plus Hamilton, Jefferson, Lafayette, Suwannee, Taylor)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-eee0986729e963f49aa4b6c8,12065,regional_named_claim,"Madison (plus Hamilton, Jefferson, Lafayette, Suwannee, Taylor)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-eee0986729e963f49aa4b6c8,12067,regional_named_claim,"Madison (plus Hamilton, Jefferson, Lafayette, Suwannee, Taylor)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-eee0986729e963f49aa4b6c8,12121,regional_named_claim,"Madison (plus Hamilton, Jefferson, Lafayette, Suwannee, Taylor)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-eee0986729e963f49aa4b6c8,12123,regional_named_claim,"Madison (plus Hamilton, Jefferson, Lafayette, Suwannee, Taylor)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-f6e319b2603916340a4b7f08,12037,qualified_unconfirmed,"Franklin, Gulf, Calhoun (plus Gadsden, Jefferson, Leon, Liberty, Wakulla)",draft,https://capitalareacommunityactionagency.com/calhoun-liberty-counties2/
+svc-research-f6e319b2603916340a4b7f08,12045,qualified_unconfirmed,"Franklin, Gulf, Calhoun (plus Gadsden, Jefferson, Leon, Liberty, Wakulla)",draft,https://capitalareacommunityactionagency.com/calhoun-liberty-counties2/
+svc-research-f6e319b2603916340a4b7f08,12013,qualified_unconfirmed,"Franklin, Gulf, Calhoun (plus Gadsden, Jefferson, Leon, Liberty, Wakulla)",draft,https://capitalareacommunityactionagency.com/calhoun-liberty-counties2/
+svc-research-f6e319b2603916340a4b7f08,12039,regional_named_claim,"Franklin, Gulf, Calhoun (plus Gadsden, Jefferson, Leon, Liberty, Wakulla)",draft,https://capitalareacommunityactionagency.com/calhoun-liberty-counties2/
+svc-research-f6e319b2603916340a4b7f08,12065,regional_named_claim,"Franklin, Gulf, Calhoun (plus Gadsden, Jefferson, Leon, Liberty, Wakulla)",draft,https://capitalareacommunityactionagency.com/calhoun-liberty-counties2/
+svc-research-f6e319b2603916340a4b7f08,12073,regional_named_claim,"Franklin, Gulf, Calhoun (plus Gadsden, Jefferson, Leon, Liberty, Wakulla)",draft,https://capitalareacommunityactionagency.com/calhoun-liberty-counties2/
+svc-research-f6e319b2603916340a4b7f08,12077,regional_named_claim,"Franklin, Gulf, Calhoun (plus Gadsden, Jefferson, Leon, Liberty, Wakulla)",draft,https://capitalareacommunityactionagency.com/calhoun-liberty-counties2/
+svc-research-f6e319b2603916340a4b7f08,12129,regional_named_claim,"Franklin, Gulf, Calhoun (plus Gadsden, Jefferson, Leon, Liberty, Wakulla)",draft,https://capitalareacommunityactionagency.com/calhoun-liberty-counties2/
+svc-research-f4b0b67cb2a6c9413e3a1598,12045,named_county_claim,Gulf,draft,https://floridaseniorsupport.com/directory/gulf-county-senior-citizens-association-port-st-joe-wewahitchka-cce-adi-hce-lead-agency/
+svc-research-fa4d38de6bc8b95fad034dbb,12063,named_county_claim,Jackson,draft,https://www.findhelp.org/jackson-county-senior-citizens--marianna-fl--liheap-fastrack/6040459839406080
+svc-research-f5818ce9d89fb23a7d24e2cb,12091,named_county_claim,"Okaloosa, Walton",draft,https://www.louislawgroup.com/employment-law-guide-for-destin-florida-workers
+svc-research-f5818ce9d89fb23a7d24e2cb,12131,named_county_claim,"Okaloosa, Walton",draft,https://www.louislawgroup.com/employment-law-guide-for-destin-florida-workers
+svc-research-f4d94cb82f330de2738881c4,12131,named_county_claim,Walton,draft,https://www.mywaltonfl.gov
+svc-research-f947bcf292b9ac72335f075e,12071,named_county_claim,Lee,draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-f8a40228767ba76e24779f8e,12099,named_county_claim,Palm Beach,draft,https://pbc.gov/Veterans/
+svc-research-f8be9fae5e7a01e7efa009ac,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f8be9fae5e7a01e7efa009ac,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+svc-research-f588dc2ce62fae597b280629,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-f588dc2ce62fae597b280629,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://faast.org/wp-content/uploads/2024/06/FAAST-Funding-Guide-Doc-06-2024.pdf
+svc-research-fc0a6aa17c02f0a18558018b,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-fc0a6aa17c02f0a18558018b,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.feedingflorida.org/our-network/find-your-food-bank/
+svc-research-ef7e56ab4cc409b99e45d173,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-ef7e56ab4cc409b99e45d173,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://aelcfl.org/contact-us
+svc-research-eeb67c35d36abe817acb6b88,12095,qualified_unconfirmed,"Orange, Seminole, Osceola (Statewide)",draft,https://www.myflfamilies.com/services/public-assistance/supplemental-nutrition-assistance-program-snap
+svc-research-eeb67c35d36abe817acb6b88,12117,qualified_unconfirmed,"Orange, Seminole, Osceola (Statewide)",draft,https://www.myflfamilies.com/services/public-assistance/supplemental-nutrition-assistance-program-snap
+svc-research-eeb67c35d36abe817acb6b88,12097,qualified_unconfirmed,"Orange, Seminole, Osceola (Statewide)",draft,https://www.myflfamilies.com/services/public-assistance/supplemental-nutrition-assistance-program-snap
+svc-research-f78501b6d19230b9ffb2d10d,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://helponeheart.org/
+svc-research-f78501b6d19230b9ffb2d10d,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://helponeheart.org/
+svc-research-f78501b6d19230b9ffb2d10d,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://helponeheart.org/
+svc-research-f994d316bc58d686750a7a56,12095,named_county_claim,"Orange, Osceola",draft,https://www.orangecountyfl.net/NeighborsHousing/HousingRehabilitation.aspx
+svc-research-f994d316bc58d686750a7a56,12097,named_county_claim,"Orange, Osceola",draft,https://www.orangecountyfl.net/NeighborsHousing/HousingRehabilitation.aspx
+svc-research-f6ea557fd11ec79b80f80f5f,12095,named_county_claim,"Orange, Seminole",draft,https://helpforcaregivers.org/caregiver-services/
+svc-research-f6ea557fd11ec79b80f80f5f,12117,named_county_claim,"Orange, Seminole",draft,https://helpforcaregivers.org/caregiver-services/
+svc-research-f67fc469f378bcbe7669881c,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.adultliteracyleague.org/get-started/
+svc-research-f67fc469f378bcbe7669881c,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.adultliteracyleague.org/get-started/
+svc-research-f67fc469f378bcbe7669881c,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.adultliteracyleague.org/get-started/

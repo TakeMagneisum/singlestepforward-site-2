@@ -1,0 +1,68 @@
+state,county_geoid,county,local_candidate_ids,statewide_candidate_ids,verified_new
+FL,12001,Alachua County,42,53,0
+FL,12003,Baker County,19,53,0
+FL,12005,Bay County,29,53,0
+FL,12007,Bradford County,31,53,0
+FL,12009,Brevard County,35,53,0
+FL,12011,Broward County,16,53,0
+FL,12013,Calhoun County,29,53,0
+FL,12015,Charlotte County,15,53,0
+FL,12017,Citrus County,25,53,0
+FL,12019,Clay County,21,53,0
+FL,12021,Collier County,16,53,0
+FL,12023,Columbia County,33,53,0
+FL,12027,DeSoto County,19,53,0
+FL,12029,Dixie County,37,53,0
+FL,12031,Duval County,28,53,0
+FL,12033,Escambia County,34,53,0
+FL,12035,Flagler County,35,53,0
+FL,12037,Franklin County,25,53,0
+FL,12039,Gadsden County,25,53,0
+FL,12041,Gilchrist County,37,53,0
+FL,12043,Glades County,16,53,0
+FL,12045,Gulf County,30,53,0
+FL,12047,Hamilton County,34,53,0
+FL,12049,Hardee County,28,53,0
+FL,12051,Hendry County,14,53,0
+FL,12053,Hernando County,36,53,0
+FL,12055,Highlands County,28,53,0
+FL,12057,Hillsborough County,27,53,0
+FL,12059,Holmes County,32,53,0
+FL,12061,Indian River County,31,53,0
+FL,12063,Jackson County,25,53,0
+FL,12065,Jefferson County,29,53,0
+FL,12067,Lafayette County,35,53,0
+FL,12069,Lake County,43,53,0
+FL,12071,Lee County,28,53,0
+FL,12073,Leon County,34,53,0
+FL,12075,Levy County,34,53,0
+FL,12077,Liberty County,29,53,0
+FL,12079,Madison County,28,53,0
+FL,12081,Manatee County,23,53,0
+FL,12083,Marion County,28,53,0
+FL,12085,Martin County,23,53,0
+FL,12086,Miami-Dade County,20,53,0
+FL,12087,Monroe County,16,53,0
+FL,12089,Nassau County,24,53,0
+FL,12091,Okaloosa County,28,53,0
+FL,12093,Okeechobee County,27,53,0
+FL,12095,Orange County,69,53,0
+FL,12097,Osceola County,54,53,0
+FL,12099,Palm Beach County,18,53,0
+FL,12101,Pasco County,31,53,0
+FL,12103,Pinellas County,30,53,0
+FL,12105,Polk County,40,53,0
+FL,12107,Putnam County,32,53,0
+FL,12109,St. Johns County,35,53,0
+FL,12111,St. Lucie County,34,53,0
+FL,12113,Santa Rosa County,32,53,0
+FL,12115,Sarasota County,17,53,0
+FL,12117,Seminole County,61,53,0
+FL,12119,Sumter County,35,53,0
+FL,12121,Suwannee County,33,53,0
+FL,12123,Taylor County,27,53,0
+FL,12125,Union County,28,53,0
+FL,12127,Volusia County,34,53,0
+FL,12129,Wakulla County,25,53,0
+FL,12131,Walton County,29,53,0
+FL,12133,Washington County,32,53,0

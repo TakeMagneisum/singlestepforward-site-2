@@ -1,0 +1,261 @@
+claim_id,service_id,claim_type,candidate_value,candidate_source,risk,review_interval_days,status
+claim-cf8a31d7f28d403b302100e8,svc-research-772470f63a974670c074f2db,organization,Tampa Hillsborough Homeless Initiative (THHI),https://www.thhi.org/,high,90,not checked
+claim-83eac7353e1a67c4f4c827f4,svc-research-772470f63a974670c074f2db,program,Continuum of Care Coordinated Entry & Housing Match,https://www.thhi.org/,high,90,not checked
+claim-696f7e6cc7c48aec9d344aca,svc-research-772470f63a974670c074f2db,description,"Lead Continuum of Care agency operating Coordinated Entry to assess unhoused individuals and families and match them to shelter, rapid re-housing, or permanent supportive housing.",https://www.thhi.org/,high,90,not checked
+claim-3c8bb1ab476cfc2badfff974,svc-research-772470f63a974670c074f2db,website,https://www.thhi.org,https://www.thhi.org/,high,90,not checked
+claim-ec567f4e1dcfb619f27047e5,svc-research-772470f63a974670c074f2db,application_url,https://www.thhi.org/homelessresources,https://www.thhi.org/,high,90,not checked
+claim-cc1dca558b6aba55111e07dd,svc-research-772470f63a974670c074f2db,phone,813-223-6115,https://www.thhi.org/,high,90,not checked
+claim-36238a86f0205bbbe5eac2fd,svc-research-772470f63a974670c074f2db,physical_location,Tampa FL (assessments via phone and partner access points),https://www.thhi.org/,high,90,not checked
+claim-ae890bdb3f359e2f6dcee441,svc-research-772470f63a974670c074f2db,service_area,Hillsborough,https://www.thhi.org/,high,90,not checked
+claim-d11861cee173ff9a8cd37e9f,svc-research-772470f63a974670c074f2db,eligibility,Individuals and families experiencing literal homelessness or imminent risk of homelessness in Hillsborough County.,https://www.thhi.org/,high,90,not checked
+claim-900fb9bc2db768afbb12b17d,svc-research-772470f63a974670c074f2db,cost,Free,https://www.thhi.org/,high,30,not checked
+claim-18ac4413a1bb50fbba98cfba,svc-research-772470f63a974670c074f2db,availability,,https://www.thhi.org/,high,30,not checked
+claim-dde3dd55f4b31c112f84b2c3,svc-research-772470f63a974670c074f2db,application_process,,https://www.thhi.org/,high,90,not checked
+claim-d8c256bb0ce20cd6f4d163d3,svc-research-772470f63a974670c074f2db,time_sensitive_conditions,,https://www.thhi.org/,high,30,not checked
+claim-8bbf42f6c86b9ac7f3c93750,svc-research-77abd3bc5dbdc0c97badd6b0,organization,Harbor House of Central Florida,https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,90,not checked
+claim-cb925694da1945ac1ba72c63,svc-research-77abd3bc5dbdc0c97badd6b0,program,"24-Hour Domestic Violence Crisis Line, Shelter & Legal Advocacy",https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,90,not checked
+claim-2c3049d3d456d03a346149de,svc-research-77abd3bc5dbdc0c97badd6b0,description,"State-certified domestic violence center providing confidential emergency shelter, injunction legal advocacy, counseling, and kennel care for pets.",https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,90,not checked
+claim-6c00c35657194aea23080525,svc-research-77abd3bc5dbdc0c97badd6b0,website,https://www.harborhousefl.com,https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,90,not checked
+claim-a47647819d5dd402d31551ad,svc-research-77abd3bc5dbdc0c97badd6b0,application_url,unknown,https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,90,not checked
+claim-6d3247d688eb0f945b8943e4,svc-research-77abd3bc5dbdc0c97badd6b0,phone,407-886-2856,https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,90,not checked
+claim-4cf920d6e6176469d9c422db,svc-research-77abd3bc5dbdc0c97badd6b0,physical_location,Confidential location (Orange County),https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,90,not checked
+claim-2c40babe90ae3b54949d2834,svc-research-77abd3bc5dbdc0c97badd6b0,service_area,Orange,https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,90,not checked
+claim-59a8d511ba21c6ead2ef7a7b,svc-research-77abd3bc5dbdc0c97badd6b0,eligibility,Survivors of domestic violence and their children (and pets) seeking safety or advocacy.,https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,90,not checked
+claim-23c48718adc3e80b197f7307,svc-research-77abd3bc5dbdc0c97badd6b0,cost,Free,https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,30,not checked
+claim-8a0954622f4a8fc10c0c28af,svc-research-77abd3bc5dbdc0c97badd6b0,availability,,https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,30,not checked
+claim-5f58733aa7a762d9a2e2bd26,svc-research-77abd3bc5dbdc0c97badd6b0,application_process,,https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,90,not checked
+claim-0d78fd3acc16cf24ae78325c,svc-research-77abd3bc5dbdc0c97badd6b0,time_sensitive_conditions,,https://www.orangecountyfl.net/OpenGovernment/DomesticViolenceCommission/SurvivorVictimAssistance.aspx,high,30,not checked
+claim-1de7e61a0e2f3f7b5685b778,svc-research-7821c46db5db21373258f686,organization,"Suwannee River Economic Council, Inc. (SREC)",https://discoverseniorbenefits.com/benefits/florida/suwannee,high,90,not checked
+claim-4ef01646096bac3c3a62eb5d,svc-research-7821c46db5db21373258f686,program,"Suwannee County LIHEAP, EHEAP & CSBG Utility/Emergency Assistance",https://discoverseniorbenefits.com/benefits/florida/suwannee,high,90,not checked
+claim-2051ec4589ac419b7321568a,svc-research-7821c46db5db21373258f686,description,"Administers federal LIHEAP regular and crisis energy bill payments, Emergency Home Energy Assistance for the Elderly (EHEAP, age 60+), and CSBG poverty-relief services in Suwannee County.",https://discoverseniorbenefits.com/benefits/florida/suwannee,high,90,not checked
+claim-ed050dfd4f37ae866ea77640,svc-research-7821c46db5db21373258f686,website,https://srecinc.org,https://discoverseniorbenefits.com/benefits/florida/suwannee,high,90,not checked
+claim-ddd96d37011d318c54758578,svc-research-7821c46db5db21373258f686,application_url,https://srecinc.org/,https://discoverseniorbenefits.com/benefits/florida/suwannee,high,90,not checked
+claim-92a1756877f2ff33fc7bbf21,svc-research-7821c46db5db21373258f686,phone,386-362-6079,https://discoverseniorbenefits.com/benefits/florida/suwannee,high,90,not checked
+claim-5d97868c66354ba6a4cd3501,svc-research-7821c46db5db21373258f686,physical_location,11490 CR 49 Live Oak FL 32060 (Main HQ: 386-362-4115),https://discoverseniorbenefits.com/benefits/florida/suwannee,high,90,not checked
+claim-969f5cdd829e371cf0ea8249,svc-research-7821c46db5db21373258f686,service_area,Suwannee (plus 11 other North Florida counties),https://discoverseniorbenefits.com/benefits/florida/suwannee,high,90,not checked
+claim-3cc348572901e7c5b3687213,svc-research-7821c46db5db21373258f686,eligibility,Suwannee County residency; household income within federal LIHEAP/CSBG limits (or age 60+ with energy crisis for EHEAP).,https://discoverseniorbenefits.com/benefits/florida/suwannee,high,90,not checked
+claim-be7b43a41b3aaa2758f10ec1,svc-research-7821c46db5db21373258f686,cost,Free,https://discoverseniorbenefits.com/benefits/florida/suwannee,high,30,not checked
+claim-7b613a2019a9033dc95d332a,svc-research-7821c46db5db21373258f686,availability,,https://discoverseniorbenefits.com/benefits/florida/suwannee,high,30,not checked
+claim-2b5319adaa16bd6fb35e8c6f,svc-research-7821c46db5db21373258f686,application_process,,https://discoverseniorbenefits.com/benefits/florida/suwannee,high,90,not checked
+claim-652fe96d0d6fe8ff6c34d25d,svc-research-7821c46db5db21373258f686,time_sensitive_conditions,,https://discoverseniorbenefits.com/benefits/florida/suwannee,high,30,not checked
+claim-b3eb01eb9dafe27e5ab124f3,svc-research-78d371e743a238c602cbae4d,organization,Miami-Dade County Homeless Trust,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,90,not checked
+claim-43a43e0fa663b466ce20c5fb,svc-research-78d371e743a238c602cbae4d,program,Continuum of Care Homeless Helpline & Coordinated Entry (Miami-Dade),https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,90,not checked
+claim-cec83d25c3525898c3d5525f,svc-research-78d371e743a238c602cbae4d,description,"Coordinates Miami-Dade County's homeless continuum of care, connecting unsheltered individuals and families to emergency shelter, rapid re-housing, and supportive housing.",https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,90,not checked
+claim-9833c417cb77ec5173af0566,svc-research-78d371e743a238c602cbae4d,website,https://www.homelesstrust.org,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,90,not checked
+claim-18e2a3e570681e61bcabfba3,svc-research-78d371e743a238c602cbae4d,application_url,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,90,not checked
+claim-3f620cabf3afc16097614efc,svc-research-78d371e743a238c602cbae4d,phone,unknown,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,90,not checked
+claim-c2d22110559db916ca3f4a04,svc-research-78d371e743a238c602cbae4d,physical_location,Miami-Dade County FL,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,90,not checked
+claim-01562fd610b03b6d7d6a4ac9,svc-research-78d371e743a238c602cbae4d,service_area,Miami-Dade,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,90,not checked
+claim-53769b3961e440b574ff46e0,svc-research-78d371e743a238c602cbae4d,eligibility,Individuals and families experiencing literal homelessness or imminent housing crisis in Miami-Dade County.,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,90,not checked
+claim-61c57d8f4f7d4dbc3db0046f,svc-research-78d371e743a238c602cbae4d,cost,Free,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,30,not checked
+claim-41a5b9a85d23961230ce39e0,svc-research-78d371e743a238c602cbae4d,availability,,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,30,not checked
+claim-41c09660c393dd4344bd868d,svc-research-78d371e743a238c602cbae4d,application_process,,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,90,not checked
+claim-aec3b4320bfa93d9b394c693,svc-research-78d371e743a238c602cbae4d,time_sensitive_conditions,,https://www.homelesstrust.org/resources-homeless/library/coc-subcommittee/miami-dade-gaps-and-needs-report.pdf,high,30,not checked
+claim-5e8c8d574d9412f120503917,svc-research-79ad9dc63d4d476b820442c9,organization,Palms Medical Group,https://palmsmg.org,high,90,not checked
+claim-f444d6d88ac39dd0bd52db6d,svc-research-79ad9dc63d4d476b820442c9,program,"Dixie & Gilchrist County FQHC Medical, Dental & Behavioral Health Clinics",https://palmsmg.org,high,90,not checked
+claim-23f655bd639605e8bb36f3f1,svc-research-79ad9dc63d4d476b820442c9,description,"Federally Qualified Health Center operating sliding-scale primary medical, pediatric, dental, and behavioral health clinics serving Dixie and Gilchrist counties.",https://palmsmg.org,high,90,not checked
+claim-510cb2c22c7b82d8f269d77a,svc-research-79ad9dc63d4d476b820442c9,website,https://palmsmg.org,https://palmsmg.org,high,90,not checked
+claim-d48a52d85cd242690223452a,svc-research-79ad9dc63d4d476b820442c9,application_url,unknown,https://palmsmg.org,high,90,not checked
+claim-9f87aaf79feadc2f74ecfd19,svc-research-79ad9dc63d4d476b820442c9,phone,888-730-2374,https://palmsmg.org,high,90,not checked
+claim-ece5cdb5a7620532717b9118,svc-research-79ad9dc63d4d476b820442c9,physical_location,Multiple North Central Florida clinic sites serving Dixie and Gilchrist counties,https://palmsmg.org,high,90,not checked
+claim-b7acc26b44e21cb548e6b064,svc-research-79ad9dc63d4d476b820442c9,service_area,"Dixie, Gilchrist (plus 7 other North Central Florida counties)",https://palmsmg.org,high,90,not checked
+claim-3e97e5c1c305271d3d8876dc,svc-research-79ad9dc63d4d476b820442c9,eligibility,Open to all patients regardless of insurance status; sliding fee discounts based on household size and income.,https://palmsmg.org,high,90,not checked
+claim-c37aefe7353aa015b80b2886,svc-research-79ad9dc63d4d476b820442c9,cost,"Sliding fee scale; accepts Medicaid, Medicare, and private insurance",https://palmsmg.org,high,30,not checked
+claim-5c39f5b707736ff9548efb94,svc-research-79ad9dc63d4d476b820442c9,availability,,https://palmsmg.org,high,30,not checked
+claim-aaea8ab8e8c38562c168b01e,svc-research-79ad9dc63d4d476b820442c9,application_process,,https://palmsmg.org,high,90,not checked
+claim-e9d8f4dccdd7fb725000826d,svc-research-79ad9dc63d4d476b820442c9,time_sensitive_conditions,,https://palmsmg.org,high,30,not checked
+claim-6f41a261da358b70af23da90,svc-research-79ae95b0e00bdb869ee02b41,organization,United Way of North Central Florida,https://keystohome.org/help/levy/,high,90,not checked
+claim-5879a89486d805719955d9a5,svc-research-79ae95b0e00bdb869ee02b41,program,Keys to Home Continuum of Care Coordinated Entry (Alachua & Levy),https://keystohome.org/help/levy/,high,90,not checked
+claim-1392f6462f14664ee1d3b30c,svc-research-79ae95b0e00bdb869ee02b41,description,"Coordinates homeless prevention, rapid re-housing, and shelter assessments across Alachua and Levy counties via 2-1-1 and online intake.",https://keystohome.org/help/levy/,high,90,not checked
+claim-fbaec332cced14a65cfbc518,svc-research-79ae95b0e00bdb869ee02b41,website,https://keystohome.org,https://keystohome.org/help/levy/,high,90,not checked
+claim-64813ead58a65306f58a05f8,svc-research-79ae95b0e00bdb869ee02b41,application_url,https://keystohome.org/help/levy/,https://keystohome.org/help/levy/,high,90,not checked
+claim-7fb4de81e977d8fcc2966304,svc-research-79ae95b0e00bdb869ee02b41,phone,211 or 352-332-4636,https://keystohome.org/help/levy/,high,90,not checked
+claim-fefc126a49025e922bc284a9,svc-research-79ae95b0e00bdb869ee02b41,physical_location,6031 NW 1st Place Gainesville FL 32607 (serves Alachua and Levy),https://keystohome.org/help/levy/,high,90,not checked
+claim-169decfabdbbf4ebea844254,svc-research-79ae95b0e00bdb869ee02b41,service_area,"Alachua, Levy (plus Bradford, Gilchrist, Putnam, Union)",https://keystohome.org/help/levy/,high,90,not checked
+claim-6b246151301359d7da2899c9,svc-research-79ae95b0e00bdb869ee02b41,eligibility,Individuals and families experiencing literal homelessness or imminent risk of eviction in Alachua or Levy counties.,https://keystohome.org/help/levy/,high,90,not checked
+claim-be3f587e197d72ca604a0507,svc-research-79ae95b0e00bdb869ee02b41,cost,Free,https://keystohome.org/help/levy/,high,30,not checked
+claim-3cebb60e571b39c6be45141d,svc-research-79ae95b0e00bdb869ee02b41,availability,,https://keystohome.org/help/levy/,high,30,not checked
+claim-333e32539f6017081ad00add,svc-research-79ae95b0e00bdb869ee02b41,application_process,,https://keystohome.org/help/levy/,high,90,not checked
+claim-71b02826f35a4aa69e9bc6ff,svc-research-79ae95b0e00bdb869ee02b41,time_sensitive_conditions,,https://keystohome.org/help/levy/,high,30,not checked
+claim-b870f972ac98ede2b3998dd8,svc-research-79f057b9aafc1dec4d587aa4,organization,"Florida Rural Legal Services, Inc. (FRLS)",https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,90,not checked
+claim-036649fb45470560ec1ff34e,svc-research-79f057b9aafc1dec4d587aa4,program,Fort Pierce Office Free Civil Legal Aid (Martin & St. Lucie Counties),https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,90,not checked
+claim-ecf8a51d821ffa85b36aaf88,svc-research-79f057b9aafc1dec4d587aa4,description,"Nonprofit law firm providing free civil legal representation for low-income residents, seniors (60+), and farmworkers in Martin and St. Lucie counties across housing/eviction, family law, domestic violence, consumer debt, and public benefits.",https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,90,not checked
+claim-8341b36c6847a3a39051b5e3,svc-research-79f057b9aafc1dec4d587aa4,website,https://www.frls.org,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,90,not checked
+claim-3772e06627eeaf3fe06e9496,svc-research-79f057b9aafc1dec4d587aa4,application_url,unknown,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,90,not checked
+claim-1d61c723ed9e4c09c0412826,svc-research-79f057b9aafc1dec4d587aa4,phone,772-466-4766,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,90,not checked
+claim-680745a0b383a120768485c5,svc-research-79f057b9aafc1dec4d587aa4,physical_location,Fort Pierce FL (serves Martin and St. Lucie counties),https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,90,not checked
+claim-ae6c145c5d3f22d6f7e22082,svc-research-79f057b9aafc1dec4d587aa4,service_area,"Martin, St. Lucie (plus 11 other South/Central Florida counties)",https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,90,not checked
+claim-01baeef164253d54724079f3,svc-research-79f057b9aafc1dec4d587aa4,eligibility,Low-income residents meeting federal LSC income/asset guidelines; seniors 60+ and farmworkers served under specialized grants.,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,90,not checked
+claim-9faa57424d848e9fa92227dc,svc-research-79f057b9aafc1dec4d587aa4,cost,Free,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,30,not checked
+claim-2bee3436307c9b23e57a32fc,svc-research-79f057b9aafc1dec4d587aa4,availability,,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,30,not checked
+claim-6e9441ccbf05c3374e710c93,svc-research-79f057b9aafc1dec4d587aa4,application_process,,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,90,not checked
+claim-34393b9e7fcfb8835dee8b67,svc-research-79f057b9aafc1dec4d587aa4,time_sensitive_conditions,,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources,high,30,not checked
+claim-4a4029a015e44e7c2edc92b1,svc-research-7a7e68a0e428bb1d246fc799,organization,St. Johns County Government,https://www.sjcfl.us/departments/social-services/,high,90,not checked
+claim-1f70758cc791fda237fc42c8,svc-research-7a7e68a0e428bb1d246fc799,program,Solid Waste Tax Exemption (Financial Hardship),https://www.sjcfl.us/departments/social-services/,high,90,not checked
+claim-7c1c6a95b7485d61f21c7967,svc-research-7a7e68a0e428bb1d246fc799,description,Provides annual solid waste assessment exemption for qualifying low-income St. Johns County homeowners experiencing financial hardship.,https://www.sjcfl.us/departments/social-services/,high,90,not checked
+claim-bfbc29139460e9383bf647f4,svc-research-7a7e68a0e428bb1d246fc799,website,https://www.sjcfl.us,https://www.sjcfl.us/departments/social-services/,high,90,not checked
+claim-e08f7142e5262e4bb0bd51d8,svc-research-7a7e68a0e428bb1d246fc799,application_url,https://www.sjcfl.us/departments/social-services/,https://www.sjcfl.us/departments/social-services/,high,90,not checked
+claim-dca8ac3c0a7424417f65bd90,svc-research-7a7e68a0e428bb1d246fc799,phone,904-209-6140,https://www.sjcfl.us/departments/social-services/,high,90,not checked
+claim-72486f99e26962d46a2fd994,svc-research-7a7e68a0e428bb1d246fc799,physical_location,200 San Sebastian View Suite 2300 St. Augustine FL 32084,https://www.sjcfl.us/departments/social-services/,high,90,not checked
+claim-e1ae4d976488c06f2effe194,svc-research-7a7e68a0e428bb1d246fc799,service_area,St. Johns,https://www.sjcfl.us/departments/social-services/,high,90,not checked
+claim-dfb3f942781b4a71c5fdba94,svc-research-7a7e68a0e428bb1d246fc799,eligibility,Owner-occupied St. Johns County homeowners meeting county financial hardship income/asset guidelines.,https://www.sjcfl.us/departments/social-services/,high,90,not checked
+claim-c7bafc410bf007b094f99444,svc-research-7a7e68a0e428bb1d246fc799,cost,Free,https://www.sjcfl.us/departments/social-services/,high,30,not checked
+claim-db81c424c0dee8dfee4f04f3,svc-research-7a7e68a0e428bb1d246fc799,availability,,https://www.sjcfl.us/departments/social-services/,high,30,not checked
+claim-9dcce95595960bad227c7960,svc-research-7a7e68a0e428bb1d246fc799,application_process,,https://www.sjcfl.us/departments/social-services/,high,90,not checked
+claim-3b87dc4c63c88a6688c019af,svc-research-7a7e68a0e428bb1d246fc799,time_sensitive_conditions,,https://www.sjcfl.us/departments/social-services/,high,30,not checked
+claim-c4543ea9b1bb4975b79ef800,svc-research-7ab2993cc83e973d9633c9cb,organization,"Apalachee Center, Inc.",https://apalacheecenter.org,high,90,not checked
+claim-f02468c5715ea6015ae58554,svc-research-7ab2993cc83e973d9633c9cb,program,"Madison, Gadsden & Liberty Outpatient Behavioral Health & 24/7 Crisis Services",https://apalacheecenter.org,high,90,not checked
+claim-4bb6ea9c0852fdcfdc7cd9de,svc-research-7ab2993cc83e973d9633c9cb,description,"Regional community behavioral health center providing 24/7 crisis stabilization, outpatient counseling, psychiatric care, and substance use recovery across Madison, Gadsden, and Liberty counties.",https://apalacheecenter.org,high,90,not checked
+claim-d2d2415e38b64a99f17fa51a,svc-research-7ab2993cc83e973d9633c9cb,website,https://apalacheecenter.org,https://apalacheecenter.org,high,90,not checked
+claim-8c2817838d435cd40959bd1d,svc-research-7ab2993cc83e973d9633c9cb,application_url,unknown,https://apalacheecenter.org,high,90,not checked
+claim-ff993acbf7e6821aaef9fdac,svc-research-7ab2993cc83e973d9633c9cb,phone,800-342-0774,https://apalacheecenter.org,high,90,not checked
+claim-b821d42deee769d86b7eec16,svc-research-7ab2993cc83e973d9633c9cb,physical_location,"Outpatient offices in Madison, Quincy, and Bristol",https://apalacheecenter.org,high,90,not checked
+claim-decd620ad62c19e2af5361fc,svc-research-7ab2993cc83e973d9633c9cb,service_area,"Madison, Gadsden, Liberty (plus 5 other Big Bend counties)",https://apalacheecenter.org,high,90,not checked
+claim-2364c398ea3014b76ab97eb7,svc-research-7ab2993cc83e973d9633c9cb,eligibility,Open to adults and children; sliding fee scale and state safety-net funding available for uninsured low-income residents.,https://apalacheecenter.org,high,90,not checked
+claim-c5089a5af9c1bcadec8c8f64,svc-research-7ab2993cc83e973d9633c9cb,cost,Crisis hotline is free; outpatient services use sliding scale/insurance,https://apalacheecenter.org,high,30,not checked
+claim-cf0e032f31916f0bad267b6a,svc-research-7ab2993cc83e973d9633c9cb,availability,,https://apalacheecenter.org,high,30,not checked
+claim-6313bea45a7b0bec46298406,svc-research-7ab2993cc83e973d9633c9cb,application_process,,https://apalacheecenter.org,high,90,not checked
+claim-3c1ccafeaf48c194d0a1007b,svc-research-7ab2993cc83e973d9633c9cb,time_sensitive_conditions,,https://apalacheecenter.org,high,30,not checked
+claim-4814ca3f3bc3c5070818a1e4,svc-research-7b86193300eeb77abaafab25,organization,Suwannee County Board of County Commissioners / Suwannee River Economic Council,https://suwanneecountyfl.gov/ship-housing/,high,90,not checked
+claim-0feb7ab992aa8634096c1464,svc-research-7b86193300eeb77abaafab25,program,"Suwannee County SHIP Housing Program (Purchase, Rehabilitation & Disaster Repair)",https://suwanneecountyfl.gov/ship-housing/,high,90,not checked
+claim-6e1d60af6f27e048382dee5b,svc-research-7b86193300eeb77abaafab25,description,Provides SHIP down payment/closing cost assistance (including escrow for minor repairs on existing homes) and owner-occupied housing rehabilitation/replacement for income-eligible Suwannee County residents.,https://suwanneecountyfl.gov/ship-housing/,high,90,not checked
+claim-f3cc16e34457b6e4cc57e16f,svc-research-7b86193300eeb77abaafab25,website,https://suwanneecountyfl.gov,https://suwanneecountyfl.gov/ship-housing/,high,90,not checked
+claim-5036c660993464021e88a7d2,svc-research-7b86193300eeb77abaafab25,application_url,https://suwanneecountyfl.gov/ship-housing/,https://suwanneecountyfl.gov/ship-housing/,high,90,not checked
+claim-f4f7eb83087b47e5b35eccad,svc-research-7b86193300eeb77abaafab25,phone,386-364-3400,https://suwanneecountyfl.gov/ship-housing/,high,90,not checked
+claim-fea916570f5cebf41d8ea856,svc-research-7b86193300eeb77abaafab25,physical_location,224 Pine Ave SW 2nd Floor Live Oak FL 32064 (administered with SREC: 386-362-4115),https://suwanneecountyfl.gov/ship-housing/,high,90,not checked
+claim-4f677cf18ed4c2972773b7a4,svc-research-7b86193300eeb77abaafab25,service_area,Suwannee,https://suwanneecountyfl.gov/ship-housing/,high,90,not checked
+claim-65e58a57c646723ee91cf363,svc-research-7b86193300eeb77abaafab25,eligibility,"Suwannee County residency; very low-, low-, or moderate-income limits; lender pre-approval required for purchase assistance; manufactured homes <=10 yrs old (rehab) or <=15 yrs old (purchase).",https://suwanneecountyfl.gov/ship-housing/,high,90,not checked
+claim-c2ae7cdc68d7d383d9dd67a8,svc-research-7b86193300eeb77abaafab25,cost,0% deferred/forgivable loan or grant,https://suwanneecountyfl.gov/ship-housing/,high,30,not checked
+claim-87221cd1938ada16e02ff1b5,svc-research-7b86193300eeb77abaafab25,availability,,https://suwanneecountyfl.gov/ship-housing/,high,30,not checked
+claim-99a1573e602a652d3c302b2e,svc-research-7b86193300eeb77abaafab25,application_process,,https://suwanneecountyfl.gov/ship-housing/,high,90,not checked
+claim-d51cab3ce7b1cafd47320367,svc-research-7b86193300eeb77abaafab25,time_sensitive_conditions,,https://suwanneecountyfl.gov/ship-housing/,high,30,not checked
+claim-8675a44e28d9a0ab7c1a03a5,svc-research-7c3630f6cffb51fb4b2d7436,organization,Community of Hope,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,90,not checked
+claim-d04d7cac95b57020ca76d4b4,svc-research-7c3630f6cffb51fb4b2d7436,program,Transitional Family Housing & Case Management,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,90,not checked
+claim-94db1d76817935673e39836d,svc-research-7c3630f6cffb51fb4b2d7436,description,Provides transitional apartments and supportive services for unhoused families with minor children in South Brevard.,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,90,not checked
+claim-f81cb3d069063cddd2421f77,svc-research-7c3630f6cffb51fb4b2d7436,website,https://www.hopeofbrevard.com,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,90,not checked
+claim-6442c29adcac35fe2ef42a0c,svc-research-7c3630f6cffb51fb4b2d7436,application_url,https://www.hopeofbrevard.com/,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,90,not checked
+claim-5c944d68e4559cec4236cb1d,svc-research-7c3630f6cffb51fb4b2d7436,phone,321-474-0966,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,90,not checked
+claim-e2f163d467745014a3128ea5,svc-research-7c3630f6cffb51fb4b2d7436,physical_location,Palm Bay FL 32905,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,90,not checked
+claim-a9f9dc505884eed3e6eb7897,svc-research-7c3630f6cffb51fb4b2d7436,service_area,Brevard,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,90,not checked
+claim-d395c15f79a3887b259ac3e9,svc-research-7c3630f6cffb51fb4b2d7436,eligibility,Families with dependent children experiencing homelessness in Brevard County.,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,90,not checked
+claim-71907128d8693a3919eba9d3,svc-research-7c3630f6cffb51fb4b2d7436,cost,Free or program savings model,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,30,not checked
+claim-42b4057e06f34acb0b006257,svc-research-7c3630f6cffb51fb4b2d7436,availability,,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,30,not checked
+claim-a526f11e294234fb02be399c,svc-research-7c3630f6cffb51fb4b2d7436,application_process,,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,90,not checked
+claim-52f65472bc36bd6b39e83914,svc-research-7c3630f6cffb51fb4b2d7436,time_sensitive_conditions,,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026,high,30,not checked
+claim-2f5e5b319a7f43baeeff8286,svc-research-7d9a1b69d61c11c9815a19f9,organization,CASA Marion (Ocala Domestic Violence / Sexual Assault Center),https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,90,not checked
+claim-1aa0efbfe8d51d25fba03c4d,svc-research-7d9a1b69d61c11c9815a19f9,program,"24/7 Domestic Violence Crisis Hotline, Safe Shelter & Legal Advocacy",https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,90,not checked
+claim-9ba8fe41c3de087cfce88ab8,svc-research-7d9a1b69d61c11c9815a19f9,description,"State-certified domestic violence center serving Marion County with 24/7 crisis support, confidential emergency shelter, injunction legal advocacy, and counseling.",https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,90,not checked
+claim-6a0d2375b4e31e9fcafbb47d,svc-research-7d9a1b69d61c11c9815a19f9,website,unknown,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,90,not checked
+claim-30c420eafb9ee3ac78b39113,svc-research-7d9a1b69d61c11c9815a19f9,application_url,unknown,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,90,not checked
+claim-130d637676c23a14c60c6ac0,svc-research-7d9a1b69d61c11c9815a19f9,phone,352-722-2272,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,90,not checked
+claim-fbcf6bc6ec03b02016652911,svc-research-7d9a1b69d61c11c9815a19f9,physical_location,717 SW MLK Jr Ave Building 6 Ocala FL 34471 (Outreach; shelter is confidential),https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,90,not checked
+claim-bbbfb7cafd8c2bdf02c511a6,svc-research-7d9a1b69d61c11c9815a19f9,service_area,Marion,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,90,not checked
+claim-79b0fe0af277af6c878bde43,svc-research-7d9a1b69d61c11c9815a19f9,eligibility,Survivors of domestic violence and their dependent children.,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,90,not checked
+claim-8fea5b88e826872835cbfbc4,svc-research-7d9a1b69d61c11c9815a19f9,cost,Free,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,30,not checked
+claim-34aafa15e3a62a91cfe54e0f,svc-research-7d9a1b69d61c11c9815a19f9,availability,,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,30,not checked
+claim-134ea8d4f2df561e0d05277c,svc-research-7d9a1b69d61c11c9815a19f9,application_process,,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,90,not checked
+claim-39291648a1495408058492ea,svc-research-7d9a1b69d61c11c9815a19f9,time_sensitive_conditions,,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/,high,30,not checked
+claim-7c900afe8fc1fb68025a4587,svc-research-7dd1323c38c1f593d51c8c07,organization,Palms Medical Group,https://palmsmg.org,high,90,not checked
+claim-f09e6d954be49c7b85d88ded,svc-research-7dd1323c38c1f593d51c8c07,program,"Madison County FQHC Primary Medical, Dental & Behavioral Health Clinic",https://palmsmg.org,high,90,not checked
+claim-47cbf96130fca0074cb712bd,svc-research-7dd1323c38c1f593d51c8c07,description,"Federally Qualified Health Center providing sliding-scale primary medical care, pediatrics, dental services, and behavioral health in Madison County.",https://palmsmg.org,high,90,not checked
+claim-78968f2848f7bc5ed76b6ca5,svc-research-7dd1323c38c1f593d51c8c07,website,https://palmsmg.org,https://palmsmg.org,high,90,not checked
+claim-1286351d21002351fe1a344f,svc-research-7dd1323c38c1f593d51c8c07,application_url,unknown,https://palmsmg.org,high,90,not checked
+claim-f2ba3d7e58c6fb3035a15ea6,svc-research-7dd1323c38c1f593d51c8c07,phone,888-730-2374,https://palmsmg.org,high,90,not checked
+claim-25d63b172246e0a6570a572d,svc-research-7dd1323c38c1f593d51c8c07,physical_location,Madison FL (multiple North Central Florida clinic sites),https://palmsmg.org,high,90,not checked
+claim-dfd7ab2820fd9a906e069300,svc-research-7dd1323c38c1f593d51c8c07,service_area,"Madison (plus Alachua, Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",https://palmsmg.org,high,90,not checked
+claim-975735ee1c480092baafbe0e,svc-research-7dd1323c38c1f593d51c8c07,eligibility,Open to all patients regardless of insurance status; sliding fee discounts based on household size and income.,https://palmsmg.org,high,90,not checked
+claim-626b679f6139dda700ac4dde,svc-research-7dd1323c38c1f593d51c8c07,cost,"Sliding fee scale; accepts Medicaid, Medicare, and private insurance",https://palmsmg.org,high,30,not checked
+claim-e5a8701028592513de726569,svc-research-7dd1323c38c1f593d51c8c07,availability,,https://palmsmg.org,high,30,not checked
+claim-58eb6b77f4b75a3c4740a53e,svc-research-7dd1323c38c1f593d51c8c07,application_process,,https://palmsmg.org,high,90,not checked
+claim-0c1abcde9412d530484567f4,svc-research-7dd1323c38c1f593d51c8c07,time_sensitive_conditions,,https://palmsmg.org,high,30,not checked
+claim-51bc366e2dd648e82e2a063e,svc-research-7e99317ca1c2481793b7e5a3,organization,"Suwannee River Economic Council, Inc. (SREC)",https://srecinc.org/service-areas/dixie-county/,high,90,not checked
+claim-0c3709e6974e2ceb9742d239,svc-research-7e99317ca1c2481793b7e5a3,program,"Dixie County SHIP Housing Program (Down Payment, Owner-Occupied Rehab & Emergency Repair)",https://srecinc.org/service-areas/dixie-county/,high,90,not checked
+claim-0608764c99d324c4321277d5,svc-research-7e99317ca1c2481793b7e5a3,description,"Administers State Housing Initiatives Partnership (SHIP) funds for down payment and closing cost assistance, owner-occupied housing rehabilitation, and emergency repairs in Dixie County.",https://srecinc.org/service-areas/dixie-county/,high,90,not checked
+claim-71423751780e7d8cffd5a1b5,svc-research-7e99317ca1c2481793b7e5a3,website,https://srecinc.org,https://srecinc.org/service-areas/dixie-county/,high,90,not checked
+claim-14ba9216f7e4acabb4f5500a,svc-research-7e99317ca1c2481793b7e5a3,application_url,https://srecinc.org/service-areas/dixie-county/,https://srecinc.org/service-areas/dixie-county/,high,90,not checked
+claim-d9b349ddb406331e34c66bf2,svc-research-7e99317ca1c2481793b7e5a3,phone,352-498-5018,https://srecinc.org/service-areas/dixie-county/,high,90,not checked
+claim-3e727aaffbec509c776fa84e,svc-research-7e99317ca1c2481793b7e5a3,physical_location,314 NE 255th St Cross City FL 32628 (HQ: Live Oak FL),https://srecinc.org/service-areas/dixie-county/,high,90,not checked
+claim-109e489eef9940b44dedf7c3,svc-research-7e99317ca1c2481793b7e5a3,service_area,Dixie,https://srecinc.org/service-areas/dixie-county/,high,90,not checked
+claim-7d06fa784efa05a2d96928b6,svc-research-7e99317ca1c2481793b7e5a3,eligibility,"Dixie County residency; household income within state SHIP very low-, low-, or moderate-income limits; subject to Notice of Funding Availability (NOFA).",https://srecinc.org/service-areas/dixie-county/,high,90,not checked
+claim-7dec57c27cdae97f4d2f7c5a,svc-research-7e99317ca1c2481793b7e5a3,cost,0% deferred/forgivable loan or grant,https://srecinc.org/service-areas/dixie-county/,high,30,not checked
+claim-c17a197c06182b07a6140241,svc-research-7e99317ca1c2481793b7e5a3,availability,,https://srecinc.org/service-areas/dixie-county/,high,30,not checked
+claim-157a1468005fe99c4eb3ec51,svc-research-7e99317ca1c2481793b7e5a3,application_process,,https://srecinc.org/service-areas/dixie-county/,high,90,not checked
+claim-25b3fc13b69d64b4410b6ffa,svc-research-7e99317ca1c2481793b7e5a3,time_sensitive_conditions,,https://srecinc.org/service-areas/dixie-county/,high,30,not checked
+claim-cfac13cf5a837efe83a150a9,svc-research-7ff9eece3c4cab3359879093,organization,Polk County Government,https://www.polkfl.gov/services/community-health-care/,high,90,not checked
+claim-25d0880eccc52267f75d755b,svc-research-7ff9eece3c4cab3359879093,program,Polk HealthCare Plan,https://www.polkfl.gov/services/community-health-care/,high,90,not checked
+claim-467299f4b79bc36722736538,svc-research-7ff9eece3c4cab3359879093,description,"County-funded managed health coverage providing primary care, specialty care, hospital services, and prescriptions to low-income uninsured Polk County residents.",https://www.polkfl.gov/services/community-health-care/,high,90,not checked
+claim-373e260b1590cf10ec61c0c5,svc-research-7ff9eece3c4cab3359879093,website,https://www.polkfl.gov,https://www.polkfl.gov/services/community-health-care/,high,90,not checked
+claim-e90b7342b782e4e1abfba5bf,svc-research-7ff9eece3c4cab3359879093,application_url,https://www.polkfl.gov/services/community-health-care/,https://www.polkfl.gov/services/community-health-care/,high,90,not checked
+claim-3948564f2cccd6b0c90d2f15,svc-research-7ff9eece3c4cab3359879093,phone,863-533-1111,https://www.polkfl.gov/services/community-health-care/,high,90,not checked
+claim-271945bf4524cae7e92b8644,svc-research-7ff9eece3c4cab3359879093,physical_location,2135 Marshall Edwards Dr Bartow FL 33830,https://www.polkfl.gov/services/community-health-care/,high,90,not checked
+claim-c6f0dc243a05986c32d0984f,svc-research-7ff9eece3c4cab3359879093,service_area,Polk,https://www.polkfl.gov/services/community-health-care/,high,90,not checked
+claim-a4ba29573857afdf6f28de44,svc-research-7ff9eece3c4cab3359879093,eligibility,Polk County residency; uninsured and ineligible for Medicaid/Medicare; household income within Polk HealthCare Plan poverty thresholds.,https://www.polkfl.gov/services/community-health-care/,high,90,not checked
+claim-de1754e63822a1ee76b449a2,svc-research-7ff9eece3c4cab3359879093,cost,Free or nominal co-pay,https://www.polkfl.gov/services/community-health-care/,high,30,not checked
+claim-60de8c313d86679d9e7ec275,svc-research-7ff9eece3c4cab3359879093,availability,,https://www.polkfl.gov/services/community-health-care/,high,30,not checked
+claim-90d5cd69d759f953548283e7,svc-research-7ff9eece3c4cab3359879093,application_process,,https://www.polkfl.gov/services/community-health-care/,high,90,not checked
+claim-da6f4182744984041c0bea2b,svc-research-7ff9eece3c4cab3359879093,time_sensitive_conditions,,https://www.polkfl.gov/services/community-health-care/,high,30,not checked
+claim-d31f0e5642ca6e4040254dc2,svc-research-81a64bd0405aaec07232a37d,organization,Pilgrim Rest Baptist Church,https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-6c05b71abbf450da7dd690f7,svc-research-81a64bd0405aaec07232a37d,program,"North Okaloosa Rent & Utility Assistance (Baker, Holt & Milligan)",https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-e51c4c4ce4debfa0da0f7a3c,svc-research-81a64bd0405aaec07232a37d,description,"Provides emergency rent and utility bill assistance by appointment exclusively for residents of Baker, Holt, and Milligan in North Okaloosa County.",https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-90f8ba134ac61c32b40516a4,svc-research-81a64bd0405aaec07232a37d,website,unknown,https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-38fbbe20b66fd840b6f82ac3,svc-research-81a64bd0405aaec07232a37d,application_url,unknown,https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-7d7b65207a0f5d0ef388a0e0,svc-research-81a64bd0405aaec07232a37d,phone,850-537-9221,https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-a992e0fb406e56cdf9742634,svc-research-81a64bd0405aaec07232a37d,physical_location,5595 Hwy 4 Baker FL 32531,https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-d1e8e75edb6309cc4389a2c8,svc-research-81a64bd0405aaec07232a37d,service_area,"Okaloosa (Baker, Holt, Milligan zip codes only)",https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-4ac24eca7091ad1e7dc0a49e,svc-research-81a64bd0405aaec07232a37d,eligibility,"Must reside in Baker, Holt, or Milligan; call for appointment; subject to available funds.",https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-98897feff49806354b93c966,svc-research-81a64bd0405aaec07232a37d,cost,Free,https://hhalliance.org/community-resource-guide-2/,high,30,not checked
+claim-14ce017fa052d7a690a21b8d,svc-research-81a64bd0405aaec07232a37d,availability,,https://hhalliance.org/community-resource-guide-2/,high,30,not checked
+claim-72cfa2a2ded31a588dd22f0d,svc-research-81a64bd0405aaec07232a37d,application_process,,https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-0704fe8d64774d17a892d5d0,svc-research-81a64bd0405aaec07232a37d,time_sensitive_conditions,,https://hhalliance.org/community-resource-guide-2/,high,30,not checked
+claim-1dfd1e534a4d4ccf2a2932fd,svc-research-82837957326f2308f84c4458,organization,Emerald Coast Regional Council (ECRC) / Walton County BOCC,https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-f06b26ae01092e6d1f896c28,svc-research-82837957326f2308f84c4458,program,"Walton County SHIP Housing Program (Rehabilitation, Replacement & Down Payment)",https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-23ec3265be4d8a16be9fcb5f,svc-research-82837957326f2308f84c4458,description,"Administers State Housing Initiatives Partnership (SHIP) funds for owner-occupied home rehabilitation, replacement, and down payment assistance for low- to moderate-income Walton County families.",https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-da4ad8290092b48e03199b55,svc-research-82837957326f2308f84c4458,website,https://www.ecrc.org,https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-f31189b4ff92de359a8edaa6,svc-research-82837957326f2308f84c4458,application_url,unknown,https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-0e6c59b5cd7e0cd4ed52fbc3,svc-research-82837957326f2308f84c4458,phone,850-332-7976,https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-ff187eece225ef495523224e,svc-research-82837957326f2308f84c4458,physical_location,DeFuniak Springs / Walton County FL (administered by ECRC),https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-5dbf8411b25c6103266d9131,svc-research-82837957326f2308f84c4458,service_area,Walton,https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-d832e43f177406ee532a0e0d,svc-research-82837957326f2308f84c4458,eligibility,"Walton County residency; household income within state SHIP very low-, low-, or moderate-income limits.",https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-dcaec5d266f28378a4d05a29,svc-research-82837957326f2308f84c4458,cost,0% deferred/forgivable loan or grant,https://hhalliance.org/community-resource-guide-2/,high,30,not checked
+claim-e7382873fa367c0a9e13f905,svc-research-82837957326f2308f84c4458,availability,,https://hhalliance.org/community-resource-guide-2/,high,30,not checked
+claim-94234dbfe690d74949c4e5fa,svc-research-82837957326f2308f84c4458,application_process,,https://hhalliance.org/community-resource-guide-2/,high,90,not checked
+claim-16232e3879131eddfa3c2b91,svc-research-82837957326f2308f84c4458,time_sensitive_conditions,,https://hhalliance.org/community-resource-guide-2/,high,30,not checked
+claim-b9c4d662a5c3a3c185f9fb8f,svc-research-82838941bba7262909f272b7,organization,Meridian Behavioral Healthcare,https://www.mbhci.org,high,90,not checked
+claim-e7f3da665a619d9377e2b006,svc-research-82838941bba7262909f272b7,program,"Hamilton, Suwannee & Lafayette Outpatient Mental Health, Substance Use & 24/7 Crisis Services",https://www.mbhci.org,high,90,not checked
+claim-b660eaffd11ba2f91ac8fd71,svc-research-82838941bba7262909f272b7,description,"Provides outpatient mental health therapy, psychiatric services, substance use recovery, and 24/7 crisis stabilization across Hamilton, Suwannee, and Lafayette counties.",https://www.mbhci.org,high,90,not checked
+claim-cfad8e77753851bf727c9194,svc-research-82838941bba7262909f272b7,website,https://www.mbhci.org,https://www.mbhci.org,high,90,not checked
+claim-ef688691aba2196513c7cc2f,svc-research-82838941bba7262909f272b7,application_url,unknown,https://www.mbhci.org,high,90,not checked
+claim-722bedfc6917ccc554dfc0a4,svc-research-82838941bba7262909f272b7,phone,800-330-5615,https://www.mbhci.org,high,90,not checked
+claim-c40339a39d5b4f871caf4129,svc-research-82838941bba7262909f272b7,physical_location,"Outpatient clinics in Jasper, Live Oak, and Mayo",https://www.mbhci.org,high,90,not checked
+claim-3076eebc1531f54446ad62df,svc-research-82838941bba7262909f272b7,service_area,"Hamilton, Suwannee, Lafayette (plus 8 other North Central Florida counties)",https://www.mbhci.org,high,90,not checked
+claim-00c631b44fde33ba187b941b,svc-research-82838941bba7262909f272b7,eligibility,Open to adults and children; sliding fee scale and state safety-net funding available for uninsured low-income residents.,https://www.mbhci.org,high,90,not checked
+claim-986248ff876cc9b6f5d1d943,svc-research-82838941bba7262909f272b7,cost,Crisis hotline is free; clinical services use sliding scale/insurance,https://www.mbhci.org,high,30,not checked
+claim-b34e24dc45589c1fa135d8d5,svc-research-82838941bba7262909f272b7,availability,,https://www.mbhci.org,high,30,not checked
+claim-5c6cb13918615cbb771f21d0,svc-research-82838941bba7262909f272b7,application_process,,https://www.mbhci.org,high,90,not checked
+claim-96431887749d27932a9f7aef,svc-research-82838941bba7262909f272b7,time_sensitive_conditions,,https://www.mbhci.org,high,30,not checked
+claim-ffa423f6f5431b8dc1c99669,svc-research-83127853b2335fef8ced03fd,organization,Volusia/Flagler County Coalition for the Homeless (VFCCH),https://www.flaglercares.org/resources/,high,90,not checked
+claim-f6c8d6fb007ef6af021cec1d,svc-research-83127853b2335fef8ced03fd,program,Coordinated Entry & Continuum of Care Housing Referrals,https://www.flaglercares.org/resources/,high,90,not checked
+claim-c61e5783679c0ffc62700406,svc-research-83127853b2335fef8ced03fd,description,"Coordinates homeless shelter, rapid re-housing, and street outreach referrals across Volusia and Flagler counties.",https://www.flaglercares.org/resources/,high,90,not checked
+claim-353ac261fd35711c78c0bd75,svc-research-83127853b2335fef8ced03fd,website,https://www.vfcch.org,https://www.flaglercares.org/resources/,high,90,not checked
+claim-0e9f2fefc160c877fce3f00c,svc-research-83127853b2335fef8ced03fd,application_url,unknown,https://www.flaglercares.org/resources/,high,90,not checked
+claim-6fdbc9e59f9058014d941589,svc-research-83127853b2335fef8ced03fd,phone,386-279-0029,https://www.flaglercares.org/resources/,high,90,not checked
+claim-ccea9b280c3ec5763abdec8b,svc-research-83127853b2335fef8ced03fd,physical_location,Daytona Beach FL (serves Volusia and Flagler),https://www.flaglercares.org/resources/,high,90,not checked
+claim-2f4def5f68ba8449d112078f,svc-research-83127853b2335fef8ced03fd,service_area,"Volusia, Flagler",https://www.flaglercares.org/resources/,high,90,not checked
+claim-0c5f02fb8fecdc462c97cb8d,svc-research-83127853b2335fef8ced03fd,eligibility,Individuals and families experiencing literal homelessness or imminent housing loss in Volusia or Flagler counties.,https://www.flaglercares.org/resources/,high,90,not checked
+claim-4be7363f2e64124d9f6e2231,svc-research-83127853b2335fef8ced03fd,cost,Free,https://www.flaglercares.org/resources/,high,30,not checked
+claim-eaebdf78309c8f8f9bf59438,svc-research-83127853b2335fef8ced03fd,availability,,https://www.flaglercares.org/resources/,high,30,not checked
+claim-3e0b8ffe2c9ed841ac51a5a9,svc-research-83127853b2335fef8ced03fd,application_process,,https://www.flaglercares.org/resources/,high,90,not checked
+claim-129f87399010068580c8234d,svc-research-83127853b2335fef8ced03fd,time_sensitive_conditions,,https://www.flaglercares.org/resources/,high,30,not checked
+claim-bcc21c1f0f412c53f76233c4,svc-research-836e029e91e1e070b07c0f60,organization,Lake County Government,https://www.lakecountyfl.gov/214/Community-Services,high,90,not checked
+claim-4b66dbd02e377b4d158f4424,svc-research-836e029e91e1e070b07c0f60,program,Indigent Burial / Cremation Assistance Program,https://www.lakecountyfl.gov/214/Community-Services,high,90,not checked
+claim-ccb7cfb9f3cb99338e7f6217,svc-research-836e029e91e1e070b07c0f60,description,Provides financial assistance for cremation or disposition of unclaimed or indigent decedents who passed away in Lake County.,https://www.lakecountyfl.gov/214/Community-Services,high,90,not checked
+claim-8f8f7e8ccc59570846511d65,svc-research-836e029e91e1e070b07c0f60,website,https://www.lakecountyfl.gov,https://www.lakecountyfl.gov/214/Community-Services,high,90,not checked
+claim-eef4023b0d44fd90083de6ae,svc-research-836e029e91e1e070b07c0f60,application_url,https://www.lakecountyfl.gov/214/Community-Services,https://www.lakecountyfl.gov/214/Community-Services,high,90,not checked
+claim-81ccdec57a8c0e7d6b71b88c,svc-research-836e029e91e1e070b07c0f60,phone,352-742-6521,https://www.lakecountyfl.gov/214/Community-Services,high,90,not checked
+claim-3e2cb24afaa00796256c44ef,svc-research-836e029e91e1e070b07c0f60,physical_location,2008 Classique Ln Tavares FL 32778,https://www.lakecountyfl.gov/214/Community-Services,high,90,not checked
+claim-9e00ddec3137bf08bfe51366,svc-research-836e029e91e1e070b07c0f60,service_area,Lake,https://www.lakecountyfl.gov/214/Community-Services,high,90,not checked
+claim-7fde26aa7f562f6b4b7b7eb3,svc-research-836e029e91e1e070b07c0f60,eligibility,Decedent must have passed in Lake County without life insurance; household income must not exceed 150% of Federal Poverty Guidelines.,https://www.lakecountyfl.gov/214/Community-Services,high,90,not checked
+claim-085b341d5147d4e90da78244,svc-research-836e029e91e1e070b07c0f60,cost,Free,https://www.lakecountyfl.gov/214/Community-Services,high,30,not checked
+claim-2011185ab22e4478d1e4b959,svc-research-836e029e91e1e070b07c0f60,availability,,https://www.lakecountyfl.gov/214/Community-Services,high,30,not checked
+claim-d237f93c176ec3fd7cfe77cf,svc-research-836e029e91e1e070b07c0f60,application_process,,https://www.lakecountyfl.gov/214/Community-Services,high,90,not checked
+claim-2406bc82f9e1c38d2d491737,svc-research-836e029e91e1e070b07c0f60,time_sensitive_conditions,,https://www.lakecountyfl.gov/214/Community-Services,high,30,not checked

@@ -1,0 +1,164 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-e4dcda5c2503c0a8779aa478,12119,qualified_unconfirmed,Sumter (plus Citrus and Marion),draft,https://www.uwls.org/help-in-sumter-county-florida/
+svc-research-e4dcda5c2503c0a8779aa478,12017,regional_named_claim,Sumter (plus Citrus and Marion),draft,https://www.uwls.org/help-in-sumter-county-florida/
+svc-research-e4dcda5c2503c0a8779aa478,12083,regional_named_claim,Sumter (plus Citrus and Marion),draft,https://www.uwls.org/help-in-sumter-county-florida/
+svc-research-e1738ec33e67093a050d961e,12009,named_county_claim,Brevard,draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-e3c0cf2a98886b430e2b6635,12035,named_county_claim,Flagler,draft,https://www.flaglerfreeclinic.org/FAQs
+svc-research-dcf537288312f3596f2ddaa4,12127,named_county_claim,Volusia,draft,https://www.volusia.org/services/community-services/community-assistance/
+svc-research-e0136a5cab376561ef1e332e,12103,named_county_claim,Pinellas,draft,https://www.pinellashomeless.org/resourceguide
+svc-research-e4dcae610dc5381d139ac361,12053,qualified_unconfirmed,"Hernando, Citrus (plus Lake and Sumter)",draft,https://midfloridahomeless.org/public-sites-for-housing-assessments/
+svc-research-e4dcae610dc5381d139ac361,12017,qualified_unconfirmed,"Hernando, Citrus (plus Lake and Sumter)",draft,https://midfloridahomeless.org/public-sites-for-housing-assessments/
+svc-research-e4dcae610dc5381d139ac361,12069,regional_named_claim,"Hernando, Citrus (plus Lake and Sumter)",draft,https://midfloridahomeless.org/public-sites-for-housing-assessments/
+svc-research-e4dcae610dc5381d139ac361,12119,regional_named_claim,"Hernando, Citrus (plus Lake and Sumter)",draft,https://midfloridahomeless.org/public-sites-for-housing-assessments/
+svc-research-dd88745971d6a0e76b0792e2,12001,named_county_claim,Alachua,draft,https://namigainesville.org/resources/resource-list/
+svc-research-e18691d6d179b651e9657417,12031,named_county_claim,Duval,draft,https://www.nationalhealthcorps.org/host-site/sulzbacher-center-dental
+svc-research-e5e16c2563f34f0b0611ef92,12067,named_county_claim,Lafayette,draft,https://srecinc.org/service-areas/lafayette-county/
+svc-research-e4fa7be6067bb61c0de7ab46,12073,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 5 other Big Bend counties)",draft,https://bigbendcoc.org
+svc-research-e4fa7be6067bb61c0de7ab46,12129,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 5 other Big Bend counties)",draft,https://bigbendcoc.org
+svc-research-e4fa7be6067bb61c0de7ab46,12065,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 5 other Big Bend counties)",draft,https://bigbendcoc.org
+svc-research-ddc484191fa061411dc42104,12073,qualified_unconfirmed,Leon (serves neighboring Big Bend counties),draft,https://neighborhoodmedicalcenter.org
+svc-research-e5655dc0f1d9a77f4d951404,12113,named_county_claim,Santa Rosa,draft,https://www.santarosa.fl.gov/823/Rental-Opportunities-and-Assistance
+svc-research-e2dc74f0792841e6348ea5c7,12071,qualified_unconfirmed,Lee (plus regional/statewide programs),draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-df4602f99d196f2276d4d8c1,12086,named_county_claim,"Miami-Dade, Monroe",draft,https://www.legalservicesmiami.org/
+svc-research-df4602f99d196f2276d4d8c1,12087,named_county_claim,"Miami-Dade, Monroe",draft,https://www.legalservicesmiami.org/
+svc-research-e45e2fafc8bf8bc0167f60c0,12111,named_county_claim,St. Lucie,draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-dfea18236bd02fa7f90291de,12085,qualified_unconfirmed,"Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-dfea18236bd02fa7f90291de,12111,qualified_unconfirmed,"Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-dfea18236bd02fa7f90291de,12061,regional_named_claim,"Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-dfea18236bd02fa7f90291de,12093,regional_named_claim,"Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-e3a7c3904235c6ce9769a2d9,12111,named_county_claim,St. Lucie,draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-e21276b843cf59b721e58fa9,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-e21276b843cf59b721e58fa9,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://fachc.org/find-a-health-center/
+svc-research-de4c623cbe4bcfbe30f1a45a,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-de4c623cbe4bcfbe30f1a45a,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.fpedv.org/
+svc-research-e1d70eb77525af91f4ebd574,12117,named_county_claim,Seminole,draft,https://www.hopehelps.org/

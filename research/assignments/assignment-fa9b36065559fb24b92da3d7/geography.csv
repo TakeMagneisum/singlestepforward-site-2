@@ -1,0 +1,8 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-fdc66a4ae7c71a0f8acd1baf,12109,named_county_claim,St. Johns,draft,https://www.unitedway-sjc.org/resources
+svc-research-fedf84ca4b574fb042f534ff,12123,qualified_unconfirmed,Taylor (plus Big Bend counties),draft,https://www.taylorcountygov.com/residents/information_for_residents/there_are_many_community_organizations_dedicated_to_serving_the_residents_of_taylor_county_and_the_surrounding_communities.php
+svc-research-ff6ac90b0ccf8bceecf31121,12073,named_county_claim,Leon,draft,https://echotlh.org/get-help/
+svc-research-fb4c46c9570ebe1d58dcdd4d,12077,named_county_claim,Liberty,draft,https://www.cornerhelp.com/florida/liberty-county/
+svc-research-fa0e26b490b9c382d1a35a25,12005,qualified_unconfirmed,"Bay, Jackson, Washington (plus 13 other North Florida counties)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-fa0e26b490b9c382d1a35a25,12063,qualified_unconfirmed,"Bay, Jackson, Washington (plus 13 other North Florida counties)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-fa0e26b490b9c382d1a35a25,12133,qualified_unconfirmed,"Bay, Jackson, Washington (plus 13 other North Florida counties)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/

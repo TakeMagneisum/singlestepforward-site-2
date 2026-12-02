@@ -98,3 +98,9 @@ Implemented map-first DOM order on Explore by Map and moved the home map ahead o
 - Integrated supplied Census 2025 county boundaries for 49 states plus DC; preserved Georgia 2024 geometry and all existing routes. Installed 50 lazy geometry assets and catalog metadata, nationwide adjacency, source provenance and state inventory.
 - Added explicitly qualified Suburban Cook County guide association; no new verified services. Bumped index/map script cache tokens. Added national offline integrity/HTTP test and rendered map contact sheet.
 - All inherited and focused offline tests pass; actual browser and independent urgent-language release gates remain open. See `PHASE8E1_COMPLETION.md` and `PHASE8E1_TEST_RESULTS.md`.
+
+## 2026-12-02 — Phase 8F.1
+Add offline research ingestion, provenance, deterministic candidate identity and duplicate review, risk queue, geographic reconciliation, portable blind-first assignments, verification response and adjudication imports, and external workspace audit. Florida input: 25 CSVs/1,047 rows; zero independent verification or approvals. Existing website/runtime/data unchanged. Research remains outside site root; inherited CNAME/nested-copy/safety/browser release blockers retained. Rollback: remove Phase 8F.1 additions and revert these documentation appendices; original source ZIP remains immutable. No production deployment.
+
+## Phase 8F.2
+Integrated research workspace and explicit development/production artifacts; see `PHASE8F2_OPERATIONS.md` and `PHASE8F2_TEST_RESULTS.md`. Existing safety and protected data unchanged; no deployment authorized.

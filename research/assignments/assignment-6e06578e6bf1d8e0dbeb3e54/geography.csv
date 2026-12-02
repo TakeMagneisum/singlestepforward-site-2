@@ -1,0 +1,120 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-386635ae3169b127dbb7b5b3,12069,named_county_claim,Lake,draft,https://www.ridelakexpress.com/
+svc-research-34d5a2ad85291166a91a937b,12069,named_county_claim,Lake,draft,http://lakecaa.org/Community_Svcs_Winterization.asp
+svc-research-3733acb50b039bb93b5b9790,12119,qualified_unconfirmed,Sumter (plus Hernando and Pasco),draft,https://youthrivefl.org/location/sumter-county/
+svc-research-3733acb50b039bb93b5b9790,12053,regional_named_claim,Sumter (plus Hernando and Pasco),draft,https://youthrivefl.org/location/sumter-county/
+svc-research-3733acb50b039bb93b5b9790,12101,regional_named_claim,Sumter (plus Hernando and Pasco),draft,https://youthrivefl.org/location/sumter-county/
+svc-research-33a8a0bf9e7a1db26ee1da4d,12127,named_county_claim,Volusia,draft,https://www.votran.org/take-a-trip/bus-fares-passes.stml
+svc-research-3a570d0fb935718115206767,12009,named_county_claim,Brevard,draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-35599eb706eaa5240963b301,12083,named_county_claim,Marion,draft,https://www.ocalafl.gov/government/city-departments-i-z/suntran/special-services
+svc-research-363523f64916c9559053ff70,12083,named_county_claim,"Marion, Alachua, Levy",draft,https://www.cfcaa.org/
+svc-research-363523f64916c9559053ff70,12001,named_county_claim,"Marion, Alachua, Levy",draft,https://www.cfcaa.org/
+svc-research-363523f64916c9559053ff70,12075,named_county_claim,"Marion, Alachua, Levy",draft,https://www.cfcaa.org/
+svc-research-3f73d37c9ee7ea00a1749ff4,12125,named_county_claim,"Union, Bradford",draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-3f73d37c9ee7ea00a1749ff4,12007,named_county_claim,"Union, Bradford",draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-37fd90d32011f0cb17e18c82,12129,named_county_claim,Wakulla,draft,https://www.fdot.gov/ctd/community-transportation-coordinators
+svc-research-399c4ec6a97245d9d1053e74,12065,qualified_unconfirmed,"Jefferson (plus Gadsden, Madison, Taylor)",draft,https://www.fdot.gov/ctd/community-transportation-coordinators
+svc-research-399c4ec6a97245d9d1053e74,12039,regional_named_claim,"Jefferson (plus Gadsden, Madison, Taylor)",draft,https://www.fdot.gov/ctd/community-transportation-coordinators
+svc-research-399c4ec6a97245d9d1053e74,12079,regional_named_claim,"Jefferson (plus Gadsden, Madison, Taylor)",draft,https://www.fdot.gov/ctd/community-transportation-coordinators
+svc-research-399c4ec6a97245d9d1053e74,12123,regional_named_claim,"Jefferson (plus Gadsden, Madison, Taylor)",draft,https://www.fdot.gov/ctd/community-transportation-coordinators
+svc-research-3bf4f0738cb431745b419456,12013,named_county_claim,Calhoun,draft,https://www.calhouncountyseniors.org/contact/
+svc-research-3d80285afef03df1246e2380,12063,qualified_unconfirmed,"Jackson, Washington (plus Calhoun, Holmes, Liberty)",draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-3d80285afef03df1246e2380,12133,qualified_unconfirmed,"Jackson, Washington (plus Calhoun, Holmes, Liberty)",draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-3d80285afef03df1246e2380,12013,regional_named_claim,"Jackson, Washington (plus Calhoun, Holmes, Liberty)",draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-3d80285afef03df1246e2380,12059,regional_named_claim,"Jackson, Washington (plus Calhoun, Holmes, Liberty)",draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-3d80285afef03df1246e2380,12077,regional_named_claim,"Jackson, Washington (plus Calhoun, Holmes, Liberty)",draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-35846a3fe9d205b7853b611d,12033,named_county_claim,Escambia,draft,https://chwwinc.com/financial-assistance
+svc-research-3ce2097839f0f927276a4020,12033,qualified_unconfirmed,"Escambia, Santa Rosa (plus Okaloosa and Walton)",draft,https://chwwinc.com/financial-assistance
+svc-research-3ce2097839f0f927276a4020,12113,qualified_unconfirmed,"Escambia, Santa Rosa (plus Okaloosa and Walton)",draft,https://chwwinc.com/financial-assistance
+svc-research-3ce2097839f0f927276a4020,12091,regional_named_claim,"Escambia, Santa Rosa (plus Okaloosa and Walton)",draft,https://chwwinc.com/financial-assistance
+svc-research-3ce2097839f0f927276a4020,12131,regional_named_claim,"Escambia, Santa Rosa (plus Okaloosa and Walton)",draft,https://chwwinc.com/financial-assistance
+svc-research-3d726f2053924fa519f7f442,12115,named_county_claim,Sarasota,draft,https://southernusa.salvationarmy.org/sarasota/food-pantry--emergency-financial-assistance/
+svc-research-3c1ce7b22aa788aed95d8677,12071,named_county_claim,Lee,draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-39e476ee4e96f431be74d807,12021,named_county_claim,Collier,draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-39bc460d8f9a304fa77c25aa,12071,named_county_claim,Lee,draft,https://www.leefl.gov/336/Financial-Assistance
+svc-research-34cda2d287ea77dea3082adf,12111,qualified_unconfirmed,"St. Lucie (plus Collier, Glades, Hendry, Highlands, Polk)",draft,https://alpi.org/liheap/
+svc-research-34cda2d287ea77dea3082adf,12021,regional_named_claim,"St. Lucie (plus Collier, Glades, Hendry, Highlands, Polk)",draft,https://alpi.org/liheap/
+svc-research-34cda2d287ea77dea3082adf,12043,regional_named_claim,"St. Lucie (plus Collier, Glades, Hendry, Highlands, Polk)",draft,https://alpi.org/liheap/
+svc-research-34cda2d287ea77dea3082adf,12051,regional_named_claim,"St. Lucie (plus Collier, Glades, Hendry, Highlands, Polk)",draft,https://alpi.org/liheap/
+svc-research-34cda2d287ea77dea3082adf,12055,regional_named_claim,"St. Lucie (plus Collier, Glades, Hendry, Highlands, Polk)",draft,https://alpi.org/liheap/
+svc-research-34cda2d287ea77dea3082adf,12105,regional_named_claim,"St. Lucie (plus Collier, Glades, Hendry, Highlands, Polk)",draft,https://alpi.org/liheap/
+svc-research-3de9a423ae9fefda015e2126,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-3de9a423ae9fefda015e2126,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://srecinc.org/programs/transportation/
+svc-research-34a115099ba75a2f27ab4d31,12095,qualified_unconfirmed,Orange (open to non-residents at in-state tuition rates),draft,https://www.orangetechcollege.net
+svc-research-37ba93c1896948a711bb0b68,12117,named_county_claim,Seminole,draft,https://www.seminoleearlylearning.org
+svc-research-33b54e8c1bb333ddfb1a1dac,12095,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Lake and Polk)",draft,https://ourheart.org/resource/free-diapers-orange-county/
+svc-research-33b54e8c1bb333ddfb1a1dac,12117,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Lake and Polk)",draft,https://ourheart.org/resource/free-diapers-orange-county/
+svc-research-33b54e8c1bb333ddfb1a1dac,12097,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Lake and Polk)",draft,https://ourheart.org/resource/free-diapers-orange-county/
+svc-research-33b54e8c1bb333ddfb1a1dac,12069,regional_named_claim,"Orange, Seminole, Osceola (plus Lake and Polk)",draft,https://ourheart.org/resource/free-diapers-orange-county/
+svc-research-33b54e8c1bb333ddfb1a1dac,12105,regional_named_claim,"Orange, Seminole, Osceola (plus Lake and Polk)",draft,https://ourheart.org/resource/free-diapers-orange-county/
+svc-research-348e314586a01743bfc0387d,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://nonprofitpoint.com/charities-that-help-with-car-repairs-in-florida/
+svc-research-348e314586a01743bfc0387d,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://nonprofitpoint.com/charities-that-help-with-car-repairs-in-florida/
+svc-research-348e314586a01743bfc0387d,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://nonprofitpoint.com/charities-that-help-with-car-repairs-in-florida/
+svc-research-33b423dd839f77b5ca0daa7d,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://4cflorida.org/families/early-head-start-and-head-start-ehs-hs/
+svc-research-33b423dd839f77b5ca0daa7d,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://4cflorida.org/families/early-head-start-and-head-start-ehs-hs/
+svc-research-33b423dd839f77b5ca0daa7d,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://4cflorida.org/families/early-head-start-and-head-start-ehs-hs/

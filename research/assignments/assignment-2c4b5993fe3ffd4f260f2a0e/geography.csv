@@ -1,0 +1,185 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-7d81ab6e77d90b7ae406f1f2,12069,named_county_claim,"Lake, Sumter",draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-7d81ab6e77d90b7ae406f1f2,12119,named_county_claim,"Lake, Sumter",draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-75bb6ec8850725cff552932a,12069,named_county_claim,"Lake, Sumter",draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-75bb6ec8850725cff552932a,12119,named_county_claim,"Lake, Sumter",draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-78ac2b0abc15ad23955094df,12127,qualified_unconfirmed,"Volusia, Flagler (plus Brevard, Lake, Orange, Osceola, Seminole)",draft,https://volusia.floridahealth.gov/programs-services/community-health/county-resources/food-pantries-meals-east-side/
+svc-research-78ac2b0abc15ad23955094df,12035,qualified_unconfirmed,"Volusia, Flagler (plus Brevard, Lake, Orange, Osceola, Seminole)",draft,https://volusia.floridahealth.gov/programs-services/community-health/county-resources/food-pantries-meals-east-side/
+svc-research-78ac2b0abc15ad23955094df,12009,regional_named_claim,"Volusia, Flagler (plus Brevard, Lake, Orange, Osceola, Seminole)",draft,https://volusia.floridahealth.gov/programs-services/community-health/county-resources/food-pantries-meals-east-side/
+svc-research-78ac2b0abc15ad23955094df,12069,regional_named_claim,"Volusia, Flagler (plus Brevard, Lake, Orange, Osceola, Seminole)",draft,https://volusia.floridahealth.gov/programs-services/community-health/county-resources/food-pantries-meals-east-side/
+svc-research-78ac2b0abc15ad23955094df,12095,regional_named_claim,"Volusia, Flagler (plus Brevard, Lake, Orange, Osceola, Seminole)",draft,https://volusia.floridahealth.gov/programs-services/community-health/county-resources/food-pantries-meals-east-side/
+svc-research-78ac2b0abc15ad23955094df,12097,regional_named_claim,"Volusia, Flagler (plus Brevard, Lake, Orange, Osceola, Seminole)",draft,https://volusia.floridahealth.gov/programs-services/community-health/county-resources/food-pantries-meals-east-side/
+svc-research-78ac2b0abc15ad23955094df,12117,regional_named_claim,"Volusia, Flagler (plus Brevard, Lake, Orange, Osceola, Seminole)",draft,https://volusia.floridahealth.gov/programs-services/community-health/county-resources/food-pantries-meals-east-side/
+svc-research-77a8ce0a430229b4d69537f2,12009,named_county_claim,Brevard,draft,https://feedhopenow.org/find-help/community-resources-brevard/
+svc-research-800f715624fe20a47dbe5aba,12009,named_county_claim,Brevard,draft,https://agingmattersbrevard.org/
+svc-research-7d430714b77d2d43a1f03c6f,12057,named_county_claim,Hillsborough,draft,https://hcfl.gov/residents/health-care-plan
+svc-research-7fb90e34d1e443f3edae9c98,12031,named_county_claim,Duval,draft,https://nonprofits.jacksonville.gov/nonprofit-toolbox/city-departments
+svc-research-750afe51a7d0197f7f6e3e9c,12023,qualified_unconfirmed,"Columbia, Union (plus Dixie and Gilchrist)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-750afe51a7d0197f7f6e3e9c,12125,qualified_unconfirmed,"Columbia, Union (plus Dixie and Gilchrist)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-750afe51a7d0197f7f6e3e9c,12029,regional_named_claim,"Columbia, Union (plus Dixie and Gilchrist)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-750afe51a7d0197f7f6e3e9c,12041,regional_named_claim,"Columbia, Union (plus Dixie and Gilchrist)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-7b989db7b51d1509c7127fce,12121,named_county_claim,Suwannee,draft,https://www.suwanneeloveinc.com/
+svc-research-7f6c12ac4895bd4697c18136,12047,qualified_unconfirmed,"Hamilton, Suwannee (plus Columbia)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-7f6c12ac4895bd4697c18136,12121,qualified_unconfirmed,"Hamilton, Suwannee (plus Columbia)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-7f6c12ac4895bd4697c18136,12023,regional_named_claim,"Hamilton, Suwannee (plus Columbia)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-78f2d03bbdf55021b58bdbea,12121,qualified_unconfirmed,Suwannee (plus Hamilton and Lafayette),draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-78f2d03bbdf55021b58bdbea,12047,regional_named_claim,Suwannee (plus Hamilton and Lafayette),draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-78f2d03bbdf55021b58bdbea,12067,regional_named_claim,Suwannee (plus Hamilton and Lafayette),draft,https://www.pfsf.org/wp-content/uploads/hamilton_lafayette_madison_suawannee_and_taylor_counties_resource_guide.pdf
+svc-research-7e3a39a1ba6176123d59d550,12047,named_county_claim,"Hamilton, Suwannee, Lafayette",draft,https://srecinc.org/service-areas/lafayette-county/
+svc-research-7e3a39a1ba6176123d59d550,12121,named_county_claim,"Hamilton, Suwannee, Lafayette",draft,https://srecinc.org/service-areas/lafayette-county/
+svc-research-7e3a39a1ba6176123d59d550,12067,named_county_claim,"Hamilton, Suwannee, Lafayette",draft,https://srecinc.org/service-areas/lafayette-county/
+svc-research-80e078bb8dcec8dab1bff7a3,12029,qualified_unconfirmed,"Dixie, Gilchrist (plus Levy)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-80e078bb8dcec8dab1bff7a3,12041,qualified_unconfirmed,"Dixie, Gilchrist (plus Levy)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-80e078bb8dcec8dab1bff7a3,12075,regional_named_claim,"Dixie, Gilchrist (plus Levy)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-7e85e137ceb512f5e868c113,12073,named_county_claim,Leon,draft,https://www.talgov.com/starmetro
+svc-research-7f46035b95de9d3a6707b665,12071,qualified_unconfirmed,"Lee, Collier, Hendry (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-7f46035b95de9d3a6707b665,12021,qualified_unconfirmed,"Lee, Collier, Hendry (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-7f46035b95de9d3a6707b665,12051,qualified_unconfirmed,"Lee, Collier, Hendry (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-780b84f88353b8891364622c,12021,qualified_unconfirmed,Collier (plus Monroe / Florida Keys),draft,https://uwcollierkeys.org/2-1-1/
+svc-research-78975fb7f64abf0036aa1552,12027,named_county_claim,DeSoto,draft,https://desotobocc.com/244/Need-Help-Paying-Your-Bills
+svc-research-7e9b994e75471b9dacff8670,12055,qualified_unconfirmed,"Highlands, Hardee (plus Polk)",draft,https://www.southflorida.edu/community/services-community/highlands-county-resources
+svc-research-7e9b994e75471b9dacff8670,12049,qualified_unconfirmed,"Highlands, Hardee (plus Polk)",draft,https://www.southflorida.edu/community/services-community/highlands-county-resources
+svc-research-7e9b994e75471b9dacff8670,12105,regional_named_claim,"Highlands, Hardee (plus Polk)",draft,https://www.southflorida.edu/community/services-community/highlands-county-resources
+svc-research-7f935afa788670dca6f06619,12011,named_county_claim,Broward,draft,https://www.broward.org/bct/documents/services/adaapp.pdf
+svc-research-791c9fa359248bba3b8a92ed,12093,qualified_unconfirmed,"Okeechobee (plus DeSoto, Hardee, Highlands via Heartland Rides)",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-791c9fa359248bba3b8a92ed,12027,regional_named_claim,"Okeechobee (plus DeSoto, Hardee, Highlands via Heartland Rides)",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-791c9fa359248bba3b8a92ed,12049,regional_named_claim,"Okeechobee (plus DeSoto, Hardee, Highlands via Heartland Rides)",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-801ba4ca4abfef7b9c4882cc,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-801ba4ca4abfef7b9c4882cc,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://grantsights.com/blog/liheap-florida
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7a9fc7f1b3bfda0f5b8b6835,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridapsc.com/pscfiles/website-files/PDF/Publications/Consumer/Brochure/WhereToFindHelp.pdf
+svc-research-7be11f7a62fc75e49c76085f,12097,named_county_claim,Osceola,draft,https://www.osceolagenerations.org
+svc-research-7b623755b36a865a5170e392,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://lighthousecfl.org/
+svc-research-7b623755b36a865a5170e392,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://lighthousecfl.org/
+svc-research-7b623755b36a865a5170e392,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://lighthousecfl.org/
+svc-research-7b1d03847593820823e2c8b3,12095,named_county_claim,Orange,draft,https://healthystartorange.org/

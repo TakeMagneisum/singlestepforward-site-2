@@ -1,0 +1,107 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-a3a0da393a6b91b654b03110,12009,named_county_claim,Brevard,draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-a17bf0b9f34e284a247463bd,12057,qualified_unconfirmed,"Hillsborough, Pinellas, Pasco (plus Citrus and Hernando)",draft,https://www.pinellashomeless.org/resourceguide
+svc-research-a17bf0b9f34e284a247463bd,12103,qualified_unconfirmed,"Hillsborough, Pinellas, Pasco (plus Citrus and Hernando)",draft,https://www.pinellashomeless.org/resourceguide
+svc-research-a17bf0b9f34e284a247463bd,12101,qualified_unconfirmed,"Hillsborough, Pinellas, Pasco (plus Citrus and Hernando)",draft,https://www.pinellashomeless.org/resourceguide
+svc-research-a17bf0b9f34e284a247463bd,12017,regional_named_claim,"Hillsborough, Pinellas, Pasco (plus Citrus and Hernando)",draft,https://www.pinellashomeless.org/resourceguide
+svc-research-a17bf0b9f34e284a247463bd,12053,regional_named_claim,"Hillsborough, Pinellas, Pasco (plus Citrus and Hernando)",draft,https://www.pinellashomeless.org/resourceguide
+svc-research-a41889ddeba4954492636815,12053,named_county_claim,Hernando,draft,https://www.hernandocounty.us/living-here/housing-supportive-services/grants/
+svc-research-aa25d5de2b044dcf0b3f4bd2,12053,named_county_claim,Hernando,draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-a6e5c66ba3df20d7875c06c9,12001,qualified_unconfirmed,"Alachua, Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Madison, Suwannee)",draft,https://www.findhelp.org/food/emergency-food--morriston-fl
+svc-research-a6e5c66ba3df20d7875c06c9,12075,qualified_unconfirmed,"Alachua, Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Madison, Suwannee)",draft,https://www.findhelp.org/food/emergency-food--morriston-fl
+svc-research-a6e5c66ba3df20d7875c06c9,12023,regional_named_claim,"Alachua, Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Madison, Suwannee)",draft,https://www.findhelp.org/food/emergency-food--morriston-fl
+svc-research-a6e5c66ba3df20d7875c06c9,12029,regional_named_claim,"Alachua, Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Madison, Suwannee)",draft,https://www.findhelp.org/food/emergency-food--morriston-fl
+svc-research-a6e5c66ba3df20d7875c06c9,12041,regional_named_claim,"Alachua, Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Madison, Suwannee)",draft,https://www.findhelp.org/food/emergency-food--morriston-fl
+svc-research-a6e5c66ba3df20d7875c06c9,12047,regional_named_claim,"Alachua, Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Madison, Suwannee)",draft,https://www.findhelp.org/food/emergency-food--morriston-fl
+svc-research-a6e5c66ba3df20d7875c06c9,12067,regional_named_claim,"Alachua, Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Madison, Suwannee)",draft,https://www.findhelp.org/food/emergency-food--morriston-fl
+svc-research-a6e5c66ba3df20d7875c06c9,12079,regional_named_claim,"Alachua, Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Madison, Suwannee)",draft,https://www.findhelp.org/food/emergency-food--morriston-fl
+svc-research-a6e5c66ba3df20d7875c06c9,12121,regional_named_claim,"Alachua, Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Madison, Suwannee)",draft,https://www.findhelp.org/food/emergency-food--morriston-fl
+svc-research-ac037909303ea61bb9eb7576,12083,named_county_claim,Marion,draft,https://www.chsandhsncfcoalitions.org/wp-content/uploads/2021/08/Marion-County-Resource-Guide.pdf
+svc-research-a4dc0fb4a7490a7ad7b51992,12109,named_county_claim,St. Johns,draft,https://www-wce.stjohns.k12.fl.us/guidance/files/2016/09/St.-Johns-County-Resource-Guide.pdf
+svc-research-a6eeca1b9e881689e4039614,12037,qualified_unconfirmed,"Franklin, Gulf, Calhoun (plus 13 other North Florida counties)",draft,https://www.lsnf.org/
+svc-research-a6eeca1b9e881689e4039614,12045,qualified_unconfirmed,"Franklin, Gulf, Calhoun (plus 13 other North Florida counties)",draft,https://www.lsnf.org/
+svc-research-a6eeca1b9e881689e4039614,12013,qualified_unconfirmed,"Franklin, Gulf, Calhoun (plus 13 other North Florida counties)",draft,https://www.lsnf.org/
+svc-research-a993571b6e16b9a0292b2d84,12005,municipality_specific_claim,Bay (Panama City municipal limits),draft,https://www.panamacity.gov/857/Housing-Assistance-Programs
+svc-research-ac28677f963b05e4c829fe45,12133,named_county_claim,Washington,draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-ac4ac9f09adb2058ddb47591,12033,named_county_claim,"Escambia, Santa Rosa",draft,https://www.uwwf.org/sites/uwwf/files/2026-04/2026%20211%20Resource%20Guide%20FINAL%20FINAL%20version%20for%20print.pdf
+svc-research-ac4ac9f09adb2058ddb47591,12113,named_county_claim,"Escambia, Santa Rosa",draft,https://www.uwwf.org/sites/uwwf/files/2026-04/2026%20211%20Resource%20Guide%20FINAL%20FINAL%20version%20for%20print.pdf
+svc-research-a44b387c8c14ad97aecb19ee,12011,named_county_claim,Broward,draft,https://www.browardcdn.org/api/public/content/c38a11041ddf400faec0fe467c2ac889?v=128d14c0
+svc-research-ab5bec0b7ca71cdee7fb5a97,12087,named_county_claim,Monroe,draft,https://www.monroecounty-fl.gov/146/Community-Support-Services
+svc-research-a3546aa0964d15e4413a29b7,12061,qualified_unconfirmed,Indian River (plus Martin and St. Lucie),draft,https://tchelpspot.org/
+svc-research-a3546aa0964d15e4413a29b7,12085,regional_named_claim,Indian River (plus Martin and St. Lucie),draft,https://tchelpspot.org/
+svc-research-a3546aa0964d15e4413a29b7,12111,regional_named_claim,Indian River (plus Martin and St. Lucie),draft,https://tchelpspot.org/
+svc-research-a95b637444b0903dcab657c1,12061,named_county_claim,Indian River,draft,https://www.camphaven.net/
+svc-research-a208200150866a9a6a3f58e5,12093,named_county_claim,Okeechobee,draft,https://www.domesticshelters.org/help/fl/okeechobee/37972/martha-s-house-inc
+svc-research-a8a123a209f1ef7d9698c4ab,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-a8a123a209f1ef7d9698c4ab,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-aa3bdc543545ce4474c3a911,12095,named_county_claim,Orange,draft,https://www.ocfl.net
+svc-research-a63353f757041d42edce8133,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.svdporlando.org
+svc-research-a63353f757041d42edce8133,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.svdporlando.org
+svc-research-a63353f757041d42edce8133,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.svdporlando.org
+svc-research-accd4a829882e67ad3a955ee,12117,named_county_claim,"Seminole, Orange",draft,https://www.christianhelp.org/pathways-to-stability
+svc-research-accd4a829882e67ad3a955ee,12095,named_county_claim,"Seminole, Orange",draft,https://www.christianhelp.org/pathways-to-stability

@@ -1,0 +1,115 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-c232d34a434a0664a7af8ebb,12069,named_county_claim,Lake,draft,http://lakecaa.org/LIHEAP.asp
+svc-research-c6a4fad4e4e262eb93db533a,12017,named_county_claim,Citrus,draft,https://www.citruscounty.gov/departments/community_services/index.php
+svc-research-bebd4dd2b5dbe178b0b20298,12001,qualified_unconfirmed,Alachua (plus Bradford),draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-bebd4dd2b5dbe178b0b20298,12007,regional_named_claim,Alachua (plus Bradford),draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-be9bd6b8120bf15c4757eb78,12075,named_county_claim,Levy,draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-c39fff8ea6f9f708e6be5ebd,12109,named_county_claim,St. Johns,draft,https://coasjc.org/
+svc-research-c7dc8b0ccfcf32d65308db63,12121,named_county_claim,Suwannee,draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-bf0c996bd19e417fd19b13e5,12029,named_county_claim,Dixie,draft,https://srecinc.org/service-areas/dixie-county/
+svc-research-ca1e710a5a8359b981ba482d,12073,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus Gadsden, Madison, Taylor)",draft,https://www.ability1st.info
+svc-research-ca1e710a5a8359b981ba482d,12129,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus Gadsden, Madison, Taylor)",draft,https://www.ability1st.info
+svc-research-ca1e710a5a8359b981ba482d,12065,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus Gadsden, Madison, Taylor)",draft,https://www.ability1st.info
+svc-research-ca1e710a5a8359b981ba482d,12039,regional_named_claim,"Leon, Wakulla, Jefferson (plus Gadsden, Madison, Taylor)",draft,https://www.ability1st.info
+svc-research-ca1e710a5a8359b981ba482d,12079,regional_named_claim,"Leon, Wakulla, Jefferson (plus Gadsden, Madison, Taylor)",draft,https://www.ability1st.info
+svc-research-ca1e710a5a8359b981ba482d,12123,regional_named_claim,"Leon, Wakulla, Jefferson (plus Gadsden, Madison, Taylor)",draft,https://www.ability1st.info
+svc-research-c5839ed79a3bd9523384a675,12005,qualified_unconfirmed,"Bay, Jackson, Washington (plus Northwest Florida region)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-c5839ed79a3bd9523384a675,12063,qualified_unconfirmed,"Bay, Jackson, Washington (plus Northwest Florida region)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-c5839ed79a3bd9523384a675,12133,qualified_unconfirmed,"Bay, Jackson, Washington (plus Northwest Florida region)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-c9c533d7d7d1784ca46cdb5f,12091,named_county_claim,Okaloosa,draft,https://www.ecrc.org/programs/transportation_planning/transportation_disadvantaged_(td)/okaloosa_td.php
+svc-research-c231d75ca3ee828aa8d04952,12059,qualified_unconfirmed,"Holmes, Walton (plus Okaloosa, Santa Rosa, Washington)",draft,https://nomafl.com/community-services
+svc-research-c231d75ca3ee828aa8d04952,12131,qualified_unconfirmed,"Holmes, Walton (plus Okaloosa, Santa Rosa, Washington)",draft,https://nomafl.com/community-services
+svc-research-c231d75ca3ee828aa8d04952,12091,regional_named_claim,"Holmes, Walton (plus Okaloosa, Santa Rosa, Washington)",draft,https://nomafl.com/community-services
+svc-research-c231d75ca3ee828aa8d04952,12113,regional_named_claim,"Holmes, Walton (plus Okaloosa, Santa Rosa, Washington)",draft,https://nomafl.com/community-services
+svc-research-c231d75ca3ee828aa8d04952,12133,regional_named_claim,"Holmes, Walton (plus Okaloosa, Santa Rosa, Washington)",draft,https://nomafl.com/community-services
+svc-research-c15bceb27dc462329872bb75,12059,named_county_claim,Holmes,draft,https://nomafl.com/community-services
+svc-research-c673fc2062ab60bf459ed3c9,12091,named_county_claim,Okaloosa,draft,https://myokaloosa.com
+svc-research-be956fb0630df203434c67c2,12033,named_county_claim,"Escambia, Santa Rosa",draft,https://www.uwwf.org/sites/uwwf/files/2025%20street%20survival%20guide%20FINAL%5B70%5D.pdf
+svc-research-be956fb0630df203434c67c2,12113,named_county_claim,"Escambia, Santa Rosa",draft,https://www.uwwf.org/sites/uwwf/files/2025%20street%20survival%20guide%20FINAL%5B70%5D.pdf
+svc-research-c7705670a93d1a0df790c998,12015,named_county_claim,Charlotte,draft,https://www.charlottecountyfl.gov/departments/human-services/
+svc-research-bfa5c617643d84737b55a81f,12071,partial_county_claim,Lee (Cape Coral focus),draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-c5caed0eee26c2e8ae22b93e,12021,named_county_claim,"Collier, Lee",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-c5caed0eee26c2e8ae22b93e,12071,named_county_claim,"Collier, Lee",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-c1fab4f4c7cb8cac6d6a9123,12011,named_county_claim,Broward,draft,https://careersourcebroward.com/faqs/is-childcare-assistance-available-through-careersource-broward
+svc-research-c204c3aec4036975b7f9b224,12086,named_county_claim,"Miami-Dade, Monroe",draft,https://www.elcmdm.org/page/employment/
+svc-research-c204c3aec4036975b7f9b224,12087,named_county_claim,"Miami-Dade, Monroe",draft,https://www.elcmdm.org/page/employment/
+svc-research-c549d176a2f47c3475d60783,12099,named_county_claim,Palm Beach,draft,https://pbc.gov/Veterans/
+svc-research-c883934c4413e1a7c7201896,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-c883934c4413e1a7c7201896,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-bda068d3eb9b96f63e9f3f6b,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.feedhopenow.org
+svc-research-bda068d3eb9b96f63e9f3f6b,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.feedhopenow.org
+svc-research-bda068d3eb9b96f63e9f3f6b,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.feedhopenow.org
+svc-research-c22312b171ffd2d03ab08716,12097,named_county_claim,Osceola,draft,https://namicf.org/resources/local-resources/food-and-clothing-assistance/
+svc-research-bf612795e26491d96950037f,12095,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Lake and Sumter)",draft,https://dbs.fldoe.org/information/contact-orlando.html
+svc-research-bf612795e26491d96950037f,12117,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Lake and Sumter)",draft,https://dbs.fldoe.org/information/contact-orlando.html
+svc-research-bf612795e26491d96950037f,12097,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Lake and Sumter)",draft,https://dbs.fldoe.org/information/contact-orlando.html
+svc-research-bf612795e26491d96950037f,12069,regional_named_claim,"Orange, Seminole, Osceola (plus Lake and Sumter)",draft,https://dbs.fldoe.org/information/contact-orlando.html
+svc-research-bf612795e26491d96950037f,12119,regional_named_claim,"Orange, Seminole, Osceola (plus Lake and Sumter)",draft,https://dbs.fldoe.org/information/contact-orlando.html
+svc-research-c8eec5c5611007de35d42d71,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.ucpcfl.org/
+svc-research-c8eec5c5611007de35d42d71,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.ucpcfl.org/
+svc-research-c8eec5c5611007de35d42d71,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.ucpcfl.org/

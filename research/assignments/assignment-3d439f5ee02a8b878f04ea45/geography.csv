@@ -1,0 +1,104 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-186d45884b794affb6a7abbc,12069,named_county_claim,"Lake, Sumter",draft,https://www.uwls.org/help-in-lake-county-florida/
+svc-research-186d45884b794affb6a7abbc,12119,named_county_claim,"Lake, Sumter",draft,https://www.uwls.org/help-in-lake-county-florida/
+svc-research-1beda63b77020718b0513c7a,12127,partial_county_claim,Volusia (West Volusia focus),draft,https://volusia.floridahealth.gov/programs-services/community-health/county-resources/food-pantries-meals-east-side/
+svc-research-1a5ec7bb173d43de5cc145ad,12127,partial_county_claim,Volusia (West Volusia focus),draft,https://feedhopenow.org/find-help/community-resources-volusia/
+svc-research-1c69855f549c3b92493c3350,12035,named_county_claim,Flagler,draft,https://www.flaglercounty.gov/County-Services/For-Families-and-Individuals-Emergency-Assistance/Human-Services
+svc-research-1f3d1d0ffef236baaf17becc,12009,named_county_claim,Brevard,draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-1a1f42c5e48328a29ea0ed9b,12101,named_county_claim,Pasco,draft,https://www.pascocountyfl.gov/services/human_services/index.php
+svc-research-1963b8329731cd910859f53b,12101,named_county_claim,Pasco,draft,https://pascosheriff.com/wp-content/uploads/2026/09/PSO-2026-Community-Resource-Guide-091026.pdf
+svc-research-1e8863faafdb7cdf69b95832,12053,named_county_claim,Hernando,draft,https://phphernando.org/clinic
+svc-research-1bc4ee6c91d650b557db97f1,12053,named_county_claim,Hernando,draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-1a209e899d4386d13e275d2c,12053,qualified_unconfirmed,"Hernando (plus Hillsborough, Pinellas, Pasco, Citrus)",draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-1a209e899d4386d13e275d2c,12057,regional_named_claim,"Hernando (plus Hillsborough, Pinellas, Pasco, Citrus)",draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-1a209e899d4386d13e275d2c,12103,regional_named_claim,"Hernando (plus Hillsborough, Pinellas, Pasco, Citrus)",draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-1a209e899d4386d13e275d2c,12101,regional_named_claim,"Hernando (plus Hillsborough, Pinellas, Pasco, Citrus)",draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-1a209e899d4386d13e275d2c,12017,regional_named_claim,"Hernando (plus Hillsborough, Pinellas, Pasco, Citrus)",draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-1f24e7be52e01b1e29adea8e,12133,named_county_claim,Washington,draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-1f21ab8010f4bdbfd8ffacc5,12005,named_county_claim,"Bay, Washington",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-1f21ab8010f4bdbfd8ffacc5,12133,named_county_claim,"Bay, Washington",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-1b3b97f581278ccaa2f6f2a8,12063,named_county_claim,Jackson,draft,https://discoverseniorbenefits.com/en/benefits/florida/jackson
+svc-research-1ece305f748e4e577d11a1b9,12059,qualified_unconfirmed,Holmes (plus Washington),draft,https://elcnwf.org/wp-content/uploads/2024/02/2023-2024-Holmes-County-Resource-Directory.pdf
+svc-research-1ece305f748e4e577d11a1b9,12133,regional_named_claim,Holmes (plus Washington),draft,https://elcnwf.org/wp-content/uploads/2024/02/2023-2024-Holmes-County-Resource-Directory.pdf
+svc-research-1a53bbea9e3372b8845ae907,12043,named_county_claim,Glades,draft,https://www.myglades.com
+svc-research-1bd75ea2b7eebdcd846a8dbb,12061,qualified_unconfirmed,"Indian River, Okeechobee (plus Martin, Palm Beach, St. Lucie)",draft,https://www.thecaregivingconcierge.com/sebastian-home-safety-resources-older-adults
+svc-research-1bd75ea2b7eebdcd846a8dbb,12093,qualified_unconfirmed,"Indian River, Okeechobee (plus Martin, Palm Beach, St. Lucie)",draft,https://www.thecaregivingconcierge.com/sebastian-home-safety-resources-older-adults
+svc-research-1bd75ea2b7eebdcd846a8dbb,12085,regional_named_claim,"Indian River, Okeechobee (plus Martin, Palm Beach, St. Lucie)",draft,https://www.thecaregivingconcierge.com/sebastian-home-safety-resources-older-adults
+svc-research-1bd75ea2b7eebdcd846a8dbb,12099,regional_named_claim,"Indian River, Okeechobee (plus Martin, Palm Beach, St. Lucie)",draft,https://www.thecaregivingconcierge.com/sebastian-home-safety-resources-older-adults
+svc-research-1bd75ea2b7eebdcd846a8dbb,12111,regional_named_claim,"Indian River, Okeechobee (plus Martin, Palm Beach, St. Lucie)",draft,https://www.thecaregivingconcierge.com/sebastian-home-safety-resources-older-adults
+svc-research-1dac9b1a92000d397fbccafd,12093,qualified_unconfirmed,"Okeechobee (plus Glades, Hendry, Martin, Palm Beach, St. Lucie)",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-1dac9b1a92000d397fbccafd,12043,regional_named_claim,"Okeechobee (plus Glades, Hendry, Martin, Palm Beach, St. Lucie)",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-1dac9b1a92000d397fbccafd,12051,regional_named_claim,"Okeechobee (plus Glades, Hendry, Martin, Palm Beach, St. Lucie)",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-1dac9b1a92000d397fbccafd,12085,regional_named_claim,"Okeechobee (plus Glades, Hendry, Martin, Palm Beach, St. Lucie)",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-1dac9b1a92000d397fbccafd,12099,regional_named_claim,"Okeechobee (plus Glades, Hendry, Martin, Palm Beach, St. Lucie)",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-1dac9b1a92000d397fbccafd,12111,regional_named_claim,"Okeechobee (plus Glades, Hendry, Martin, Palm Beach, St. Lucie)",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-1d44ce103186083a718fdc1f,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1d44ce103186083a718fdc1f,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridabar.org/public/lrs/
+svc-research-1df64a8f9b2374f53cb3df27,12095,qualified_unconfirmed,"Orange, Seminole, Osceola (Statewide)",draft,https://faast.org/library/
+svc-research-1df64a8f9b2374f53cb3df27,12117,qualified_unconfirmed,"Orange, Seminole, Osceola (Statewide)",draft,https://faast.org/library/
+svc-research-1df64a8f9b2374f53cb3df27,12097,qualified_unconfirmed,"Orange, Seminole, Osceola (Statewide)",draft,https://faast.org/library/

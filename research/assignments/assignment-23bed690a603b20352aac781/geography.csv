@@ -1,0 +1,63 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-e160196d289c9e48dab1ca75,12069,named_county_claim,Lake,draft,https://www.uwls.org/help-in-lake-county-florida/
+svc-research-e011c3736a9855cd114f33c7,12069,qualified_unconfirmed,"Lake, Sumter (plus Orange, Seminole, Osceola)",draft,https://www.careersourcecentralflorida.com/career-seekers/
+svc-research-e011c3736a9855cd114f33c7,12119,qualified_unconfirmed,"Lake, Sumter (plus Orange, Seminole, Osceola)",draft,https://www.careersourcecentralflorida.com/career-seekers/
+svc-research-e011c3736a9855cd114f33c7,12095,regional_named_claim,"Lake, Sumter (plus Orange, Seminole, Osceola)",draft,https://www.careersourcecentralflorida.com/career-seekers/
+svc-research-e011c3736a9855cd114f33c7,12117,regional_named_claim,"Lake, Sumter (plus Orange, Seminole, Osceola)",draft,https://www.careersourcecentralflorida.com/career-seekers/
+svc-research-e011c3736a9855cd114f33c7,12097,regional_named_claim,"Lake, Sumter (plus Orange, Seminole, Osceola)",draft,https://www.careersourcecentralflorida.com/career-seekers/
+svc-research-e06b1631426b903928f7d04b,12119,qualified_unconfirmed,"Sumter (plus Citrus, Dixie, Gilchrist, Levy)",draft,https://www.idealist.org/en/nonprofit/49493150322e405eac17121e15381d70-early-learning-coalition-of-the-nature-coast-crystal-river
+svc-research-e06b1631426b903928f7d04b,12017,regional_named_claim,"Sumter (plus Citrus, Dixie, Gilchrist, Levy)",draft,https://www.idealist.org/en/nonprofit/49493150322e405eac17121e15381d70-early-learning-coalition-of-the-nature-coast-crystal-river
+svc-research-e06b1631426b903928f7d04b,12029,regional_named_claim,"Sumter (plus Citrus, Dixie, Gilchrist, Levy)",draft,https://www.idealist.org/en/nonprofit/49493150322e405eac17121e15381d70-early-learning-coalition-of-the-nature-coast-crystal-river
+svc-research-e06b1631426b903928f7d04b,12041,regional_named_claim,"Sumter (plus Citrus, Dixie, Gilchrist, Levy)",draft,https://www.idealist.org/en/nonprofit/49493150322e405eac17121e15381d70-early-learning-coalition-of-the-nature-coast-crystal-river
+svc-research-e06b1631426b903928f7d04b,12075,regional_named_claim,"Sumter (plus Citrus, Dixie, Gilchrist, Levy)",draft,https://www.idealist.org/en/nonprofit/49493150322e405eac17121e15381d70-early-learning-coalition-of-the-nature-coast-crystal-river
+svc-research-e0601b5a0310fe35288ab95a,12105,named_county_claim,Polk,draft,https://alpi.org/
+svc-research-e1686a366fe29a4bd0b5adc2,12069,qualified_unconfirmed,"Lake (plus Orange, Seminole, Osceola)",draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-e1686a366fe29a4bd0b5adc2,12095,regional_named_claim,"Lake (plus Orange, Seminole, Osceola)",draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-e1686a366fe29a4bd0b5adc2,12117,regional_named_claim,"Lake (plus Orange, Seminole, Osceola)",draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-e1686a366fe29a4bd0b5adc2,12097,regional_named_claim,"Lake (plus Orange, Seminole, Osceola)",draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-e179373b4a27dee2083d4771,12035,named_county_claim,Flagler,draft,https://www.flaglercounty.gov/County-Services/Senior-Services
+svc-research-dff97409aadffe153315521c,12053,named_county_claim,Hernando,draft,https://phphernando.org/
+svc-research-dc0f7d697c44a4cbbe2534f2,12001,named_county_claim,Alachua,draft,https://aelcfl.org/our-coalitions
+svc-research-e3ffe5c6f1a2a9a5cface437,12075,named_county_claim,Levy,draft,https://www.levycounty.org
+svc-research-dd4faecc2c770a0829572d4c,12031,qualified_unconfirmed,"Duval, Clay, Nassau (plus Baker, Putnam, St. Johns)",draft,https://careersourcenortheastflorida.com/snap-et-program/
+svc-research-dd4faecc2c770a0829572d4c,12019,qualified_unconfirmed,"Duval, Clay, Nassau (plus Baker, Putnam, St. Johns)",draft,https://careersourcenortheastflorida.com/snap-et-program/
+svc-research-dd4faecc2c770a0829572d4c,12089,qualified_unconfirmed,"Duval, Clay, Nassau (plus Baker, Putnam, St. Johns)",draft,https://careersourcenortheastflorida.com/snap-et-program/
+svc-research-dd4faecc2c770a0829572d4c,12003,regional_named_claim,"Duval, Clay, Nassau (plus Baker, Putnam, St. Johns)",draft,https://careersourcenortheastflorida.com/snap-et-program/
+svc-research-dd4faecc2c770a0829572d4c,12107,regional_named_claim,"Duval, Clay, Nassau (plus Baker, Putnam, St. Johns)",draft,https://careersourcenortheastflorida.com/snap-et-program/
+svc-research-dd4faecc2c770a0829572d4c,12109,regional_named_claim,"Duval, Clay, Nassau (plus Baker, Putnam, St. Johns)",draft,https://careersourcenortheastflorida.com/snap-et-program/
+svc-research-e2b897b55ad4ac3f469d396d,12109,qualified_unconfirmed,"St. Johns, Putnam, Baker (plus Bradford, Clay, Nassau)",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-e2b897b55ad4ac3f469d396d,12107,qualified_unconfirmed,"St. Johns, Putnam, Baker (plus Bradford, Clay, Nassau)",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-e2b897b55ad4ac3f469d396d,12003,qualified_unconfirmed,"St. Johns, Putnam, Baker (plus Bradford, Clay, Nassau)",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-e2b897b55ad4ac3f469d396d,12007,regional_named_claim,"St. Johns, Putnam, Baker (plus Bradford, Clay, Nassau)",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-e2b897b55ad4ac3f469d396d,12019,regional_named_claim,"St. Johns, Putnam, Baker (plus Bradford, Clay, Nassau)",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-e2b897b55ad4ac3f469d396d,12089,regional_named_claim,"St. Johns, Putnam, Baker (plus Bradford, Clay, Nassau)",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-e390f3c059c7c96c20e5f7bb,12007,named_county_claim,"Bradford, Union",draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-e390f3c059c7c96c20e5f7bb,12125,named_county_claim,"Bradford, Union",draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-dcc34acbfc0685b09034ef8a,12079,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus Jefferson, Leon, Taylor, Wakulla)",draft,https://elcbigbend.org/community/ccrr/
+svc-research-dcc34acbfc0685b09034ef8a,12039,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus Jefferson, Leon, Taylor, Wakulla)",draft,https://elcbigbend.org/community/ccrr/
+svc-research-dcc34acbfc0685b09034ef8a,12077,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus Jefferson, Leon, Taylor, Wakulla)",draft,https://elcbigbend.org/community/ccrr/
+svc-research-dcc34acbfc0685b09034ef8a,12065,regional_named_claim,"Madison, Gadsden, Liberty (plus Jefferson, Leon, Taylor, Wakulla)",draft,https://elcbigbend.org/community/ccrr/
+svc-research-dcc34acbfc0685b09034ef8a,12073,regional_named_claim,"Madison, Gadsden, Liberty (plus Jefferson, Leon, Taylor, Wakulla)",draft,https://elcbigbend.org/community/ccrr/
+svc-research-dcc34acbfc0685b09034ef8a,12123,regional_named_claim,"Madison, Gadsden, Liberty (plus Jefferson, Leon, Taylor, Wakulla)",draft,https://elcbigbend.org/community/ccrr/
+svc-research-dcc34acbfc0685b09034ef8a,12129,regional_named_claim,"Madison, Gadsden, Liberty (plus Jefferson, Leon, Taylor, Wakulla)",draft,https://elcbigbend.org/community/ccrr/
+svc-research-e4e2764440cf1ab2b7ab2795,12039,named_county_claim,Gadsden,draft,https://211bigbend.communityos.org/hiv_resource_public/render/id/393/form/service/record_id/763
+svc-research-dd3601e94866ccda3119dd97,12079,named_county_claim,Madison,draft,https://madisoncountyfl.com
+svc-research-df39c5b24650a80dc8caf1b9,12039,named_county_claim,Gadsden,draft,https://www.gadsdencountyfl.gov/departments/veteran-services
+svc-research-dd9c17906553bb50d3ffd525,12045,partial_county_claim,Gulf (Wewahitchka / North Gulf focus),draft,https://gulffranklin.com/food/
+svc-research-e3910625a5acb959bea93d08,12005,qualified_unconfirmed,Bay (plus Franklin and Gulf),draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-e3910625a5acb959bea93d08,12037,regional_named_claim,Bay (plus Franklin and Gulf),draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-e3910625a5acb959bea93d08,12045,regional_named_claim,Bay (plus Franklin and Gulf),draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-e1350dce0d6761876ef967f3,12059,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus Escambia and Santa Rosa)",draft,https://waltonchc.org/community-resources/
+svc-research-e1350dce0d6761876ef967f3,12131,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus Escambia and Santa Rosa)",draft,https://waltonchc.org/community-resources/
+svc-research-e1350dce0d6761876ef967f3,12091,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus Escambia and Santa Rosa)",draft,https://waltonchc.org/community-resources/
+svc-research-e1350dce0d6761876ef967f3,12033,regional_named_claim,"Holmes, Walton, Okaloosa (plus Escambia and Santa Rosa)",draft,https://waltonchc.org/community-resources/
+svc-research-e1350dce0d6761876ef967f3,12113,regional_named_claim,"Holmes, Walton, Okaloosa (plus Escambia and Santa Rosa)",draft,https://waltonchc.org/community-resources/
+svc-research-df852d0ca804f7fa60eb684d,12059,named_county_claim,Holmes,draft,https://nomafl.com/community-services
+svc-research-df630545ae4372d8089b0d20,12081,qualified_unconfirmed,Manatee (plus DeSoto and Hardee for select programs),draft,https://stepupsuncoast.org/programs/energy-assistance-liheap/
+svc-research-df630545ae4372d8089b0d20,12027,regional_named_claim,Manatee (plus DeSoto and Hardee for select programs),draft,https://stepupsuncoast.org/programs/energy-assistance-liheap/
+svc-research-dd9e5c1e6841e56888b5959e,12086,named_county_claim,Miami-Dade,draft,https://www.miamidade.gov/global/socialservices/home.page
+svc-research-e06a0c7b0889b577050c2b5b,12111,named_county_claim,St. Lucie,draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-e43d0d96f6dfe3c03cc185a3,12093,named_county_claim,Okeechobee,draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-e3cfd6fae61d84fe1206ac13,12095,qualified_unconfirmed,"Orange, Seminole, Osceola (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-e3cfd6fae61d84fe1206ac13,12117,qualified_unconfirmed,"Orange, Seminole, Osceola (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-e3cfd6fae61d84fe1206ac13,12097,qualified_unconfirmed,"Orange, Seminole, Osceola (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/

@@ -1,0 +1,96 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-94f9668262092dc673811f52,12105,named_county_claim,Polk,draft,https://www.polkfl.gov/services/community-health-care/
+svc-research-911f68503176e5d8d644a0e0,12127,named_county_claim,Volusia,draft,https://www.volusia.org/services/community-services/community-assistance/
+svc-research-8fb53fb2aeb35f28356c84fb,12035,named_county_claim,Flagler,draft,https://www.flaglercounty.gov/County-Services/For-Families-and-Individuals-Emergency-Assistance/Human-Services
+svc-research-93bbb6dcb5bef3d1aaf51b20,12103,named_county_claim,Pinellas,draft,https://www.pinellashomeless.org/resourceguide
+svc-research-939926c815eeb5329be62c67,12101,named_county_claim,Pasco,draft,https://www.pascohomelesscoalition.org/contact-us/
+svc-research-94569c28b59f910e1ef72686,12103,zip_specific_claim,Pinellas (Oldsmar zip code 34677 only),draft,https://www.pinellashomeless.org/resourceguide
+svc-research-92a6cb458a4980a46fda2b56,12101,qualified_unconfirmed,Pasco (plus Hernando),draft,https://www.pascocountyfl.gov/services/human_services/index.php
+svc-research-92a6cb458a4980a46fda2b56,12053,regional_named_claim,Pasco (plus Hernando),draft,https://www.pascocountyfl.gov/services/human_services/index.php
+svc-research-95455ab45e5834ff3a017507,12103,qualified_unconfirmed,"Pinellas (plus Hillsborough, Manatee, Sarasota, DeSoto)",draft,https://www.pinellashomeless.org/resourceguide
+svc-research-95455ab45e5834ff3a017507,12057,regional_named_claim,"Pinellas (plus Hillsborough, Manatee, Sarasota, DeSoto)",draft,https://www.pinellashomeless.org/resourceguide
+svc-research-95455ab45e5834ff3a017507,12081,regional_named_claim,"Pinellas (plus Hillsborough, Manatee, Sarasota, DeSoto)",draft,https://www.pinellashomeless.org/resourceguide
+svc-research-95455ab45e5834ff3a017507,12115,regional_named_claim,"Pinellas (plus Hillsborough, Manatee, Sarasota, DeSoto)",draft,https://www.pinellashomeless.org/resourceguide
+svc-research-95455ab45e5834ff3a017507,12027,regional_named_claim,"Pinellas (plus Hillsborough, Manatee, Sarasota, DeSoto)",draft,https://www.pinellashomeless.org/resourceguide
+svc-research-96813a0d92e7cb510205d30e,12053,named_county_claim,Hernando,draft,https://www.hernandocounty.us/living-here/housing-authority/
+svc-research-940b1ab7c36866f5e051f8d4,12031,named_county_claim,"Duval, Clay, Nassau",draft,https://www.changinghomelessness.org/coordinated-entry/
+svc-research-940b1ab7c36866f5e051f8d4,12019,named_county_claim,"Duval, Clay, Nassau",draft,https://www.changinghomelessness.org/coordinated-entry/
+svc-research-940b1ab7c36866f5e051f8d4,12089,named_county_claim,"Duval, Clay, Nassau",draft,https://www.changinghomelessness.org/coordinated-entry/
+svc-research-9804079df7e604693bd5c528,12109,named_county_claim,St. Johns,draft,https://www.unitedway-sjc.org/resources
+svc-research-9093a56002ea02b840a004a5,12047,named_county_claim,Hamilton,draft,https://www.help4hamiltoncounty.org/directory/food-assistance
+svc-research-96b828ce578e6e9332049df2,12065,named_county_claim,Jefferson,draft,https://jeffersoncountyfl.gov
+svc-research-966e47ec19c5ad3a4123fc47,12037,named_county_claim,Franklin,draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-8e8dcb113fc3e0e84695f435,12081,named_county_claim,Manatee,draft,https://tpmanatee.org/
+svc-research-96fe7668432f8baba45eb12c,12115,named_county_claim,"Sarasota, Manatee",draft,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/resident-resources
+svc-research-96fe7668432f8baba45eb12c,12081,named_county_claim,"Sarasota, Manatee",draft,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/resident-resources
+svc-research-93c3efb74d52892af3619380,12099,named_county_claim,Palm Beach,draft,https://pbc.gov/Veterans/
+svc-research-94c06683c4848fa470dcd105,12085,qualified_unconfirmed,"Martin, St. Lucie (plus Indian River)",draft,https://tchelpspot.org/
+svc-research-94c06683c4848fa470dcd105,12111,qualified_unconfirmed,"Martin, St. Lucie (plus Indian River)",draft,https://tchelpspot.org/
+svc-research-94c06683c4848fa470dcd105,12061,regional_named_claim,"Martin, St. Lucie (plus Indian River)",draft,https://tchelpspot.org/
+svc-research-97d470daa07a8f53f5c1c0ee,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF
+svc-research-97d470daa07a8f53f5c1c0ee,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flsenate.gov/Session/Bill/2020/773/Analyses/h0773a.EUS.PDF

@@ -1,0 +1,184 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-48562f416557b7d4c9348cfb,12105,named_county_claim,Polk,draft,https://www.lvim.net/
+svc-research-41de3a83ac52ecf5197beb55,12103,qualified_unconfirmed,"Pinellas (plus Manatee, Sarasota, and Wimauma/South Hillsborough)",draft,https://gulfcoastlegal.org/legal-help/
+svc-research-41de3a83ac52ecf5197beb55,12081,regional_named_claim,"Pinellas (plus Manatee, Sarasota, and Wimauma/South Hillsborough)",draft,https://gulfcoastlegal.org/legal-help/
+svc-research-41de3a83ac52ecf5197beb55,12115,regional_named_claim,"Pinellas (plus Manatee, Sarasota, and Wimauma/South Hillsborough)",draft,https://gulfcoastlegal.org/legal-help/
+svc-research-4a131251dba6919789ace10d,12075,qualified_unconfirmed,"Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Suwannee)",draft,https://keystohome.org/help/levy/
+svc-research-4a131251dba6919789ace10d,12023,regional_named_claim,"Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Suwannee)",draft,https://keystohome.org/help/levy/
+svc-research-4a131251dba6919789ace10d,12029,regional_named_claim,"Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Suwannee)",draft,https://keystohome.org/help/levy/
+svc-research-4a131251dba6919789ace10d,12041,regional_named_claim,"Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Suwannee)",draft,https://keystohome.org/help/levy/
+svc-research-4a131251dba6919789ace10d,12047,regional_named_claim,"Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Suwannee)",draft,https://keystohome.org/help/levy/
+svc-research-4a131251dba6919789ace10d,12067,regional_named_claim,"Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Suwannee)",draft,https://keystohome.org/help/levy/
+svc-research-4a131251dba6919789ace10d,12121,regional_named_claim,"Levy (plus Columbia, Dixie, Gilchrist, Hamilton, Lafayette, Suwannee)",draft,https://keystohome.org/help/levy/
+svc-research-492ffaac6650ba1d3388e376,12109,qualified_unconfirmed,"St. Johns, Putnam (plus Flagler and Volusia)",draft,https://www.unitedway-sjc.org/resources
+svc-research-492ffaac6650ba1d3388e376,12107,qualified_unconfirmed,"St. Johns, Putnam (plus Flagler and Volusia)",draft,https://www.unitedway-sjc.org/resources
+svc-research-492ffaac6650ba1d3388e376,12035,regional_named_claim,"St. Johns, Putnam (plus Flagler and Volusia)",draft,https://www.unitedway-sjc.org/resources
+svc-research-492ffaac6650ba1d3388e376,12127,regional_named_claim,"St. Johns, Putnam (plus Flagler and Volusia)",draft,https://www.unitedway-sjc.org/resources
+svc-research-4474a69bcc3f02928efbe7bd,12023,named_county_claim,Columbia,draft,https://www.cornerhelp.com/florida/columbia-county/
+svc-research-4c62a4967a23186f568561d8,12123,named_county_claim,Taylor,draft,https://www.taylorcountygov.com/residents/information_for_residents/there_are_many_community_organizations_dedicated_to_serving_the_residents_of_taylor_county_and_the_surrounding_communities.php
+svc-research-4103915be24c759b79cb5d2b,12079,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus Franklin, Jefferson, Leon, Taylor, Wakulla)",draft,https://refugehouse.com
+svc-research-4103915be24c759b79cb5d2b,12039,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus Franklin, Jefferson, Leon, Taylor, Wakulla)",draft,https://refugehouse.com
+svc-research-4103915be24c759b79cb5d2b,12077,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus Franklin, Jefferson, Leon, Taylor, Wakulla)",draft,https://refugehouse.com
+svc-research-4103915be24c759b79cb5d2b,12037,regional_named_claim,"Madison, Gadsden, Liberty (plus Franklin, Jefferson, Leon, Taylor, Wakulla)",draft,https://refugehouse.com
+svc-research-4103915be24c759b79cb5d2b,12065,regional_named_claim,"Madison, Gadsden, Liberty (plus Franklin, Jefferson, Leon, Taylor, Wakulla)",draft,https://refugehouse.com
+svc-research-4103915be24c759b79cb5d2b,12073,regional_named_claim,"Madison, Gadsden, Liberty (plus Franklin, Jefferson, Leon, Taylor, Wakulla)",draft,https://refugehouse.com
+svc-research-4103915be24c759b79cb5d2b,12123,regional_named_claim,"Madison, Gadsden, Liberty (plus Franklin, Jefferson, Leon, Taylor, Wakulla)",draft,https://refugehouse.com
+svc-research-4103915be24c759b79cb5d2b,12129,regional_named_claim,"Madison, Gadsden, Liberty (plus Franklin, Jefferson, Leon, Taylor, Wakulla)",draft,https://refugehouse.com
+svc-research-423e16b91aeca541f59fdc5a,12037,qualified_unconfirmed,"Franklin (plus Calhoun, Gulf, Liberty)",draft,https://211bigbend.communityos.org/hiv_resource_public/render/id/580/form/service/record_id/1150
+svc-research-423e16b91aeca541f59fdc5a,12013,regional_named_claim,"Franklin (plus Calhoun, Gulf, Liberty)",draft,https://211bigbend.communityos.org/hiv_resource_public/render/id/580/form/service/record_id/1150
+svc-research-423e16b91aeca541f59fdc5a,12045,regional_named_claim,"Franklin (plus Calhoun, Gulf, Liberty)",draft,https://211bigbend.communityos.org/hiv_resource_public/render/id/580/form/service/record_id/1150
+svc-research-423e16b91aeca541f59fdc5a,12077,regional_named_claim,"Franklin (plus Calhoun, Gulf, Liberty)",draft,https://211bigbend.communityos.org/hiv_resource_public/render/id/580/form/service/record_id/1150
+svc-research-4308bb903b9ef14f0ecb3342,12037,qualified_unconfirmed,"Franklin, Gulf (plus 6 other Big Bend counties)",draft,https://apalacheecenter.org
+svc-research-4308bb903b9ef14f0ecb3342,12045,qualified_unconfirmed,"Franklin, Gulf (plus 6 other Big Bend counties)",draft,https://apalacheecenter.org
+svc-research-42bd1b3395a6db1dbb41dc3f,12037,qualified_unconfirmed,Franklin (plus 7 other Big Bend counties),draft,https://refugehouse.com
+svc-research-47308e52ffa3fd8de1b17387,12005,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-47308e52ffa3fd8de1b17387,12063,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-47308e52ffa3fd8de1b17387,12133,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-47308e52ffa3fd8de1b17387,12013,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-47308e52ffa3fd8de1b17387,12045,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-47308e52ffa3fd8de1b17387,12059,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-444381576db4317c5f94db6d,12131,named_county_claim,Walton,draft,https://www.mywaltonfl.gov/121/Health-Department
+svc-research-48e923952c083ff554d2b5ea,12059,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus 13 other North Florida counties)",draft,https://waltonchc.org/community-resources/
+svc-research-48e923952c083ff554d2b5ea,12131,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus 13 other North Florida counties)",draft,https://waltonchc.org/community-resources/
+svc-research-48e923952c083ff554d2b5ea,12091,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus 13 other North Florida counties)",draft,https://waltonchc.org/community-resources/
+svc-research-44b38e83436d1a568d4be0ac,12021,named_county_claim,Collier,draft,https://www.colliersheriff.org/community-resources/collier-cares
+svc-research-436cadc4f73c29a284431a4a,12086,named_county_claim,Miami-Dade,draft,https://www.navigateresources.net/psa11/MatchList.aspx?k;;0;;N;0;0;Rent%20Payment%20Assistance%20
+svc-research-415150cb4a56c2cf5bd40c65,12111,named_county_claim,St. Lucie,draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-42e5ea924147f9d67a84410d,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-42e5ea924147f9d67a84410d,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.flmedicaidmanagedcare.com/home/agencyphonenumbers
+svc-research-488e88f7a5c83af24cb3c4ab,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-488e88f7a5c83af24cb3c4ab,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-4670a5aabae9411aaac99f47,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.hsncfl.org
+svc-research-4670a5aabae9411aaac99f47,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.hsncfl.org
+svc-research-4670a5aabae9411aaac99f47,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.hsncfl.org
+svc-research-41e0f6bd310fc48b3b821006,12095,named_county_claim,Orange,draft,https://www.ocfl.net/FamiliesHealthSocialServices/Healthcare.aspx

@@ -1,0 +1,226 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-50105a7a7cf55698528c890e,12105,named_county_claim,Polk,draft,https://www.polkfl.gov/whats-new/new-ship-funding-expands-housing-support-for-polk-county-residents/
+svc-research-52ee4857e9774430a7de9206,12069,named_county_claim,Lake,draft,https://www.elclc.org/
+svc-research-509b23ebee15e09e8586f8a2,12009,named_county_claim,Brevard,draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-592e872937d7fd96de1f1ffb,12083,named_county_claim,Marion,draft,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/
+svc-research-56a49c1801458c888893f131,12089,named_county_claim,Nassau,draft,https://barnabasnassau.org/get-help/
+svc-research-5220940c15d187957b913341,12089,named_county_claim,Nassau,draft,https://barnabasnassau.org/our-services/empowerment-programs/
+svc-research-4e6fb3c091031f74ad65caee,12023,named_county_claim,Columbia,draft,https://www.cornerhelp.com/florida/columbia-county/
+svc-research-5580452c72bd8996a282ad6f,12047,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus Columbia, Dixie, Gilchrist, Levy)",draft,https://www.anotherwayinc.net
+svc-research-5580452c72bd8996a282ad6f,12121,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus Columbia, Dixie, Gilchrist, Levy)",draft,https://www.anotherwayinc.net
+svc-research-5580452c72bd8996a282ad6f,12067,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus Columbia, Dixie, Gilchrist, Levy)",draft,https://www.anotherwayinc.net
+svc-research-5580452c72bd8996a282ad6f,12023,regional_named_claim,"Hamilton, Suwannee, Lafayette (plus Columbia, Dixie, Gilchrist, Levy)",draft,https://www.anotherwayinc.net
+svc-research-5580452c72bd8996a282ad6f,12029,regional_named_claim,"Hamilton, Suwannee, Lafayette (plus Columbia, Dixie, Gilchrist, Levy)",draft,https://www.anotherwayinc.net
+svc-research-5580452c72bd8996a282ad6f,12041,regional_named_claim,"Hamilton, Suwannee, Lafayette (plus Columbia, Dixie, Gilchrist, Levy)",draft,https://www.anotherwayinc.net
+svc-research-5580452c72bd8996a282ad6f,12075,regional_named_claim,"Hamilton, Suwannee, Lafayette (plus Columbia, Dixie, Gilchrist, Levy)",draft,https://www.anotherwayinc.net
+svc-research-54c7afd8170d0815694c6afe,12073,named_county_claim,Leon,draft,https://www.tallha.org/
+svc-research-4e143998c34e416194c9f557,12079,named_county_claim,Madison,draft,https://flhousing.org/wp-content/uploads/2012/03/FDDC_Resource_Guide-Nov-14.pdf
+svc-research-542472210cb51d70b939b260,12033,named_county_claim,"Escambia, Santa Rosa",draft,https://www.uwwf.org/sites/uwwf/files/2026-04/2026%20211%20Resource%20Guide%20FINAL%20FINAL%20version%20for%20print.pdf
+svc-research-542472210cb51d70b939b260,12113,named_county_claim,"Escambia, Santa Rosa",draft,https://www.uwwf.org/sites/uwwf/files/2026-04/2026%20211%20Resource%20Guide%20FINAL%20FINAL%20version%20for%20print.pdf
+svc-research-5491f36253578676776900bb,12033,named_county_claim,"Escambia, Santa Rosa",draft,https://mobilechamber.com/wp-content/uploads/2016/05/Welcome-Home-Resource-Guide-Spring-2016.pdf
+svc-research-5491f36253578676776900bb,12113,named_county_claim,"Escambia, Santa Rosa",draft,https://mobilechamber.com/wp-content/uploads/2016/05/Welcome-Home-Resource-Guide-Spring-2016.pdf
+svc-research-50a74760ea287a1e4466e945,12015,named_county_claim,Charlotte,draft,https://www.charlottecountyfl.gov/departments/human-services/help-paying-bills.stml
+svc-research-4d63c5f7a9af6284b7ff2f97,12081,named_county_claim,Manatee,draft,https://tpmanatee.org/
+svc-research-4da39d7493e8b5107bccf161,12111,named_county_claim,St. Lucie,draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-51c63dcfadcd3e2e41fc7feb,12061,named_county_claim,Indian River,draft,https://indianriver.floridahealth.gov/about-us/human-services-program/
+svc-research-53356aafc13be77998731c28,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-53356aafc13be77998731c28,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://goodnewscares.org/wp-content/uploads/2026/09/Official-MBA-Community-Directory-2026-.docx
+svc-research-50c5b4f7f45425d08c8f0914,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-50c5b4f7f45425d08c8f0914,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://flhousing.org/wp-content/uploads/2023/08/Affordable-Housing-in-Florida-1.pdf
+svc-research-57e6261b551f83420b7cdf6c,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/
+svc-research-57e6261b551f83420b7cdf6c,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://fundingfla.org/florida-legal-aid-programs/

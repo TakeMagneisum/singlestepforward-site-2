@@ -1,0 +1,52 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-65e448ccee1d5f81bdec0c63,12035,named_county_claim,Flagler,draft,https://www.flaglercounty.gov/County-Services/Transportation/Public-Transportation
+svc-research-62efc36511b12ef98b516363,12127,named_county_claim,"Volusia, Flagler",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-62efc36511b12ef98b516363,12035,named_county_claim,"Volusia, Flagler",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-649febeb792257382d711a70,12057,named_county_claim,Hillsborough,draft,https://careersourcetampabay.com/
+svc-research-675cfe574a1e3904d2e2243c,12017,named_county_claim,Citrus,draft,https://ccfrc.org/
+svc-research-6278c420d0e7846816f45542,12053,qualified_unconfirmed,"Hernando, Citrus (plus Pasco and Sumter)",draft,https://youthrivefl.org/program/energy-assistance/
+svc-research-6278c420d0e7846816f45542,12017,qualified_unconfirmed,"Hernando, Citrus (plus Pasco and Sumter)",draft,https://youthrivefl.org/program/energy-assistance/
+svc-research-6278c420d0e7846816f45542,12101,regional_named_claim,"Hernando, Citrus (plus Pasco and Sumter)",draft,https://youthrivefl.org/program/energy-assistance/
+svc-research-6278c420d0e7846816f45542,12119,regional_named_claim,"Hernando, Citrus (plus Pasco and Sumter)",draft,https://youthrivefl.org/program/energy-assistance/
+svc-research-60fe91d591a250958877788e,12053,named_county_claim,Hernando,draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-62e5f1af301ede388eb32704,12053,named_county_claim,Hernando,draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-623f45d9014b5ddb8898b72d,12075,qualified_unconfirmed,"Levy (plus Citrus, Dixie, Gilchrist, Sumter)",draft,https://www.elc-naturecoast.org
+svc-research-623f45d9014b5ddb8898b72d,12017,regional_named_claim,"Levy (plus Citrus, Dixie, Gilchrist, Sumter)",draft,https://www.elc-naturecoast.org
+svc-research-623f45d9014b5ddb8898b72d,12029,regional_named_claim,"Levy (plus Citrus, Dixie, Gilchrist, Sumter)",draft,https://www.elc-naturecoast.org
+svc-research-623f45d9014b5ddb8898b72d,12041,regional_named_claim,"Levy (plus Citrus, Dixie, Gilchrist, Sumter)",draft,https://www.elc-naturecoast.org
+svc-research-623f45d9014b5ddb8898b72d,12119,regional_named_claim,"Levy (plus Citrus, Dixie, Gilchrist, Sumter)",draft,https://www.elc-naturecoast.org
+svc-research-66f0ff776610bc00bc259c76,12001,named_county_claim,Alachua,draft,https://namigainesville.org/resources/resource-list/
+svc-research-65deba17568b83dde336c8d2,12031,qualified_unconfirmed,"Duval, Clay, Nassau (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-65deba17568b83dde336c8d2,12019,qualified_unconfirmed,"Duval, Clay, Nassau (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-65deba17568b83dde336c8d2,12089,qualified_unconfirmed,"Duval, Clay, Nassau (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-66a6c78a19e8d0e1d6bcc104,12023,named_county_claim,Columbia,draft,https://columbia.floridahealth.gov/wp-content/uploads/sites/15/2025/04/Columbia_Community_Resource_Guide_DEC2018.pdf
+svc-research-63e7c4318c7a6172cd191abd,12007,named_county_claim,Bradford,draft,https://bradfordcountyfl.gov/veterans-affairs/
+svc-research-61eab5583b0cd72c9d4a775f,12029,qualified_unconfirmed,"Dixie, Gilchrist (plus 14 other North Central Florida counties)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-61eab5583b0cd72c9d4a775f,12041,qualified_unconfirmed,"Dixie, Gilchrist (plus 14 other North Central Florida counties)",draft,https://www.pfsf.org/wp-content/uploads/Tri_County_Resources_Flyer_1.pdf
+svc-research-67095ed88970f20abaabc96f,12073,named_county_claim,Leon,draft,https://cms.leoncountyfl.gov/Home/Departments/Office-of-Human-Services-and-Community-Partnerships/Veteran-Services
+svc-research-62c29f0ca2597939a2c2a2f0,12077,named_county_claim,Liberty,draft,"https://www.causeiq.com/organizations/liberty-county-senior-citizens-association,591769552/"
+svc-research-6802733154cfaa725a133bb6,12037,named_county_claim,Franklin,draft,https://gulffranklin.com/senior-services/
+svc-research-632fd4f9e8b6762d4b5f2ee6,12059,qualified_unconfirmed,"Holmes, Walton, Okaloosa (Statewide)",draft,https://waltonchc.org/community-resources/
+svc-research-632fd4f9e8b6762d4b5f2ee6,12131,qualified_unconfirmed,"Holmes, Walton, Okaloosa (Statewide)",draft,https://waltonchc.org/community-resources/
+svc-research-632fd4f9e8b6762d4b5f2ee6,12091,qualified_unconfirmed,"Holmes, Walton, Okaloosa (Statewide)",draft,https://waltonchc.org/community-resources/
+svc-research-5f8f6e0a83f9a0e71b5f7014,12021,qualified_unconfirmed,"Collier (plus Lee, Charlotte, Glades, Hendry)",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-5f8f6e0a83f9a0e71b5f7014,12071,regional_named_claim,"Collier (plus Lee, Charlotte, Glades, Hendry)",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-5f8f6e0a83f9a0e71b5f7014,12015,regional_named_claim,"Collier (plus Lee, Charlotte, Glades, Hendry)",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-5f8f6e0a83f9a0e71b5f7014,12043,regional_named_claim,"Collier (plus Lee, Charlotte, Glades, Hendry)",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-5f8f6e0a83f9a0e71b5f7014,12051,regional_named_claim,"Collier (plus Lee, Charlotte, Glades, Hendry)",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-5f9a342b2823baee8ded912c,12021,partial_county_claim,"Collier (unincorporated Collier, Naples, Marco Island, Everglades City)",draft,https://www.colliercountyhousing.com/collier-community-assistance-programs/
+svc-research-65571b553649f293723ac13a,12055,qualified_unconfirmed,"Highlands, Hardee, DeSoto (plus Charlotte)",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-65571b553649f293723ac13a,12049,qualified_unconfirmed,"Highlands, Hardee, DeSoto (plus Charlotte)",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-65571b553649f293723ac13a,12027,qualified_unconfirmed,"Highlands, Hardee, DeSoto (plus Charlotte)",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-65571b553649f293723ac13a,12015,regional_named_claim,"Highlands, Hardee, DeSoto (plus Charlotte)",draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-647062200ea16cbf56ec644c,12087,named_county_claim,Monroe,draft,http://www.monroecounty-fl.gov/socialservices
+svc-research-6706a1589e61be4e52095333,12086,named_county_claim,Miami-Dade,draft,http://www.miamidade.gov/resource-centers/
+svc-research-676f2fcf2c1d563059986460,12099,qualified_unconfirmed,"Palm Beach, Martin, St. Lucie (plus Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-676f2fcf2c1d563059986460,12085,qualified_unconfirmed,"Palm Beach, Martin, St. Lucie (plus Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-676f2fcf2c1d563059986460,12111,qualified_unconfirmed,"Palm Beach, Martin, St. Lucie (plus Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-676f2fcf2c1d563059986460,12093,regional_named_claim,"Palm Beach, Martin, St. Lucie (plus Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-6033fe846a61ac4a7bbd7c58,12061,qualified_unconfirmed,"Indian River, Okeechobee (plus Martin and St. Lucie)",draft,https://stophunger.org/food-finder/
+svc-research-6033fe846a61ac4a7bbd7c58,12093,qualified_unconfirmed,"Indian River, Okeechobee (plus Martin and St. Lucie)",draft,https://stophunger.org/food-finder/
+svc-research-6033fe846a61ac4a7bbd7c58,12085,regional_named_claim,"Indian River, Okeechobee (plus Martin and St. Lucie)",draft,https://stophunger.org/food-finder/
+svc-research-6033fe846a61ac4a7bbd7c58,12111,regional_named_claim,"Indian River, Okeechobee (plus Martin and St. Lucie)",draft,https://stophunger.org/food-finder/
+svc-research-6954190f00b11909ee127597,12095,named_county_claim,Orange,draft,https://www.christianservicecenter.org/programs/day-services

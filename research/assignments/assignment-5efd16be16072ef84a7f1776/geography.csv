@@ -1,0 +1,56 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-4f54d1144bbb250a831f3a42,12069,named_county_claim,Lake,draft,https://www.christiancarecenter.org/
+svc-research-4e76808276424d83405c48b5,12069,qualified_unconfirmed,"Lake, Sumter (The Villages area)",draft,https://www.lovextension.com/
+svc-research-4e76808276424d83405c48b5,12119,qualified_unconfirmed,"Lake, Sumter (The Villages area)",draft,https://www.lovextension.com/
+svc-research-4f6061ac39543f89fc24b566,12105,named_county_claim,Polk,draft,https://claimraven.com/find-a-vso/florida/counties/polk
+svc-research-508fd6c776e8675b90d7cd85,12009,named_county_claim,Brevard,draft,https://feedhopenow.org/find-help/community-resources-brevard/
+svc-research-4bcc43d2dc60299bf76af0f3,12057,qualified_unconfirmed,"Hillsborough, Pinellas, Pasco (plus Citrus, Hardee, Hernando, Highlands, Manatee, Polk, Sumter)",draft,https://ftb.org/findfood
+svc-research-4bcc43d2dc60299bf76af0f3,12103,qualified_unconfirmed,"Hillsborough, Pinellas, Pasco (plus Citrus, Hardee, Hernando, Highlands, Manatee, Polk, Sumter)",draft,https://ftb.org/findfood
+svc-research-4bcc43d2dc60299bf76af0f3,12101,qualified_unconfirmed,"Hillsborough, Pinellas, Pasco (plus Citrus, Hardee, Hernando, Highlands, Manatee, Polk, Sumter)",draft,https://ftb.org/findfood
+svc-research-4bcc43d2dc60299bf76af0f3,12017,regional_named_claim,"Hillsborough, Pinellas, Pasco (plus Citrus, Hardee, Hernando, Highlands, Manatee, Polk, Sumter)",draft,https://ftb.org/findfood
+svc-research-4bcc43d2dc60299bf76af0f3,12049,regional_named_claim,"Hillsborough, Pinellas, Pasco (plus Citrus, Hardee, Hernando, Highlands, Manatee, Polk, Sumter)",draft,https://ftb.org/findfood
+svc-research-4bcc43d2dc60299bf76af0f3,12053,regional_named_claim,"Hillsborough, Pinellas, Pasco (plus Citrus, Hardee, Hernando, Highlands, Manatee, Polk, Sumter)",draft,https://ftb.org/findfood
+svc-research-4bcc43d2dc60299bf76af0f3,12055,regional_named_claim,"Hillsborough, Pinellas, Pasco (plus Citrus, Hardee, Hernando, Highlands, Manatee, Polk, Sumter)",draft,https://ftb.org/findfood
+svc-research-4bcc43d2dc60299bf76af0f3,12081,regional_named_claim,"Hillsborough, Pinellas, Pasco (plus Citrus, Hardee, Hernando, Highlands, Manatee, Polk, Sumter)",draft,https://ftb.org/findfood
+svc-research-4bcc43d2dc60299bf76af0f3,12105,regional_named_claim,"Hillsborough, Pinellas, Pasco (plus Citrus, Hardee, Hernando, Highlands, Manatee, Polk, Sumter)",draft,https://ftb.org/findfood
+svc-research-4bcc43d2dc60299bf76af0f3,12119,regional_named_claim,"Hillsborough, Pinellas, Pasco (plus Citrus, Hardee, Hernando, Highlands, Manatee, Polk, Sumter)",draft,https://ftb.org/findfood
+svc-research-4b9cd3a14a30596cfd56a23c,12057,named_county_claim,Hillsborough,draft,https://hcfl.gov/residents/human-services/help-me-hillsborough
+svc-research-4fe884b4ef891942bf7a5c48,12103,named_county_claim,Pinellas,draft,https://agingcarefl.org/
+svc-research-4ed401d41e36c0b66c985a5f,12103,partial_county_claim,"Pinellas, Pasco (West Pasco)",draft,http://pinellashousing.com/resident_services/helpful_agencies___programs.php
+svc-research-4ed401d41e36c0b66c985a5f,12101,partial_county_claim,"Pinellas, Pasco (West Pasco)",draft,http://pinellashousing.com/resident_services/helpful_agencies___programs.php
+svc-research-540902e60070db13b7fa10f0,12057,named_county_claim,Hillsborough,draft,https://hcfl.gov/residents/human-services/help-me-hillsborough
+svc-research-55335631a917b90f074c7e37,12103,named_county_claim,Pinellas,draft,https://pinellas.gov/re-entry-financial-assistance-resources/
+svc-research-51d5d8eb446f13de047f778c,12089,named_county_claim,Nassau,draft,https://www.nassaucountyfl.com/DocumentCenter/View/28730/No-Closed-Doors-Community-Resource-Guide
+svc-research-4d9c7f153577427c8f9aca72,12031,named_county_claim,Duval,draft,https://thechildrensforum.com/florida-early-learning-coalitions-elcs/
+svc-research-550580d4415a07333a5f4d94,12007,named_county_claim,Bradford,draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-53291b924db2cd5f1fc6744f,12007,named_county_claim,Bradford,draft,https://www.pfsf.org/wp-content/uploads/Baker_Bradford_and_Union_Counties_Resource_Flyer_1.pdf
+svc-research-4d0f678861fcde5b6fa7633f,12039,named_county_claim,Gadsden,draft,https://211bigbend.communityos.org/hiv_resource_public/render/id/393/form/service/record_id/763
+svc-research-52fff4cd34bd1254a06bded8,12037,named_county_claim,Franklin,draft,https://www.franklincountyflorida.com
+svc-research-52f9219659f3e798cb450699,12005,named_county_claim,Bay,draft,https://sarasotamemorial.resources.uniteus.io/program/0a77ecc9-8973-44a2-89df-60794c611118/6df86b55-4c6d-4056-91ce-0c2ff5f698db
+svc-research-541ddbf24b99af2aa3194883,12059,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus Bay, Jackson, Santa Rosa, Washington)",draft,https://tricountycommunitycouncil.com/?page_id=85
+svc-research-541ddbf24b99af2aa3194883,12131,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus Bay, Jackson, Santa Rosa, Washington)",draft,https://tricountycommunitycouncil.com/?page_id=85
+svc-research-541ddbf24b99af2aa3194883,12091,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus Bay, Jackson, Santa Rosa, Washington)",draft,https://tricountycommunitycouncil.com/?page_id=85
+svc-research-541ddbf24b99af2aa3194883,12005,regional_named_claim,"Holmes, Walton, Okaloosa (plus Bay, Jackson, Santa Rosa, Washington)",draft,https://tricountycommunitycouncil.com/?page_id=85
+svc-research-541ddbf24b99af2aa3194883,12063,regional_named_claim,"Holmes, Walton, Okaloosa (plus Bay, Jackson, Santa Rosa, Washington)",draft,https://tricountycommunitycouncil.com/?page_id=85
+svc-research-541ddbf24b99af2aa3194883,12113,regional_named_claim,"Holmes, Walton, Okaloosa (plus Bay, Jackson, Santa Rosa, Washington)",draft,https://tricountycommunitycouncil.com/?page_id=85
+svc-research-541ddbf24b99af2aa3194883,12133,regional_named_claim,"Holmes, Walton, Okaloosa (plus Bay, Jackson, Santa Rosa, Washington)",draft,https://tricountycommunitycouncil.com/?page_id=85
+svc-research-4c32ba349b7e841b4b27072b,12091,named_county_claim,"Okaloosa, Walton",draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-4c32ba349b7e841b4b27072b,12131,named_county_claim,"Okaloosa, Walton",draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-4d020f0f2bc3cf1dbc1e7842,12033,named_county_claim,"Escambia, Santa Rosa",draft,https://myescambia.com/our-services/neighborhood-human-services/human-assistance/community-resource-centers
+svc-research-4d020f0f2bc3cf1dbc1e7842,12113,named_county_claim,"Escambia, Santa Rosa",draft,https://myescambia.com/our-services/neighborhood-human-services/human-assistance/community-resource-centers
+svc-research-4d38cd780f0bc90b9b0b0a4d,12115,qualified_unconfirmed,"Sarasota, Charlotte (plus DeSoto and Lee)",draft,https://friendshipcenters.org/
+svc-research-4d38cd780f0bc90b9b0b0a4d,12015,qualified_unconfirmed,"Sarasota, Charlotte (plus DeSoto and Lee)",draft,https://friendshipcenters.org/
+svc-research-4d38cd780f0bc90b9b0b0a4d,12027,regional_named_claim,"Sarasota, Charlotte (plus DeSoto and Lee)",draft,https://friendshipcenters.org/
+svc-research-4d38cd780f0bc90b9b0b0a4d,12071,regional_named_claim,"Sarasota, Charlotte (plus DeSoto and Lee)",draft,https://friendshipcenters.org/
+svc-research-527a6a3073b76ae7584fd55b,12115,qualified_unconfirmed,"Sarasota, Charlotte (plus 5 other Southwest Florida counties)",draft,https://friendshipcenters.org/location/sarasota-friendship-center/
+svc-research-527a6a3073b76ae7584fd55b,12015,qualified_unconfirmed,"Sarasota, Charlotte (plus 5 other Southwest Florida counties)",draft,https://friendshipcenters.org/location/sarasota-friendship-center/
+svc-research-4ee4381ee00562b01bbf55ea,12021,qualified_unconfirmed,"Collier, Hendry (plus Polk, Glades, Highlands, St. Lucie)",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-4ee4381ee00562b01bbf55ea,12051,qualified_unconfirmed,"Collier, Hendry (plus Polk, Glades, Highlands, St. Lucie)",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-4ee4381ee00562b01bbf55ea,12105,regional_named_claim,"Collier, Hendry (plus Polk, Glades, Highlands, St. Lucie)",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-4ee4381ee00562b01bbf55ea,12043,regional_named_claim,"Collier, Hendry (plus Polk, Glades, Highlands, St. Lucie)",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-4ee4381ee00562b01bbf55ea,12055,regional_named_claim,"Collier, Hendry (plus Polk, Glades, Highlands, St. Lucie)",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-4ee4381ee00562b01bbf55ea,12111,regional_named_claim,"Collier, Hendry (plus Polk, Glades, Highlands, St. Lucie)",draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-5438bff80ebb17a062279256,12086,named_county_claim,Miami-Dade,draft,http://www.miamidade.gov/resource-centers/
+svc-research-52fc584c617414ba06f61ad1,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.hfuw.org
+svc-research-52fc584c617414ba06f61ad1,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.hfuw.org
+svc-research-52fc584c617414ba06f61ad1,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.hfuw.org

@@ -1,0 +1,1 @@
+Continue the assigned discovery campaign using the identical CSV header and scope rules. Do not repeat previously returned services unless a distinct program is identified. Return the next manageable batch and a coverage/gap summary. Mark all unknown and qualified claims explicitly. No independent verification or approval is implied.

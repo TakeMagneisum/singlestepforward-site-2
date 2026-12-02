@@ -1,0 +1,45 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-89ace9284fdcd6ab2b8fe2e3,12069,qualified_unconfirmed,"Lake, Sumter (plus Citrus)",draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-89ace9284fdcd6ab2b8fe2e3,12119,qualified_unconfirmed,"Lake, Sumter (plus Citrus)",draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-89ace9284fdcd6ab2b8fe2e3,12017,regional_named_claim,"Lake, Sumter (plus Citrus)",draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-8b81aa5be700df899dd3b8d3,12127,named_county_claim,Volusia,draft,https://www.volusia.org/services/community-services/community-assistance/human-services/human-services-programs.stml
+svc-research-8c3d3bfff2a0ed3628b2b2f1,12127,qualified_unconfirmed,"Volusia, Flagler (plus Putnam and St. Johns)",draft,https://www.flaglercounty.gov/County-Services/For-Families-and-Individuals-Emergency-Assistance/Human-Services
+svc-research-8c3d3bfff2a0ed3628b2b2f1,12035,qualified_unconfirmed,"Volusia, Flagler (plus Putnam and St. Johns)",draft,https://www.flaglercounty.gov/County-Services/For-Families-and-Individuals-Emergency-Assistance/Human-Services
+svc-research-8c3d3bfff2a0ed3628b2b2f1,12107,regional_named_claim,"Volusia, Flagler (plus Putnam and St. Johns)",draft,https://www.flaglercounty.gov/County-Services/For-Families-and-Individuals-Emergency-Assistance/Human-Services
+svc-research-8c3d3bfff2a0ed3628b2b2f1,12109,regional_named_claim,"Volusia, Flagler (plus Putnam and St. Johns)",draft,https://www.flaglercounty.gov/County-Services/For-Families-and-Individuals-Emergency-Assistance/Human-Services
+svc-research-870af0c6bf721d2ca1db8fc5,12009,partial_county_claim,Brevard (Central Brevard focus),draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-8585d9bc21aa0928eea8c30b,12103,named_county_claim,Pinellas,draft,https://www.pinellashomeless.org/resourceguide
+svc-research-8b37e02167ebbf20dee7d99f,12103,named_county_claim,Pinellas,draft,https://www.pinellashomeless.org/resourceguide
+svc-research-8c2115cf7c28a5e07528a54d,12057,named_county_claim,Hillsborough,draft,https://hcfl.gov/residents/human-services/help-me-hillsborough
+svc-research-89009b135ecd9ee3eba08af5,12109,named_county_claim,St. Johns,draft,https://www.unitedway-sjc.org/resources
+svc-research-88ce9d5924ab1e8d436895dd,12047,named_county_claim,Hamilton,draft,https://www.help4hamiltoncounty.org/i-need-help-now/housing-and-utility
+svc-research-889b8627a890717044a0c793,12029,qualified_unconfirmed,"Dixie, Gilchrist (plus 9 other North Central Florida counties)",draft,https://www.mbhci.org
+svc-research-889b8627a890717044a0c793,12041,qualified_unconfirmed,"Dixie, Gilchrist (plus 9 other North Central Florida counties)",draft,https://www.mbhci.org
+svc-research-85050ffe75413f446c3d6044,12129,named_county_claim,Wakulla,draft,https://www.mywakulla.com
+svc-research-871da125d721ce15efeccb63,12073,named_county_claim,Leon,draft,https://www.tallahasseebar.org
+svc-research-85735ab320a5689aead21903,12005,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-85735ab320a5689aead21903,12063,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-85735ab320a5689aead21903,12133,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-85735ab320a5689aead21903,12013,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-85735ab320a5689aead21903,12045,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-85735ab320a5689aead21903,12059,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-89aaf16d62537af4af06a561,12005,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-89aaf16d62537af4af06a561,12063,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-89aaf16d62537af4af06a561,12133,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-89aaf16d62537af4af06a561,12013,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-89aaf16d62537af4af06a561,12045,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-89aaf16d62537af4af06a561,12059,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes)",draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-8d4cbf1f21b1612d8513c27b,12091,named_county_claim,Okaloosa,draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-8bb8da1e3bd859052b1d79d5,12055,qualified_unconfirmed,"Highlands, Hardee (plus Polk)",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-8bb8da1e3bd859052b1d79d5,12049,qualified_unconfirmed,"Highlands, Hardee (plus Polk)",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-8bb8da1e3bd859052b1d79d5,12105,regional_named_claim,"Highlands, Hardee (plus Polk)",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-8e816d961cd896edfa9fef72,12055,qualified_unconfirmed,"Highlands, Hardee (plus Polk)",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-8e816d961cd896edfa9fef72,12049,qualified_unconfirmed,"Highlands, Hardee (plus Polk)",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-8e816d961cd896edfa9fef72,12105,regional_named_claim,"Highlands, Hardee (plus Polk)",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-8c4b9f3033af6e337fc2db82,12061,named_county_claim,"Indian River, Okeechobee",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-8c4b9f3033af6e337fc2db82,12093,named_county_claim,"Indian River, Okeechobee",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-8991921589f1adff0f3e0487,12095,named_county_claim,"Orange, Seminole",draft,https://www.mytruehealth.org
+svc-research-8991921589f1adff0f3e0487,12117,named_county_claim,"Orange, Seminole",draft,https://www.mytruehealth.org
+svc-research-846ef8cab2751b35162d18f6,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.shepherdshope.org
+svc-research-846ef8cab2751b35162d18f6,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.shepherdshope.org
+svc-research-846ef8cab2751b35162d18f6,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.shepherdshope.org

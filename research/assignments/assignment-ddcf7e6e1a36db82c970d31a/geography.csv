@@ -1,0 +1,75 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-aa9a6a1a9f2e87c7356a8535,12069,qualified_unconfirmed,Lake (open to Sumter and surrounding counties),draft,https://www.uwls.org/help-in-lake-county-florida/
+svc-research-a54a361079d53a2fc387e32e,12069,named_county_claim,Lake,draft,https://www.circuit5.org/programs-services/veteran-treatment-court/lake-county-veterans-treatment-court/
+svc-research-a8554b8ee7f8593f7d40977f,12035,qualified_unconfirmed,"Flagler (plus Baker, Clay, Duval, Nassau, Putnam, St. Johns)",draft,https://www.flaglercares.org/resources/
+svc-research-a8554b8ee7f8593f7d40977f,12003,regional_named_claim,"Flagler (plus Baker, Clay, Duval, Nassau, Putnam, St. Johns)",draft,https://www.flaglercares.org/resources/
+svc-research-a8554b8ee7f8593f7d40977f,12019,regional_named_claim,"Flagler (plus Baker, Clay, Duval, Nassau, Putnam, St. Johns)",draft,https://www.flaglercares.org/resources/
+svc-research-a8554b8ee7f8593f7d40977f,12031,regional_named_claim,"Flagler (plus Baker, Clay, Duval, Nassau, Putnam, St. Johns)",draft,https://www.flaglercares.org/resources/
+svc-research-a8554b8ee7f8593f7d40977f,12089,regional_named_claim,"Flagler (plus Baker, Clay, Duval, Nassau, Putnam, St. Johns)",draft,https://www.flaglercares.org/resources/
+svc-research-a8554b8ee7f8593f7d40977f,12107,regional_named_claim,"Flagler (plus Baker, Clay, Duval, Nassau, Putnam, St. Johns)",draft,https://www.flaglercares.org/resources/
+svc-research-a8554b8ee7f8593f7d40977f,12109,regional_named_claim,"Flagler (plus Baker, Clay, Duval, Nassau, Putnam, St. Johns)",draft,https://www.flaglercares.org/resources/
+svc-research-a94f6a074472ed9b59fcedf5,12009,named_county_claim,Brevard,draft,https://321transit.com/transit/fares/
+svc-research-a7da54726bae05e625f50b8e,12127,qualified_unconfirmed,Volusia (plus Orange and Seminole),draft,"https://www.causeiq.com/organizations/fix-it-forward,990897350/"
+svc-research-a7da54726bae05e625f50b8e,12095,regional_named_claim,Volusia (plus Orange and Seminole),draft,"https://www.causeiq.com/organizations/fix-it-forward,990897350/"
+svc-research-a7da54726bae05e625f50b8e,12117,regional_named_claim,Volusia (plus Orange and Seminole),draft,"https://www.causeiq.com/organizations/fix-it-forward,990897350/"
+svc-research-a84c8b7498039f6ac0773feb,12083,named_county_claim,Marion,draft,https://www.chsandhsncfcoalitions.org/wp-content/uploads/2021/08/Marion-County-Resource-Guide.pdf
+svc-research-ad2d7928e83e14f797ea9aec,12083,named_county_claim,"Marion, Alachua, Levy",draft,https://www.cfcaa.org/liheap/
+svc-research-ad2d7928e83e14f797ea9aec,12001,named_county_claim,"Marion, Alachua, Levy",draft,https://www.cfcaa.org/liheap/
+svc-research-ad2d7928e83e14f797ea9aec,12075,named_county_claim,"Marion, Alachua, Levy",draft,https://www.cfcaa.org/liheap/
+svc-research-ac1a20b5b6c9f51e578e9ea9,12075,qualified_unconfirmed,Levy (plus Dixie and Gilchrist),draft,https://www.findhelp.org/food/emergency-food--morriston-fl
+svc-research-ac1a20b5b6c9f51e578e9ea9,12029,regional_named_claim,Levy (plus Dixie and Gilchrist),draft,https://www.findhelp.org/food/emergency-food--morriston-fl
+svc-research-ac1a20b5b6c9f51e578e9ea9,12041,regional_named_claim,Levy (plus Dixie and Gilchrist),draft,https://www.findhelp.org/food/emergency-food--morriston-fl
+svc-research-a9376ad8d63c9d2022705786,12109,qualified_unconfirmed,"St. Johns, Putnam, Baker (plus Clay, Duval, Nassau)",draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Putnam-County-Resource-Guide-052424.pdf
+svc-research-a9376ad8d63c9d2022705786,12107,qualified_unconfirmed,"St. Johns, Putnam, Baker (plus Clay, Duval, Nassau)",draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Putnam-County-Resource-Guide-052424.pdf
+svc-research-a9376ad8d63c9d2022705786,12003,qualified_unconfirmed,"St. Johns, Putnam, Baker (plus Clay, Duval, Nassau)",draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Putnam-County-Resource-Guide-052424.pdf
+svc-research-a9376ad8d63c9d2022705786,12019,regional_named_claim,"St. Johns, Putnam, Baker (plus Clay, Duval, Nassau)",draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Putnam-County-Resource-Guide-052424.pdf
+svc-research-a9376ad8d63c9d2022705786,12031,regional_named_claim,"St. Johns, Putnam, Baker (plus Clay, Duval, Nassau)",draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Putnam-County-Resource-Guide-052424.pdf
+svc-research-a9376ad8d63c9d2022705786,12089,regional_named_claim,"St. Johns, Putnam, Baker (plus Clay, Duval, Nassau)",draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Putnam-County-Resource-Guide-052424.pdf
+svc-research-a70e2318c823c118755f027b,12125,named_county_claim,Union,draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-a994f5808d866db40713323f,12047,named_county_claim,Hamilton,draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-a3880b58026661e217ad8f0d,12029,qualified_unconfirmed,"Dixie, Gilchrist (plus Alachua, Lafayette, Levy)",draft,https://namigainesville.org/resources/resource-list/
+svc-research-a3880b58026661e217ad8f0d,12041,qualified_unconfirmed,"Dixie, Gilchrist (plus Alachua, Lafayette, Levy)",draft,https://namigainesville.org/resources/resource-list/
+svc-research-a3880b58026661e217ad8f0d,12001,regional_named_claim,"Dixie, Gilchrist (plus Alachua, Lafayette, Levy)",draft,https://namigainesville.org/resources/resource-list/
+svc-research-a3880b58026661e217ad8f0d,12067,regional_named_claim,"Dixie, Gilchrist (plus Alachua, Lafayette, Levy)",draft,https://namigainesville.org/resources/resource-list/
+svc-research-a3880b58026661e217ad8f0d,12075,regional_named_claim,"Dixie, Gilchrist (plus Alachua, Lafayette, Levy)",draft,https://namigainesville.org/resources/resource-list/
+svc-research-a4b8c63f9635fcab7ddb18c1,12029,qualified_unconfirmed,"Dixie, Gilchrist (plus Lafayette and Union)",draft,https://srecinc.org/programs/transportation/
+svc-research-a4b8c63f9635fcab7ddb18c1,12041,qualified_unconfirmed,"Dixie, Gilchrist (plus Lafayette and Union)",draft,https://srecinc.org/programs/transportation/
+svc-research-a4b8c63f9635fcab7ddb18c1,12067,regional_named_claim,"Dixie, Gilchrist (plus Lafayette and Union)",draft,https://srecinc.org/programs/transportation/
+svc-research-a4b8c63f9635fcab7ddb18c1,12125,regional_named_claim,"Dixie, Gilchrist (plus Lafayette and Union)",draft,https://srecinc.org/programs/transportation/
+svc-research-a448765fe069d3d1cbd7ef5c,12029,qualified_unconfirmed,"Dixie, Gilchrist (plus Citrus, Levy, Sumter)",draft,https://www.elc-naturecoast.org
+svc-research-a448765fe069d3d1cbd7ef5c,12041,qualified_unconfirmed,"Dixie, Gilchrist (plus Citrus, Levy, Sumter)",draft,https://www.elc-naturecoast.org
+svc-research-a448765fe069d3d1cbd7ef5c,12017,regional_named_claim,"Dixie, Gilchrist (plus Citrus, Levy, Sumter)",draft,https://www.elc-naturecoast.org
+svc-research-a448765fe069d3d1cbd7ef5c,12075,regional_named_claim,"Dixie, Gilchrist (plus Citrus, Levy, Sumter)",draft,https://www.elc-naturecoast.org
+svc-research-a448765fe069d3d1cbd7ef5c,12119,regional_named_claim,"Dixie, Gilchrist (plus Citrus, Levy, Sumter)",draft,https://www.elc-naturecoast.org
+svc-research-a9a22846028357828ec79766,12029,named_county_claim,"Dixie, Gilchrist",draft,https://srecinc.org/service-areas/dixie-county/
+svc-research-a9a22846028357828ec79766,12041,named_county_claim,"Dixie, Gilchrist",draft,https://srecinc.org/service-areas/dixie-county/
+svc-research-ac076de4d4f7bc2b7f62eda7,12123,named_county_claim,Taylor,draft,https://www.taylorcountygov.com/residents/information_for_residents/there_are_many_community_organizations_dedicated_to_serving_the_residents_of_taylor_county_and_the_surrounding_communities.php
+svc-research-a87e6ce620336915cc5a395e,12073,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 4 other Big Bend counties)",draft,https://elcbigbend.org
+svc-research-a87e6ce620336915cc5a395e,12129,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 4 other Big Bend counties)",draft,https://elcbigbend.org
+svc-research-a87e6ce620336915cc5a395e,12065,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 4 other Big Bend counties)",draft,https://elcbigbend.org
+svc-research-a76c6a1e3502eb7251f432fa,12013,qualified_unconfirmed,"Calhoun (plus Holmes, Jackson, Liberty, Washington)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-a76c6a1e3502eb7251f432fa,12059,regional_named_claim,"Calhoun (plus Holmes, Jackson, Liberty, Washington)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-a76c6a1e3502eb7251f432fa,12063,regional_named_claim,"Calhoun (plus Holmes, Jackson, Liberty, Washington)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-a76c6a1e3502eb7251f432fa,12077,regional_named_claim,"Calhoun (plus Holmes, Jackson, Liberty, Washington)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-a76c6a1e3502eb7251f432fa,12133,regional_named_claim,"Calhoun (plus Holmes, Jackson, Liberty, Washington)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-ac7566db89e6cbaa55d70a78,12113,qualified_unconfirmed,"Santa Rosa (plus Holmes, Okaloosa, Walton, Washington)",draft,https://www.findhelp.org/tri-county-community-council--chipley-fl-transportation-assistance/5176767850741760
+svc-research-ac7566db89e6cbaa55d70a78,12059,regional_named_claim,"Santa Rosa (plus Holmes, Okaloosa, Walton, Washington)",draft,https://www.findhelp.org/tri-county-community-council--chipley-fl-transportation-assistance/5176767850741760
+svc-research-ac7566db89e6cbaa55d70a78,12091,regional_named_claim,"Santa Rosa (plus Holmes, Okaloosa, Walton, Washington)",draft,https://www.findhelp.org/tri-county-community-council--chipley-fl-transportation-assistance/5176767850741760
+svc-research-ac7566db89e6cbaa55d70a78,12131,regional_named_claim,"Santa Rosa (plus Holmes, Okaloosa, Walton, Washington)",draft,https://www.findhelp.org/tri-county-community-council--chipley-fl-transportation-assistance/5176767850741760
+svc-research-ac7566db89e6cbaa55d70a78,12133,regional_named_claim,"Santa Rosa (plus Holmes, Okaloosa, Walton, Washington)",draft,https://www.findhelp.org/tri-county-community-council--chipley-fl-transportation-assistance/5176767850741760
+svc-research-adc5f6049d85977e2a25b5c8,12033,named_county_claim,"Escambia, Santa Rosa",draft,https://www.coawfla.org/contact-council-on-aging/
+svc-research-adc5f6049d85977e2a25b5c8,12113,named_county_claim,"Escambia, Santa Rosa",draft,https://www.coawfla.org/contact-council-on-aging/
+svc-research-aa381b2c712d3104f2ad8cbd,12055,qualified_unconfirmed,"Highlands, Hardee, DeSoto (plus Okeechobee)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-aa381b2c712d3104f2ad8cbd,12049,qualified_unconfirmed,"Highlands, Hardee, DeSoto (plus Okeechobee)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-aa381b2c712d3104f2ad8cbd,12027,qualified_unconfirmed,"Highlands, Hardee, DeSoto (plus Okeechobee)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-aa381b2c712d3104f2ad8cbd,12093,regional_named_claim,"Highlands, Hardee, DeSoto (plus Okeechobee)",draft,https://careersourceflorida.com/wp-content/uploads/2018/12/2018-CareerSource-Florida-General-Brochure.pdf
+svc-research-a780ca43a3add38580e09bfa,12055,named_county_claim,"Highlands, Hardee",draft,https://www.nuhopeeldercare.org
+svc-research-a780ca43a3add38580e09bfa,12049,named_county_claim,"Highlands, Hardee",draft,https://www.nuhopeeldercare.org
+svc-research-a7b4e45519782a0044b2cc21,12086,named_county_claim,Miami-Dade,draft,https://www.miamidade.gov/global/socialservices/home.page
+svc-research-ac80fcfa5fcf1a6aa838e425,12095,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Brevard)",draft,https://www.seniorresourcealliance.org
+svc-research-ac80fcfa5fcf1a6aa838e425,12117,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Brevard)",draft,https://www.seniorresourcealliance.org
+svc-research-ac80fcfa5fcf1a6aa838e425,12097,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Brevard)",draft,https://www.seniorresourcealliance.org
+svc-research-ac80fcfa5fcf1a6aa838e425,12009,regional_named_claim,"Orange, Seminole, Osceola (plus Brevard)",draft,https://www.seniorresourcealliance.org
+svc-research-a2ddd5c75715222e95dd5cd4,12095,qualified_unconfirmed,"Orange, Seminole, Osceola (Federal/Statewide)",draft,https://www.lifelinesupport.org
+svc-research-a2ddd5c75715222e95dd5cd4,12117,qualified_unconfirmed,"Orange, Seminole, Osceola (Federal/Statewide)",draft,https://www.lifelinesupport.org
+svc-research-a2ddd5c75715222e95dd5cd4,12097,qualified_unconfirmed,"Orange, Seminole, Osceola (Federal/Statewide)",draft,https://www.lifelinesupport.org

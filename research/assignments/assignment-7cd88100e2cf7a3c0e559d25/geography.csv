@@ -1,0 +1,163 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-c5af061822fede32df2d1151,12105,named_county_claim,Polk,draft,https://lakelandmom.com/community-resources-assistance-programs/
+svc-research-c0f71f39ee76557e11795450,12069,named_county_claim,"Lake, Sumter",draft,https://www.havenlakesumter.org/contact
+svc-research-c0f71f39ee76557e11795450,12119,named_county_claim,"Lake, Sumter",draft,https://www.havenlakesumter.org/contact
+svc-research-c6b0b5ca9dce03c0676e501d,12035,named_county_claim,Flagler,draft,https://www.flaglercounty.gov/County-Services/For-Families-and-Individuals-Emergency-Assistance/Human-Services
+svc-research-c5f4150ea3252d5ee4f087a3,12009,named_county_claim,Brevard,draft,https://brevardcountylegalaid.org/
+svc-research-c48587569f5cd437eb11e90e,12009,named_county_claim,Brevard,draft,https://feedhopenow.org/find-help/community-resources-brevard/
+svc-research-c35d50c7a068d7fecb56b14d,12103,named_county_claim,Pinellas,draft,https://pinellas.gov/mobile-medical-unit-and-bayside-health-clinic/
+svc-research-c75149de05f86ee0c00b70d6,12001,named_county_claim,Alachua,draft,https://namigainesville.org/resources/resource-list/
+svc-research-c4ae39bbd370c0f9ffc9628b,12075,named_county_claim,Levy,draft,https://www.fdot.gov/ctd/community-transportation-coordinators
+svc-research-c322c4c04ea19bacd2653827,12001,qualified_unconfirmed,"Alachua, Levy (plus 15 other North Florida counties)",draft,https://alachuacounty.us/news/Article/pages/Legal-assistance-for-eviction-and-landlordtenant-issues.aspx
+svc-research-c322c4c04ea19bacd2653827,12075,qualified_unconfirmed,"Alachua, Levy (plus 15 other North Florida counties)",draft,https://alachuacounty.us/news/Article/pages/Legal-assistance-for-eviction-and-landlordtenant-issues.aspx
+svc-research-bfa26ada9265e3ae28a4fcd7,12031,named_county_claim,Duval,draft,https://www.nsmn.com/down-payment-assistance-jacksonville/
+svc-research-c05b2b3c7c32b74887d4dad6,12019,named_county_claim,Clay,draft,https://www.nsmn.com/down-payment-assistance-jacksonville/
+svc-research-c4f27100e8d556ec8eb34ff2,12023,qualified_unconfirmed,"Columbia (plus Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-c4f27100e8d556ec8eb34ff2,12029,regional_named_claim,"Columbia (plus Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-c4f27100e8d556ec8eb34ff2,12041,regional_named_claim,"Columbia (plus Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-c4f27100e8d556ec8eb34ff2,12047,regional_named_claim,"Columbia (plus Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-c4f27100e8d556ec8eb34ff2,12067,regional_named_claim,"Columbia (plus Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-c4f27100e8d556ec8eb34ff2,12075,regional_named_claim,"Columbia (plus Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-c4f27100e8d556ec8eb34ff2,12121,regional_named_claim,"Columbia (plus Dixie, Gilchrist, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-c3c17daf328990fc1c2eec6c,12073,named_county_claim,Leon,draft,https://cms.leoncountyfl.gov/Home/Departments/Office-of-Human-Services-and-Community-Partnerships/Housing-Services
+svc-research-bf26412e89c5438670c17573,12071,named_county_claim,Lee,draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-c10e7de557bc7b891635690e,12086,named_county_claim,Miami-Dade,draft,https://jacksonhealth.org/patient-tools/financial-assistance/
+svc-research-c65f79e650f349e1af286c5c,12087,named_county_claim,Monroe,draft,https://www.monroecounty-fl.gov/146/Community-Support-Services
+svc-research-c1c5ff3229f7533f71258ffc,12061,named_county_claim,Indian River,draft,https://tcchinc.org/locations/
+svc-research-c02a4cd41a134af0de34dccf,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c02a4cd41a134af0de34dccf,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahousing.org/live-local-act/hometown-heroes-program
+svc-research-c49ad0355046c1324e9879fe,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c49ad0355046c1324e9879fe,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridakidcare.org/docs/cost/2026-Income-Guidelines.pdf?_t=1774982077
+svc-research-c781b2cc48fa57c264defbe3,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.jfsorlando.org
+svc-research-c781b2cc48fa57c264defbe3,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.jfsorlando.org
+svc-research-c781b2cc48fa57c264defbe3,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.jfsorlando.org

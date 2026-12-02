@@ -118,3 +118,9 @@ Run `python scripts/phase8e-geography-test.py` and `node scripts/validate-explor
 
 ## Phase 8E.1
 Run `python scripts/phase8e1-national-test.py` in addition to Phase 8E and inherited tests. All 50 new asset hashes, parent state IDs, 3,144 total US/DC GEOIDs, qualified Cook association, adjacency references and nested-path HTTP asset checks must pass. Preserve all original data hashes. Inspect actual map UI on permitted desktop/mobile browser, including Alaska/Hawaii distant islands, independent cities, Connecticut planning regions, pointer/keyboard, list fallback, history, no-JS and light/dark/Calm. Static contact sheet and simulated DOM are not browser acceptance. No production while open safety and browser gates remain.
+
+## Phase 8F.1 research-only gate
+Run `python scripts/phase8f-test.py` and external-workspace `python scripts/phase8f-audit.py --workspace PATH --archive PATH`. Check preserved hashes, stable IDs, candidate-only coverage, assignments, response evidence, conflicts, separate adjudication and blocked publication. Run inherited regressions; retain all failures and browser limitations. No publication based on model agreement or unverified candidate records. No deployment authorized.
+
+## Phase 8F.2
+Integrated research workspace and explicit development/production artifacts; see `PHASE8F2_OPERATIONS.md` and `PHASE8F2_TEST_RESULTS.md`. Existing safety and protected data unchanged; no deployment authorized.

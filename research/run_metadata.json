@@ -1,0 +1,13 @@
+{
+  "assignment_size": 25,
+  "catalog_sha256": "86ba1a2668057fb579d7421cc5cc1bc778e1ead6edbb424c4b69eb3f0e8bc444",
+  "ingested_on": "2026-12-02",
+  "network_access": false,
+  "providers": [
+    "Gemini"
+  ],
+  "python": "3.13.5",
+  "source_dates_independent": false,
+  "state": "FL",
+  "tool_sha256": "029960a4330abc6a75102a31a76b0c5822abb9b2e70a2cccc2fe4b8ba2cea25d"
+}

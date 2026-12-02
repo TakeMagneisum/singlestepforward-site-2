@@ -68,3 +68,6 @@ Research and publication are separate. Stage regional services and independently
 
 ## Phase 8E geographic expansion
 Separate geographic catalog/shape availability from reviewed guide and provider eligibility. Generate county equivalents from authoritative Census data and load only state-specific geometry; preserve state, county and existing guide routes. Stage all new data offline and retain source provenance. No new polygon activation in the current candidate because the national archive was unavailable. See `PHASE8E_COUNTY_MAPS.md` for the acquisition and acceptance workflow.
+
+## Phase 8F.2
+Integrated research workspace and explicit development/production artifacts; see `PHASE8F2_OPERATIONS.md` and `PHASE8F2_TEST_RESULTS.md`. Existing safety and protected data unchanged; no deployment authorized.

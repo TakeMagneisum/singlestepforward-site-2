@@ -1,0 +1,38 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-14aa9be1eb7e85d4c815392b,12069,qualified_unconfirmed,"Lake, Sumter (plus Citrus and Hernando)",draft,https://midfloridahomeless.org/public-sites-for-housing-assessments/
+svc-research-14aa9be1eb7e85d4c815392b,12119,qualified_unconfirmed,"Lake, Sumter (plus Citrus and Hernando)",draft,https://midfloridahomeless.org/public-sites-for-housing-assessments/
+svc-research-14aa9be1eb7e85d4c815392b,12017,regional_named_claim,"Lake, Sumter (plus Citrus and Hernando)",draft,https://midfloridahomeless.org/public-sites-for-housing-assessments/
+svc-research-14aa9be1eb7e85d4c815392b,12053,regional_named_claim,"Lake, Sumter (plus Citrus and Hernando)",draft,https://midfloridahomeless.org/public-sites-for-housing-assessments/
+svc-research-16d548322f399a44dba4e8f8,12069,qualified_unconfirmed,Lake (plus Orange and Seminole),draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-16d548322f399a44dba4e8f8,12095,regional_named_claim,Lake (plus Orange and Seminole),draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-16d548322f399a44dba4e8f8,12117,regional_named_claim,Lake (plus Orange and Seminole),draft,https://feedhopenow.org/find-help/community-resources-lake/
+svc-research-17c4b280ba7da691da19999d,12105,partial_county_claim,Polk (Mulberry area focus),draft,https://lakelandmom.com/community-resources-assistance-programs/
+svc-research-16cefaa9c9429b2c35273edd,12057,named_county_claim,Hillsborough,draft,https://hcfl.gov/residents/health-care-plan/apply-for-the-health-care-plan
+svc-research-1596e4ea5aabc098e34103d3,12083,named_county_claim,Marion,draft,https://mchdt.org/all-resources/page/8/
+svc-research-12a3cac6f4b1e7e00654767e,12083,named_county_claim,Marion,draft,https://mchdt.org/all-resources/page/8/
+svc-research-16eda781040dbafd0960bc81,12031,named_county_claim,Duval,draft,https://nonprofits.jacksonville.gov/nonprofit-toolbox/city-departments
+svc-research-15213c24bc1002c056a20858,12023,qualified_unconfirmed,"Columbia, Union (plus Hamilton, Lafayette, Suwannee)",draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-15213c24bc1002c056a20858,12125,qualified_unconfirmed,"Columbia, Union (plus Hamilton, Lafayette, Suwannee)",draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-15213c24bc1002c056a20858,12047,regional_named_claim,"Columbia, Union (plus Hamilton, Lafayette, Suwannee)",draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-15213c24bc1002c056a20858,12067,regional_named_claim,"Columbia, Union (plus Hamilton, Lafayette, Suwannee)",draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-15213c24bc1002c056a20858,12121,regional_named_claim,"Columbia, Union (plus Hamilton, Lafayette, Suwannee)",draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-118e6924e8b909d41188c714,12073,qualified_unconfirmed,Leon (serves neighboring Big Bend counties),draft,https://bondchc.com
+svc-research-104d822747404a18e89e2f48,12073,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 5 other Big Bend counties)",draft,https://refugehouse.com
+svc-research-104d822747404a18e89e2f48,12129,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 5 other Big Bend counties)",draft,https://refugehouse.com
+svc-research-104d822747404a18e89e2f48,12065,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 5 other Big Bend counties)",draft,https://refugehouse.com
+svc-research-1294c518c8b0946bf5e71d48,12045,named_county_claim,"Gulf, Franklin",draft,https://gulffranklin.com/food/
+svc-research-1294c518c8b0946bf5e71d48,12037,named_county_claim,"Gulf, Franklin",draft,https://gulffranklin.com/food/
+svc-research-0fa814e505a696176b26d66a,12059,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus Escambia and Santa Rosa)",draft,https://waltonchc.org/community-resources/
+svc-research-0fa814e505a696176b26d66a,12131,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus Escambia and Santa Rosa)",draft,https://waltonchc.org/community-resources/
+svc-research-0fa814e505a696176b26d66a,12091,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus Escambia and Santa Rosa)",draft,https://waltonchc.org/community-resources/
+svc-research-0fa814e505a696176b26d66a,12033,regional_named_claim,"Holmes, Walton, Okaloosa (plus Escambia and Santa Rosa)",draft,https://waltonchc.org/community-resources/
+svc-research-0fa814e505a696176b26d66a,12113,regional_named_claim,"Holmes, Walton, Okaloosa (plus Escambia and Santa Rosa)",draft,https://waltonchc.org/community-resources/
+svc-research-11e5351b0ccff778149daba0,12033,named_county_claim,Escambia,draft,https://www.areahousing.org/
+svc-research-16822f394894e12f2af28165,12081,named_county_claim,Manatee,draft,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/resident-resources
+svc-research-13b2cf85d37442aed2ba6a99,12115,named_county_claim,"Sarasota, Manatee",draft,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/resident-resources
+svc-research-13b2cf85d37442aed2ba6a99,12081,named_county_claim,"Sarasota, Manatee",draft,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/resident-resources
+svc-research-17523031802d078b6351b35c,12071,partial_county_claim,Lee (Lehigh Acres / East Lee focus),draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-179b12bdc843520399cd0322,12086,named_county_claim,Miami-Dade,draft,https://www.floridalawhelp.org/dade-county-legal-aid-society
+svc-research-0f9472180d74817a3ab59b4f,12117,named_county_claim,Seminole,draft,https://www.seminolecountyfl.gov/departments-services/community-services/
+svc-research-0fc51490fb183be3aecb61c2,12097,qualified_unconfirmed,Osceola (primary),draft,https://www.osceolahealthcare.org
+svc-research-141fe12883f56b8e623832ae,12095,named_county_claim,Orange,draft,https://www.pcanorangecounty.com/partners/grace-medical-home/

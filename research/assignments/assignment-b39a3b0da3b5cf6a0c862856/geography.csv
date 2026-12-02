@@ -1,0 +1,233 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-cd369428a50b778162294217,12069,named_county_claim,"Lake, Sumter",draft,https://www.uwls.org/help-in-lake-county-florida/
+svc-research-cd369428a50b778162294217,12119,named_county_claim,"Lake, Sumter",draft,https://www.uwls.org/help-in-lake-county-florida/
+svc-research-cb291280b8d49a54009b7294,12105,qualified_unconfirmed,Polk (plus Hardee and Highlands),draft,https://cfhc.org/find-a-location/
+svc-research-cb291280b8d49a54009b7294,12049,regional_named_claim,Polk (plus Hardee and Highlands),draft,https://cfhc.org/find-a-location/
+svc-research-cb291280b8d49a54009b7294,12055,regional_named_claim,Polk (plus Hardee and Highlands),draft,https://cfhc.org/find-a-location/
+svc-research-ca55072ab2b8899cc2a3d353,12009,named_county_claim,"Brevard, Volusia",draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-ca55072ab2b8899cc2a3d353,12127,named_county_claim,"Brevard, Volusia",draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-cce5a340e62353bc8c1cbd20,12101,named_county_claim,Pasco,draft,https://www.pascocountyfl.gov/services/human_services/index.php
+svc-research-c8e68d97ae123279715f6fc1,12103,partial_county_claim,Pinellas (North Pinellas / Tarpon Springs focus),draft,https://www.pinellashomeless.org/resourceguide
+svc-research-c9869065515f234747e658a0,12057,named_county_claim,Hillsborough,draft,https://hcfl.gov/residents/human-services/help-me-hillsborough
+svc-research-cca53935fa492a2ae4924692,12031,qualified_unconfirmed,"Duval, Clay, Nassau (plus St. Johns)",draft,https://www.myfloridalegal.com/vicitm-services-providers/jacksonville-area-legal-aid-inc
+svc-research-cca53935fa492a2ae4924692,12019,qualified_unconfirmed,"Duval, Clay, Nassau (plus St. Johns)",draft,https://www.myfloridalegal.com/vicitm-services-providers/jacksonville-area-legal-aid-inc
+svc-research-cca53935fa492a2ae4924692,12089,qualified_unconfirmed,"Duval, Clay, Nassau (plus St. Johns)",draft,https://www.myfloridalegal.com/vicitm-services-providers/jacksonville-area-legal-aid-inc
+svc-research-cca53935fa492a2ae4924692,12109,regional_named_claim,"Duval, Clay, Nassau (plus St. Johns)",draft,https://www.myfloridalegal.com/vicitm-services-providers/jacksonville-area-legal-aid-inc
+svc-research-c84d8bb15ebf2d082dcb9637,12007,qualified_unconfirmed,Bradford (Keystone Heights / Clay border area),draft,https://www.pfsf.org/wp-content/uploads/Baker_Bradford_and_Union_Counties_Resource_Flyer_1.pdf
+svc-research-cf21fb27abf3087b9e378def,12047,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus 14 other North Florida counties)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-cf21fb27abf3087b9e378def,12121,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus 14 other North Florida counties)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-cf21fb27abf3087b9e378def,12067,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus 14 other North Florida counties)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-cec50a0855b116d587e09721,12039,named_county_claim,Gadsden,draft,https://www.gadsdencountyfl.gov/departments/growth-management/ship-program
+svc-research-c898486c828426e2176dbe65,12115,named_county_claim,Sarasota,draft,https://southernusa.salvationarmy.org/sarasota/food-pantry--emergency-financial-assistance/
+svc-research-c79a0e09fe69d5293ed4cb8d,12043,qualified_unconfirmed,"Glades (plus Hendry, Martin, Okeechobee, Palm Beach, St. Lucie)",draft,https://www.lorhn.org/file_download/a2ef8688-a906-45f6-924c-830a65db9e3c
+svc-research-c79a0e09fe69d5293ed4cb8d,12051,regional_named_claim,"Glades (plus Hendry, Martin, Okeechobee, Palm Beach, St. Lucie)",draft,https://www.lorhn.org/file_download/a2ef8688-a906-45f6-924c-830a65db9e3c
+svc-research-c79a0e09fe69d5293ed4cb8d,12085,regional_named_claim,"Glades (plus Hendry, Martin, Okeechobee, Palm Beach, St. Lucie)",draft,https://www.lorhn.org/file_download/a2ef8688-a906-45f6-924c-830a65db9e3c
+svc-research-c79a0e09fe69d5293ed4cb8d,12093,regional_named_claim,"Glades (plus Hendry, Martin, Okeechobee, Palm Beach, St. Lucie)",draft,https://www.lorhn.org/file_download/a2ef8688-a906-45f6-924c-830a65db9e3c
+svc-research-c79a0e09fe69d5293ed4cb8d,12099,regional_named_claim,"Glades (plus Hendry, Martin, Okeechobee, Palm Beach, St. Lucie)",draft,https://www.lorhn.org/file_download/a2ef8688-a906-45f6-924c-830a65db9e3c
+svc-research-c79a0e09fe69d5293ed4cb8d,12111,regional_named_claim,"Glades (plus Hendry, Martin, Okeechobee, Palm Beach, St. Lucie)",draft,https://www.lorhn.org/file_download/a2ef8688-a906-45f6-924c-830a65db9e3c
+svc-research-cb2e3d6e7a8ef5cda2a9fec1,12049,named_county_claim,Hardee,draft,https://pd10.org/hardee-community-resources-2/
+svc-research-cec1b19d2e21b8e39475ba56,12011,municipality_specific_claim,Broward (Hallandale Beach municipal focus),draft,https://www.tppfl.gov/DocumentCenter/View/177/Broward-County-Assistance-Programs-PDF
+svc-research-c9fa40bd1e077085ee289789,12061,named_county_claim,Indian River,draft,https://www.wecareofirc.org/
+svc-research-cedb351c755b5b3acca83256,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-cedb351c755b5b3acca83256,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Baker-County-Resource-Guide-052424.pdf
+svc-research-ce0891d2fcc3b8e47f87067b,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-ce0891d2fcc3b8e47f87067b,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridalawhelp.org/find-provider
+svc-research-c86895c5efd9c694efec80ad,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-c86895c5efd9c694efec80ad,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.myfloridalegal.com/vicitm-services-providers/florida-council-against-sexual-violence
+svc-research-cece99ce400bbf900f15bb97,12095,named_county_claim,Orange,draft,https://www.legalaidocba.org
+svc-research-c8940f6233889d804c46e1f2,12097,named_county_claim,Osceola,draft,https://www.helpnowshelter.org/shelter

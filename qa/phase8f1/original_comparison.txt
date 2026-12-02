@@ -1,0 +1,1 @@
+PASS 1281 original non-Git files present; 1277 byte-identical; only documentation changed: ['docs/ACCEPTANCE_TESTS.md', 'docs/ARCHITECTURE.md', 'docs/CHANGELOG.md', 'AGENTS.md']; 954 Git metadata files omitted from delivery. No original runtime/data changes.

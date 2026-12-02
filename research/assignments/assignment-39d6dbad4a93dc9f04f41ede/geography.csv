@@ -1,0 +1,25 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-33686ebb6b9c7e54f33d25b8,12069,named_county_claim,Lake,draft,https://section8waitlist.org/states/florida/tavares/lake-county-housing-agency
+svc-research-2e66dd5b128b99a68c444cab,12105,qualified_unconfirmed,Polk (plus 12 other South/Central Florida counties),draft,https://www.frls.org/
+svc-research-2c747ea8967157498b558e2d,12069,qualified_unconfirmed,"Lake, Sumter (plus 10 other Central Florida counties)",draft,https://www.sumtercountyfl.gov/DocumentCenter/View/29729/Fair-Housing
+svc-research-2c747ea8967157498b558e2d,12119,qualified_unconfirmed,"Lake, Sumter (plus 10 other Central Florida counties)",draft,https://www.sumtercountyfl.gov/DocumentCenter/View/29729/Fair-Housing
+svc-research-2e2885bc40d46c2302d7fe1b,12119,named_county_claim,Sumter,draft,https://www.sumtercountyfl.gov/87/Housing
+svc-research-2f3a43ded70059b767dfba8e,12127,partial_county_claim,Volusia (East Volusia focus),draft,https://volusia.floridahealth.gov/programs-services/community-health/county-resources/food-pantries-meals-east-side/
+svc-research-2ec64a4ac81a433ddf4caf63,12127,named_county_claim,"Volusia, Flagler",draft,https://volusia.floridahealth.gov/programs-services/community-health/county-resources/food-pantries-meals-east-side/
+svc-research-2ec64a4ac81a433ddf4caf63,12035,named_county_claim,"Volusia, Flagler",draft,https://volusia.floridahealth.gov/programs-services/community-health/county-resources/food-pantries-meals-east-side/
+svc-research-2b9f4013e991be59d043c1a0,12103,named_county_claim,Pinellas,draft,https://pinellas.gov/re-entry-financial-assistance-resources/
+svc-research-30e706f5c5c386f17d6e48d0,12083,partial_county_claim,Marion (South Marion focus),draft,https://www.chsandhsncfcoalitions.org/wp-content/uploads/2021/08/Marion-County-Resource-Guide.pdf
+svc-research-348c50b05be2045648533242,12031,named_county_claim,Duval,draft,https://www.changinghomelessness.org/wp-content/uploads/2022/04/Meal-Lines-Downtown-Jax.pdf
+svc-research-2a60f2b1cecfc870209903ef,12107,named_county_claim,Putnam,draft,https://www.unitedway-sjc.org/resources
+svc-research-290fb42dd96103102f43d47a,12109,named_county_claim,St. Johns,draft,https://www.sjcfl.us/departments/social-services/
+svc-research-2ba139943daa47b32b67da85,12013,named_county_claim,Calhoun,draft,https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program/local-government-information
+svc-research-2fd5f62ac871432f4d8a3a53,12091,qualified_unconfirmed,Okaloosa (plus Big Bend/Panhandle counties),draft,https://www.northfloridamedicalcenters.org/dental-centers/
+svc-research-2b509cf30afb19a8402c72c4,12033,qualified_unconfirmed,Escambia (plus Santa Rosa parish conferences),draft,https://chwwinc.com/financial-assistance
+svc-research-2f1d345162734074e45bac2d,12115,named_county_claim,Sarasota,draft,https://www.scgov.net/government/health-and-human-services/state-mandated-human-services-programs
+svc-research-296862376f49ed7ac63adbd5,12071,partial_county_claim,Lee (Cape Coral focus),draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-33fd8ce009b009559b64e28f,12055,qualified_unconfirmed,"Highlands, Hardee (plus Polk)",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-33fd8ce009b009559b64e28f,12049,qualified_unconfirmed,"Highlands, Hardee (plus Polk)",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-33fd8ce009b009559b64e28f,12105,regional_named_claim,"Highlands, Hardee (plus Polk)",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-35eafafcd42cd82c1bf430b5,12111,named_county_claim,St. Lucie,draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-2c63bb98511499ae367da4a1,12093,named_county_claim,Okeechobee,draft,https://www.okeechobeecountyfl.gov/departments/affordable-housing/ship-housing
+svc-research-2a41fed4f3e843e335d86e8d,12061,named_county_claim,Indian River,draft,https://unitedwayirc.org/mission-united/

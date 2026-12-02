@@ -1,0 +1,109 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-0894b91dcab6777ea2a3bcf3,12069,qualified_unconfirmed,"Lake, Polk, Sumter (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-0894b91dcab6777ea2a3bcf3,12105,qualified_unconfirmed,"Lake, Polk, Sumter (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-0894b91dcab6777ea2a3bcf3,12119,qualified_unconfirmed,"Lake, Polk, Sumter (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-01e172f40e9a1cf06ef603d5,12069,named_county_claim,Lake,draft,https://webster.house.gov/vaservices
+svc-research-03b802646d790b3af0cb277f,12009,qualified_unconfirmed,"Brevard, Volusia, Flagler (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-03b802646d790b3af0cb277f,12127,qualified_unconfirmed,"Brevard, Volusia, Flagler (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-03b802646d790b3af0cb277f,12035,qualified_unconfirmed,"Brevard, Volusia, Flagler (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-00fb24f7f7e841f04ca8b0b9,12057,qualified_unconfirmed,"Hillsborough, Pinellas, Pasco (Statewide)",draft,https://pinellas.gov/re-entry-financial-assistance-resources/
+svc-research-00fb24f7f7e841f04ca8b0b9,12103,qualified_unconfirmed,"Hillsborough, Pinellas, Pasco (Statewide)",draft,https://pinellas.gov/re-entry-financial-assistance-resources/
+svc-research-00fb24f7f7e841f04ca8b0b9,12101,qualified_unconfirmed,"Hillsborough, Pinellas, Pasco (Statewide)",draft,https://pinellas.gov/re-entry-financial-assistance-resources/
+svc-research-05d9ab1f459dd639c8a0c07f,12053,qualified_unconfirmed,Hernando (plus Circuit 5 counties),draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-092c364e5a5c8dde2d34e545,12053,named_county_claim,Hernando,draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-03a138a4084b93f04d4f1579,12083,named_county_claim,Marion,draft,https://mchdt.org/all-resources/page/8/
+svc-research-0082527b284c8ae7a8d2bf7c,12019,qualified_unconfirmed,Clay (Magenta Line also connects to Gainesville),draft,https://www.claycountygov.com/community/community-services/transportation
+svc-research-00bf8d5c4dda1c1bc2331a6a,12125,named_county_claim,Union,draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-06ce65c8d8c5fa7b1a03655a,12007,qualified_unconfirmed,Bradford (plus Alachua),draft,https://www.pfsf.org/wp-content/uploads/Baker_Bradford_and_Union_Counties_Resource_Flyer_1.pdf
+svc-research-06ce65c8d8c5fa7b1a03655a,12001,regional_named_claim,Bradford (plus Alachua),draft,https://www.pfsf.org/wp-content/uploads/Baker_Bradford_and_Union_Counties_Resource_Flyer_1.pdf
+svc-research-02f073f8a7c482ec2e0d43e1,12029,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (plus other SREC counties)",draft,https://srecinc.org/service-areas/taylor-county/
+svc-research-02f073f8a7c482ec2e0d43e1,12041,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (plus other SREC counties)",draft,https://srecinc.org/service-areas/taylor-county/
+svc-research-02f073f8a7c482ec2e0d43e1,12123,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (plus other SREC counties)",draft,https://srecinc.org/service-areas/taylor-county/
+svc-research-047e7ba4bb64fab071c1f7fa,12079,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus 13 other Big Bend counties)",draft,https://fightinghunger.org/get-help/
+svc-research-047e7ba4bb64fab071c1f7fa,12039,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus 13 other Big Bend counties)",draft,https://fightinghunger.org/get-help/
+svc-research-047e7ba4bb64fab071c1f7fa,12077,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus 13 other Big Bend counties)",draft,https://fightinghunger.org/get-help/
+svc-research-03dcaec8e0565e3dc47dbfd2,12079,qualified_unconfirmed,"Madison, Gadsden (plus Jefferson and Taylor)",draft,https://discoverseniorbenefits.com/benefits/florida/gadsden
+svc-research-03dcaec8e0565e3dc47dbfd2,12039,qualified_unconfirmed,"Madison, Gadsden (plus Jefferson and Taylor)",draft,https://discoverseniorbenefits.com/benefits/florida/gadsden
+svc-research-03dcaec8e0565e3dc47dbfd2,12065,regional_named_claim,"Madison, Gadsden (plus Jefferson and Taylor)",draft,https://discoverseniorbenefits.com/benefits/florida/gadsden
+svc-research-03dcaec8e0565e3dc47dbfd2,12123,regional_named_claim,"Madison, Gadsden (plus Jefferson and Taylor)",draft,https://discoverseniorbenefits.com/benefits/florida/gadsden
+svc-research-092804786d73ee4accbbc7ac,12013,qualified_unconfirmed,Calhoun (plus Liberty),draft,https://home.yesonpurpose.com/calhoun/food/
+svc-research-092804786d73ee4accbbc7ac,12077,regional_named_claim,Calhoun (plus Liberty),draft,https://home.yesonpurpose.com/calhoun/food/
+svc-research-0670fa7d48384d9cf8194182,12045,named_county_claim,Gulf,draft,https://ccdf-gulfcounty.org/programs/
+svc-research-08988d23ec22ab533c9714bc,12055,qualified_unconfirmed,"Highlands, Hardee (plus Polk and Tampa Bay region)",draft,https://www.southflorida.edu/community/services-community/highlands-county-resources
+svc-research-08988d23ec22ab533c9714bc,12049,qualified_unconfirmed,"Highlands, Hardee (plus Polk and Tampa Bay region)",draft,https://www.southflorida.edu/community/services-community/highlands-county-resources
+svc-research-08988d23ec22ab533c9714bc,12105,regional_named_claim,"Highlands, Hardee (plus Polk and Tampa Bay region)",draft,https://www.southflorida.edu/community/services-community/highlands-county-resources
+svc-research-00d5a3253d88de45b8114361,12049,named_county_claim,Hardee,draft,https://pd10.org/hardee-community-resources-2/
+svc-research-0881cbacae25734cc45d5637,12086,named_county_claim,Miami-Dade,draft,https://www.miamidade.gov/global/service.page?Mduid_service=ser1504204216164378
+svc-research-027c4bb31698f7a62f88f61a,12087,named_county_claim,Monroe,draft,https://www.wesleyhouse.org/employment/
+svc-research-032bfba3b57d29408974b516,12011,named_county_claim,Broward,draft,https://www.sunrisefl.gov/i-want-to/social-services
+svc-research-01232787a8f73b30c5997028,12099,named_county_claim,Palm Beach,draft,https://www.elcpalmbeach.org/employment/
+svc-research-0353437349cbcdfc978046a7,12061,named_county_claim,"Indian River, Okeechobee",draft,https://211pbtc.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&id=4946228&search_history_id=222242592&name=Electric-Service-Payment-Assistance&code=BV-8900.9300-180%2CBV-8900.9150&category=Electric-Service-Payment-Assistance
+svc-research-0353437349cbcdfc978046a7,12093,named_county_claim,"Indian River, Okeechobee",draft,https://211pbtc.myresourcedirectory.com/index.php?option=com_cpx&task=search.query&id=4946228&search_history_id=222242592&name=Electric-Service-Payment-Assistance&code=BV-8900.9300-180%2CBV-8900.9150&category=Electric-Service-Payment-Assistance
+svc-research-01b078ae69dc49b8db79749e,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-01b078ae69dc49b8db79749e,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://discoverseniorbenefits.com/benefits/florida
+svc-research-078efe84b94017be36221d48,12095,qualified_unconfirmed,Orange (primary; verify Seminole/Osceola),draft,https://www.cornerstoneconnections.org/community-clothing-closet/free-clothes-orlando/

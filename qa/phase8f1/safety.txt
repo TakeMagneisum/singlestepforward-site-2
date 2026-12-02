@@ -1,0 +1,1 @@
+Quick Exit handler: explicit ordinary activation replaces current location; modified clicks retain native behavior. No history-clearing claim; browser test pending.

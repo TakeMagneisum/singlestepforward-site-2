@@ -1,0 +1,72 @@
+{
+  "imported_rows": 1,
+  "files": 1,
+  "candidate_services": 1,
+  "exact_repeat_rows": 0,
+  "duplicate_review_links": 0,
+  "published_matched_candidates": 0,
+  "state_draft_groups": 97,
+  "state_draft_matched_candidates": 0,
+  "named_counties": 1,
+  "counties": 159,
+  "candidate_placements": 1,
+  "claims": 13,
+  "assignments": 1,
+  "issues": 5,
+  "verified_claims": 0,
+  "publication_ready": 0,
+  "legacy_guides": 106,
+  "legacy_placements": 3487,
+  "legacy_groups": 2108,
+  "release_authorized": false
+}
+1 evidence rows; 0 rejected; all publication blocked
+{
+  "imported_rows": 1,
+  "files": 1,
+  "candidate_services": 1,
+  "exact_repeat_rows": 0,
+  "duplicate_review_links": 0,
+  "published_matched_candidates": 0,
+  "state_draft_groups": 97,
+  "state_draft_matched_candidates": 0,
+  "named_counties": 1,
+  "counties": 159,
+  "candidate_placements": 1,
+  "claims": 13,
+  "assignments": 1,
+  "issues": 4,
+  "verified_claims": 0,
+  "publication_ready": 0,
+  "legacy_guides": 106,
+  "legacy_placements": 3487,
+  "legacy_groups": 2108,
+  "release_authorized": false
+}
+{
+  "imported_rows": 1,
+  "files": 1,
+  "candidate_services": 1,
+  "exact_repeat_rows": 0,
+  "duplicate_review_links": 0,
+  "published_matched_candidates": 0,
+  "state_draft_groups": 0,
+  "state_draft_matched_candidates": 0,
+  "named_counties": 0,
+  "counties": 46,
+  "candidate_placements": 1,
+  "claims": 13,
+  "assignments": 1,
+  "issues": 6,
+  "verified_claims": 0,
+  "publication_ready": 0,
+  "legacy_guides": 106,
+  "legacy_placements": 3487,
+  "legacy_groups": 2108,
+  "release_authorized": false
+}
+Imported immutable batch: batches/import-028bc6e352b6617860f8e883
+Already imported: import-028bc6e352b6617860f8e883
+Imported immutable batch: batches/import-6ed06525773efcdcbb0a45de
+Imported immutable batch: batches/import-980a8c4ff9202e74debb13dc
+PASS synthetic GA and SC imports, qualified scope, repeated batch skip, changed-claim new ID, existing evidence byte preservation, cross-batch identity flag, state partitioning. No fixtures written to master.

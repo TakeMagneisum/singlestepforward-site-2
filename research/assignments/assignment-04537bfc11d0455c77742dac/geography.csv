@@ -1,0 +1,34 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-9d6026d3f6d4f24501d0e5db,12069,partial_county_claim,Lake (South Lake focus),draft,https://www.uwls.org/help-in-lake-county-florida/
+svc-research-a14df371b9b624b8e3f08443,12035,named_county_claim,Flagler,draft,https://www.flaglercounty.gov/County-Services/For-Families-and-Individuals-Emergency-Assistance/Human-Services
+svc-research-986f16045d9314409befa932,12057,named_county_claim,Hillsborough,draft,https://hcfl.gov/residents/human-services/help-me-hillsborough
+svc-research-9ff7282a3ec6c0075cf184b9,12103,named_county_claim,Pinellas,draft,https://elcpinellas.org/child-care-careers-job/
+svc-research-9bfa9649e2381cb569333b7d,12109,named_county_claim,St. Johns,draft,https://www.sjcfl.us/departments/social-services/
+svc-research-9ab94de3e9c85927f3ea1b95,12023,qualified_unconfirmed,Columbia (food pantry also serves Hamilton and Union residents with proof of address),draft,https://www.pfsf.org/wp-content/uploads/Columbia_county_resources_flyer_1.pdf
+svc-research-a026044da5ac82b16d626683,12029,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (plus 14 other North Florida counties)",draft,https://www.taylorcountygov.com/residents/information_for_residents/there_are_many_community_organizations_dedicated_to_serving_the_residents_of_taylor_county_and_the_surrounding_communities.php
+svc-research-a026044da5ac82b16d626683,12041,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (plus 14 other North Florida counties)",draft,https://www.taylorcountygov.com/residents/information_for_residents/there_are_many_community_organizations_dedicated_to_serving_the_residents_of_taylor_county_and_the_surrounding_communities.php
+svc-research-a026044da5ac82b16d626683,12123,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (plus 14 other North Florida counties)",draft,https://www.taylorcountygov.com/residents/information_for_residents/there_are_many_community_organizations_dedicated_to_serving_the_residents_of_taylor_county_and_the_surrounding_communities.php
+svc-research-a0cce77b3173389687112c0b,12073,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 13 other North Florida counties)",draft,https://www.lsnf.org/
+svc-research-a0cce77b3173389687112c0b,12129,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 13 other North Florida counties)",draft,https://www.lsnf.org/
+svc-research-a0cce77b3173389687112c0b,12065,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 13 other North Florida counties)",draft,https://www.lsnf.org/
+svc-research-9f9dabde5a5af93a1d5f0678,12091,qualified_unconfirmed,Okaloosa (plus Walton referrals),draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-982d7496d38219732d255b35,12091,named_county_claim,"Okaloosa, Walton",draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-982d7496d38219732d255b35,12131,named_county_claim,"Okaloosa, Walton",draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-a0edcc82236656f18778603d,12033,named_county_claim,Escambia,draft,https://myescambia.com/our-services/neighborhood-human-services/human-assistance/community-resource-centers
+svc-research-9d823fc94698f5ba2bb247a3,12033,named_county_claim,"Escambia, Santa Rosa",draft,https://www.santarosa.fl.gov/823/Rental-Opportunities-and-Assistance
+svc-research-9d823fc94698f5ba2bb247a3,12113,named_county_claim,"Escambia, Santa Rosa",draft,https://www.santarosa.fl.gov/823/Rental-Opportunities-and-Assistance
+svc-research-9993258b5d65ee6dde63539f,12033,qualified_unconfirmed,Escambia (serves Santa Rosa referrals),draft,https://myescambia.com/our-services/neighborhood-human-services/human-assistance/community-resource-centers
+svc-research-9cdc5db6decce7394ee61001,12033,qualified_unconfirmed,"Escambia, Santa Rosa (plus Holmes, Okaloosa, Walton)",draft,https://www.uwwf.org/sites/uwwf/files/2026-04/2026%20211%20Resource%20Guide%20FINAL%20FINAL%20version%20for%20print.pdf
+svc-research-9cdc5db6decce7394ee61001,12113,qualified_unconfirmed,"Escambia, Santa Rosa (plus Holmes, Okaloosa, Walton)",draft,https://www.uwwf.org/sites/uwwf/files/2026-04/2026%20211%20Resource%20Guide%20FINAL%20FINAL%20version%20for%20print.pdf
+svc-research-9cdc5db6decce7394ee61001,12059,regional_named_claim,"Escambia, Santa Rosa (plus Holmes, Okaloosa, Walton)",draft,https://www.uwwf.org/sites/uwwf/files/2026-04/2026%20211%20Resource%20Guide%20FINAL%20FINAL%20version%20for%20print.pdf
+svc-research-9cdc5db6decce7394ee61001,12091,regional_named_claim,"Escambia, Santa Rosa (plus Holmes, Okaloosa, Walton)",draft,https://www.uwwf.org/sites/uwwf/files/2026-04/2026%20211%20Resource%20Guide%20FINAL%20FINAL%20version%20for%20print.pdf
+svc-research-9cdc5db6decce7394ee61001,12131,regional_named_claim,"Escambia, Santa Rosa (plus Holmes, Okaloosa, Walton)",draft,https://www.uwwf.org/sites/uwwf/files/2026-04/2026%20211%20Resource%20Guide%20FINAL%20FINAL%20version%20for%20print.pdf
+svc-research-a0449fa070c96f2a46eb4f53,12071,named_county_claim,Lee,draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-98beffb4ecd25afec76df48f,12027,named_county_claim,DeSoto,draft,https://desotobocc.com/242/Housing-Assistance
+svc-research-981f9cc7b88554e6f91869fd,12043,named_county_claim,"Glades, Highlands, Hardee, DeSoto",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-981f9cc7b88554e6f91869fd,12055,named_county_claim,"Glades, Highlands, Hardee, DeSoto",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-981f9cc7b88554e6f91869fd,12049,named_county_claim,"Glades, Highlands, Hardee, DeSoto",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-981f9cc7b88554e6f91869fd,12027,named_county_claim,"Glades, Highlands, Hardee, DeSoto",draft,https://pd10.org/hardee-community-resources-2/
+svc-research-9a602b33ec5280ab869cebb7,12086,named_county_claim,Miami-Dade,draft,https://jcs.myresourcedirectory.com/index.php?option=com_cpx&task=resource.view&id=266554&search_history_id=206371123&code=PD
+svc-research-9f6c8021c25816f8c0be544c,12111,qualified_unconfirmed,St. Lucie (plus Indian River for Hope for Families Center),draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-981ccffac415dfa38d2908b4,12061,named_county_claim,Indian River,draft,https://septic2030.com/grants/ship-home-repair/

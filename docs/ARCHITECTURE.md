@@ -105,3 +105,9 @@ Static canonical finder alias generator avoids runtime redirects/fetches and dri
 
 ## Phase 8E additive geography
 The state county metadata lives in `assets/county-index.js`; the generalized map engine loads `assets/maps/counties/{STATE}.js` only on the relevant state view. Legacy GA remains separate and immutable. A missing geometry file is not lack of service coverage. Official-source generation and candidate patching are offline operations outside the repo. See `PHASE8E_COUNTY_MAPS.md`.
+
+## Phase 8F.1 — offline distributed research
+External discovery archives, source provenance, normalized candidates, duplicate heuristics, geographic claims, claim-level verification and adjudication are processed outside the website by `scripts/research_ingest.py`. Existing Phase 8D staging schemas and immutable legacy registry are reused. No public routes, runtime dependencies or source data change. See `PHASE8F1_RESEARCH_OPERATIONS.md`.
+
+## Phase 8F.2
+Integrated research workspace and explicit development/production artifacts; see `PHASE8F2_OPERATIONS.md` and `PHASE8F2_TEST_RESULTS.md`. Existing safety and protected data unchanged; no deployment authorized.

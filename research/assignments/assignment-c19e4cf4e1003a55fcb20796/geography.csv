@@ -1,0 +1,35 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-b5a4c53ddb75a22c98542fb5,12069,named_county_claim,Lake,draft,https://www.lakecountyfl.gov/214/Community-Services
+svc-research-ba1e9fcac5a9d98824eb2132,12009,named_county_claim,Brevard,draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-b56cd22fdcc09f4463604894,12009,named_county_claim,Brevard,draft,https://feedhopenow.org/find-help/community-resources-brevard/
+svc-research-b8b223e81ec8483571a3d28f,12101,named_county_claim,Pasco,draft,https://www.pascocountyfl.gov/services/human_services/index.php
+svc-research-b6da45e85486820402af406f,12001,named_county_claim,Alachua,draft,https://namigainesville.org/resources/resource-list/
+svc-research-be9de62e551a8be15e3adc1c,12001,named_county_claim,Alachua,draft,https://www.gracemarketplace.org/how-we-help
+svc-research-b979353746c6b098b3845738,12083,named_county_claim,Marion,draft,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/
+svc-research-b8d7e24835bdbbc672d7955f,12107,partial_county_claim,Putnam (Western Putnam focus),draft,https://www.ecs4kids.org/wp-content/uploads/2024/09/Putnam-County-Resource-Guide-052424.pdf
+svc-research-bc99045be961c984d52f3a1f,12073,qualified_unconfirmed,Leon (serves Big Bend region referrals),draft,https://kearneycenter.org/
+svc-research-b6eaa3e1b057c0f85146cf5a,12079,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus 5 other Big Bend counties)",draft,https://www.myquincy.net/customer-service/page/utility-assistance-other-services
+svc-research-b6eaa3e1b057c0f85146cf5a,12039,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus 5 other Big Bend counties)",draft,https://www.myquincy.net/customer-service/page/utility-assistance-other-services
+svc-research-b6eaa3e1b057c0f85146cf5a,12077,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus 5 other Big Bend counties)",draft,https://www.myquincy.net/customer-service/page/utility-assistance-other-services
+svc-research-ba3a90ab5dfc95259870617a,12005,named_county_claim,Bay,draft,https://www.baycouncilonaging.org/projecto-4
+svc-research-b8da6f3899d0e8cd20eef782,12005,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes, Liberty, Walton)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-b8da6f3899d0e8cd20eef782,12063,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes, Liberty, Walton)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-b8da6f3899d0e8cd20eef782,12133,qualified_unconfirmed,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes, Liberty, Walton)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-b8da6f3899d0e8cd20eef782,12013,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes, Liberty, Walton)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-b8da6f3899d0e8cd20eef782,12045,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes, Liberty, Walton)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-b8da6f3899d0e8cd20eef782,12059,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes, Liberty, Walton)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-b8da6f3899d0e8cd20eef782,12077,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes, Liberty, Walton)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-b8da6f3899d0e8cd20eef782,12131,regional_named_claim,"Bay, Jackson, Washington (plus Calhoun, Gulf, Holmes, Liberty, Walton)",draft,https://jacksoncountyfl.gov/services/fire-rescue/community-paramedic-program/resources/
+svc-research-bdc311b3f1e8b548e7efa996,12059,named_county_claim,Holmes,draft,https://elcnwf.org/wp-content/uploads/2024/02/2023-2024-Holmes-County-Resource-Directory.pdf
+svc-research-b62b9e2947ff0a634c4264cb,12081,named_county_claim,"Manatee, Sarasota, Charlotte",draft,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/resident-resources
+svc-research-b62b9e2947ff0a634c4264cb,12115,named_county_claim,"Manatee, Sarasota, Charlotte",draft,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/resident-resources
+svc-research-b62b9e2947ff0a634c4264cb,12015,named_county_claim,"Manatee, Sarasota, Charlotte",draft,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/resident-resources
+svc-research-b983ad647307e84304c688b0,12021,named_county_claim,Collier,draft,https://www.collier.gov/Resident-Resources/Community-and-Human-Services-Division/Social-Services-Programs
+svc-research-bf21f41689130ec134bf41cf,12011,named_county_claim,Broward,draft,https://www.tppfl.gov/DocumentCenter/View/177/Broward-County-Assistance-Programs-PDF
+svc-research-bdbef71006d4db4f4ca577ca,12061,qualified_unconfirmed,"Indian River, Okeechobee (plus 11 other South/Central Florida counties)",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-bdbef71006d4db4f4ca577ca,12093,qualified_unconfirmed,"Indian River, Okeechobee (plus 11 other South/Central Florida counties)",draft,https://www.okeechobeecountyfl.gov/departments/community-services/senior-services/frequently-asked-questions
+svc-research-be4e5ea5b9c050ee2813ff99,12097,named_county_claim,Osceola,draft,https://www.osceola.org/agencies-departments/human-services/
+svc-research-b686d0b304993940c6ed494c,12117,named_county_claim,"Seminole, Orange, Osceola",draft,https://amccenters.org/new/
+svc-research-b686d0b304993940c6ed494c,12095,named_county_claim,"Seminole, Orange, Osceola",draft,https://amccenters.org/new/
+svc-research-b686d0b304993940c6ed494c,12097,named_county_claim,"Seminole, Orange, Osceola",draft,https://amccenters.org/new/
+svc-research-b58a327f00898ed24f18cc72,12117,named_county_claim,Seminole,draft,https://www.safehouseofseminole.org/

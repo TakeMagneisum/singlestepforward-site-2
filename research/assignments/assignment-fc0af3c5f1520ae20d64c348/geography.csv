@@ -1,0 +1,170 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-daf43ce6d617608817d83eaa,12119,qualified_unconfirmed,Sumter (plus Hernando and Pasco),draft,https://youthrivefl.org/location/sumter-county/
+svc-research-daf43ce6d617608817d83eaa,12053,regional_named_claim,Sumter (plus Hernando and Pasco),draft,https://youthrivefl.org/location/sumter-county/
+svc-research-daf43ce6d617608817d83eaa,12101,regional_named_claim,Sumter (plus Hernando and Pasco),draft,https://youthrivefl.org/location/sumter-county/
+svc-research-d5b105353bc70154a178f827,12009,named_county_claim,Brevard,draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-da9de08f5028c0cb778fc22a,12057,named_county_claim,Hillsborough,draft,https://www.gohart.org/Pages/fares-cards.aspx
+svc-research-db93d7a4bfeb2c621a8c3f00,12057,named_county_claim,Hillsborough,draft,https://aelcfl.org/our-coalitions
+svc-research-d66300ceeff9e308dbd2eb81,12053,named_county_claim,Hernando,draft,https://www.hernandocounty.us/living-here/housing-supportive-services/grants/
+svc-research-dba94e827dd548489c911fe3,12083,named_county_claim,Marion,draft,https://www.visitingangels.com/ocala/ocala-senior-resources
+svc-research-d44a80f03875d998ed0489db,12083,named_county_claim,Marion,draft,https://www.marionfl.org/agencies-departments/departments-facilities-offices/veterans-services
+svc-research-d74b29818c02c8f8b321b9ff,12003,qualified_unconfirmed,Baker (plus Northeast Florida community),draft,https://jfcsjax.org/services/max-block-food-pantry/
+svc-research-d4f6a373f145c76bad17fc01,12107,qualified_unconfirmed,"Putnam (with connector routes to St. Johns, Alachua, and Jacksonville Greyhound stations)",draft,https://theridesolution.org/wp-content/uploads/2022/05/Ride-Solution-Bus-Schedule.pdf
+svc-research-d6cd2c0e05c2a04f257a40f9,12109,named_county_claim,St. Johns,draft,https://www.sjcfl.us/departments/veterans-services/
+svc-research-d8c4e4cbb39d238eebf2efaf,12125,named_county_claim,Union,draft,"https://www.navigateresources.net/psa04/MatchList.aspx?c;;0;;N;0;0;Individual,%20Family,%20and%20Community%20Support%20Services;Veteran%20/%20Active%20Military%20Services;1299;Veteran%20Benefits%20Assistance~"
+svc-research-da68202a8de5ee51ed59a5be,12029,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (plus 7 other North Florida counties)",draft,https://srecinc.org/programs/emergency-assistance-self-sufficiency/
+svc-research-da68202a8de5ee51ed59a5be,12041,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (plus 7 other North Florida counties)",draft,https://srecinc.org/programs/emergency-assistance-self-sufficiency/
+svc-research-da68202a8de5ee51ed59a5be,12123,qualified_unconfirmed,"Dixie, Gilchrist, Taylor (plus 7 other North Florida counties)",draft,https://srecinc.org/programs/emergency-assistance-self-sufficiency/
+svc-research-d6d877ec8ba10e8fc2df9ae4,12073,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 13 other Big Bend counties)",draft,https://fightinghunger.org/get-help/
+svc-research-d6d877ec8ba10e8fc2df9ae4,12129,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 13 other Big Bend counties)",draft,https://fightinghunger.org/get-help/
+svc-research-d6d877ec8ba10e8fc2df9ae4,12065,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 13 other Big Bend counties)",draft,https://fightinghunger.org/get-help/
+svc-research-dbd33ba88e589e428d39d848,12073,named_county_claim,Leon,draft,https://www.eldercarebigbend.org
+svc-research-db7b393675ced06ba9220def,12037,named_county_claim,Franklin,draft,https://www.fdot.gov/ctd/community-transportation-coordinators
+svc-research-d4948039b109782d3377520c,12113,partial_county_claim,Santa Rosa (South Santa Rosa focus),draft,https://211nwfl.communityos.org/resource3ro/render/id/100/form/service/record_id/3196
+svc-research-db07dd0c6b569933757f46d5,12115,qualified_unconfirmed,Sarasota (plus DeSoto),draft,https://allfaithsfoodbank.org/foodfinder/
+svc-research-db07dd0c6b569933757f46d5,12027,regional_named_claim,Sarasota (plus DeSoto),draft,https://allfaithsfoodbank.org/foodfinder/
+svc-research-d7af288ee849eecef61ef47a,12081,qualified_unconfirmed,Manatee (Route 99 connects with Sarasota County),draft,https://www.mymanatee.org/services-and-amenities/service-listing/service-details/resident-resources
+svc-research-d5d6303dacaa70a83dc062e1,12071,zip_specific_claim,"Lee (zip codes 33907, 33908, 33912, 33913, 33919, 33966)",draft,https://swfl-coalition.org/lee-county/lee-county-resources/
+svc-research-d628fa71c17f9253cb9897ea,12087,named_county_claim,Monroe,draft,https://www.sosfoundation.org/
+svc-research-dbbf93093b4b9d60f4f850be,12061,qualified_unconfirmed,"Indian River, Okeechobee (plus Martin)",draft,https://www.okeechobeecountyfl.gov/government/advisory-boards-and-committees/early-learning-coalition-of-indian-river-martin-and-okeechobee
+svc-research-dbbf93093b4b9d60f4f850be,12093,qualified_unconfirmed,"Indian River, Okeechobee (plus Martin)",draft,https://www.okeechobeecountyfl.gov/government/advisory-boards-and-committees/early-learning-coalition-of-indian-river-martin-and-okeechobee
+svc-research-dbbf93093b4b9d60f4f850be,12085,regional_named_claim,"Indian River, Okeechobee (plus Martin)",draft,https://www.okeechobeecountyfl.gov/government/advisory-boards-and-committees/early-learning-coalition-of-indian-river-martin-and-okeechobee
+svc-research-d599f896f8842cbbd2f03656,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d599f896f8842cbbd2f03656,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.rehabworks.org/customers/contact.html
+svc-research-d4b2d358b5819d4a497aa645,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d4b2d358b5819d4a497aa645,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://fcoa.org/
+svc-research-d90b89c17c0fd51cfb7b921d,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.golynx.com
+svc-research-d90b89c17c0fd51cfb7b921d,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.golynx.com
+svc-research-d90b89c17c0fd51cfb7b921d,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.golynx.com
+svc-research-daf5dff86374b8d4cce5db99,12117,qualified_unconfirmed,"Seminole, Orange (Greater Apopka area)",draft,https://habitatseminoleapopka.org/wp-content/uploads/2026/07/ProBuild-Quick-Start-Guide-July-2026.pdf
+svc-research-daf5dff86374b8d4cce5db99,12095,qualified_unconfirmed,"Seminole, Orange (Greater Apopka area)",draft,https://habitatseminoleapopka.org/wp-content/uploads/2026/07/ProBuild-Quick-Start-Guide-July-2026.pdf

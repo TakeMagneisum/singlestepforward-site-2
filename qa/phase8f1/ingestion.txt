@@ -1,0 +1,22 @@
+{
+  "imported_rows": 1047,
+  "files": 25,
+  "candidate_services": 1047,
+  "exact_repeat_rows": 0,
+  "duplicate_review_links": 4794,
+  "published_matched_candidates": 127,
+  "state_draft_groups": 158,
+  "state_draft_matched_candidates": 127,
+  "named_counties": 67,
+  "counties": 67,
+  "candidate_placements": 5548,
+  "claims": 13611,
+  "assignments": 48,
+  "issues": 3090,
+  "verified_claims": 0,
+  "publication_ready": 0,
+  "legacy_guides": 106,
+  "legacy_placements": 3487,
+  "legacy_groups": 2108,
+  "release_authorized": false
+}

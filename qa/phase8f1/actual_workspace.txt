@@ -1,0 +1,1 @@
+PASS 25 raw files, 1047 unique raw rows, 1047 candidate IDs, 13611 claims assigned exactly once; all draft publication safeguards. Evidence rows: 0; adjudication decisions: 0. No source truth inferred.

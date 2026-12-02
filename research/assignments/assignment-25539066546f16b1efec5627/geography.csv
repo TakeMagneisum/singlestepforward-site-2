@@ -1,0 +1,117 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-2a8c3955607b14de99f06299,12069,named_county_claim,"Lake, Sumter",draft,https://youthrivefl.org/location/sumter-county/
+svc-research-2a8c3955607b14de99f06299,12119,named_county_claim,"Lake, Sumter",draft,https://youthrivefl.org/location/sumter-county/
+svc-research-21a743a6789c7ee3fd8df0df,12103,named_county_claim,Pinellas,draft,https://angelsagainstabuse.org/community-resources/
+svc-research-2126e674fa691b40941ffe4f,12103,named_county_claim,Pinellas,draft,https://psta.net/rider-info/fares/
+svc-research-24cc4d8a842d928311534500,12101,partial_county_claim,"Pasco (East and Central Pasco: Dade City, Zephyrhills, Wesley Chapel, Land O' Lakes, San Antonio)",draft,https://habitatpasco.org/
+svc-research-2add6eb9c0fd27509ef9b0b3,12053,named_county_claim,Hernando,draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-24aeab6a3e7305f5b56c12e5,12083,qualified_unconfirmed,"Marion, Levy (plus Citrus)",draft,https://www.chsandhsncfcoalitions.org/wp-content/uploads/2021/08/Marion-County-Resource-Guide.pdf
+svc-research-24aeab6a3e7305f5b56c12e5,12075,qualified_unconfirmed,"Marion, Levy (plus Citrus)",draft,https://www.chsandhsncfcoalitions.org/wp-content/uploads/2021/08/Marion-County-Resource-Guide.pdf
+svc-research-24aeab6a3e7305f5b56c12e5,12017,regional_named_claim,"Marion, Levy (plus Citrus)",draft,https://www.chsandhsncfcoalitions.org/wp-content/uploads/2021/08/Marion-County-Resource-Guide.pdf
+svc-research-2533446748169bbbfccfd63c,12019,named_county_claim,Clay,draft,https://www.claycountygov.com/community/veterans-services
+svc-research-2369eac9fb9435de50623f6d,12007,qualified_unconfirmed,"Bradford, Union (plus 10 other Northeast/North Central Florida counties)",draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-2369eac9fb9435de50623f6d,12125,qualified_unconfirmed,"Bradford, Union (plus 10 other Northeast/North Central Florida counties)",draft,https://nrplc.org/information-and-referral-guide.html
+svc-research-29fd520a3c30e136bfa3b56b,12023,named_county_claim,Columbia,draft,https://www.columbiacountyfla.com
+svc-research-2b5b0dc0d343576369677582,12073,qualified_unconfirmed,"Leon, Jefferson (plus Franklin and Gulf)",draft,https://capitalareacommunityactionagency.com/
+svc-research-2b5b0dc0d343576369677582,12065,qualified_unconfirmed,"Leon, Jefferson (plus Franklin and Gulf)",draft,https://capitalareacommunityactionagency.com/
+svc-research-2b5b0dc0d343576369677582,12037,regional_named_claim,"Leon, Jefferson (plus Franklin and Gulf)",draft,https://capitalareacommunityactionagency.com/
+svc-research-2b5b0dc0d343576369677582,12045,regional_named_claim,"Leon, Jefferson (plus Franklin and Gulf)",draft,https://capitalareacommunityactionagency.com/
+svc-research-2373e2c2427928b00808805c,12005,named_county_claim,Bay,draft,https://www.anewdaypcb.com/resources/4f026e6f-1ad0-4b71-be19-da6232435ffc
+svc-research-2504516ac379698185387122,12131,named_county_claim,Walton,draft,https://caringandsharingsowal.org/assistance
+svc-research-26ba631d066e34d63729746b,12033,named_county_claim,"Escambia, Santa Rosa",draft,https://www.habitat.org/local/affiliate?zip=32526
+svc-research-26ba631d066e34d63729746b,12113,named_county_claim,"Escambia, Santa Rosa",draft,https://www.habitat.org/local/affiliate?zip=32526
+svc-research-22bc03d4a71003ac781a53c5,12015,qualified_unconfirmed,"Charlotte (plus Collier, Glades, Hendry, Lee)",draft,https://harrychapinfoodbank.org/
+svc-research-22bc03d4a71003ac781a53c5,12021,regional_named_claim,"Charlotte (plus Collier, Glades, Hendry, Lee)",draft,https://harrychapinfoodbank.org/
+svc-research-22bc03d4a71003ac781a53c5,12043,regional_named_claim,"Charlotte (plus Collier, Glades, Hendry, Lee)",draft,https://harrychapinfoodbank.org/
+svc-research-22bc03d4a71003ac781a53c5,12051,regional_named_claim,"Charlotte (plus Collier, Glades, Hendry, Lee)",draft,https://harrychapinfoodbank.org/
+svc-research-22bc03d4a71003ac781a53c5,12071,regional_named_claim,"Charlotte (plus Collier, Glades, Hendry, Lee)",draft,https://harrychapinfoodbank.org/
+svc-research-28fd6994b8deb2192d6a8055,12043,qualified_unconfirmed,"Glades, Highlands (plus Hendry, Polk, St. Lucie)",draft,https://alpi.org/
+svc-research-28fd6994b8deb2192d6a8055,12055,qualified_unconfirmed,"Glades, Highlands (plus Hendry, Polk, St. Lucie)",draft,https://alpi.org/
+svc-research-28fd6994b8deb2192d6a8055,12051,regional_named_claim,"Glades, Highlands (plus Hendry, Polk, St. Lucie)",draft,https://alpi.org/
+svc-research-28fd6994b8deb2192d6a8055,12105,regional_named_claim,"Glades, Highlands (plus Hendry, Polk, St. Lucie)",draft,https://alpi.org/
+svc-research-28fd6994b8deb2192d6a8055,12111,regional_named_claim,"Glades, Highlands (plus Hendry, Polk, St. Lucie)",draft,https://alpi.org/
+svc-research-221210ae84150599132e5f55,12085,named_county_claim,Martin,draft,https://www.unitedwaymartin.org/RideUnited
+svc-research-29240b1d352ff4555b8aa888,12085,qualified_unconfirmed,"Martin, St. Lucie (plus Indian River)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-29240b1d352ff4555b8aa888,12111,qualified_unconfirmed,"Martin, St. Lucie (plus Indian River)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-29240b1d352ff4555b8aa888,12061,regional_named_claim,"Martin, St. Lucie (plus Indian River)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-272237d89c1280ead4930ed2,12111,named_county_claim,St. Lucie,draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-2a1ac4c65ed12ea0819dcaff,12111,named_county_claim,St. Lucie,draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-267a80da36f2cc740a892a4f,12085,qualified_unconfirmed,"Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-267a80da36f2cc740a892a4f,12111,qualified_unconfirmed,"Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-267a80da36f2cc740a892a4f,12061,regional_named_claim,"Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-267a80da36f2cc740a892a4f,12093,regional_named_claim,"Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-2a494e84b8153d04fe869426,12061,named_county_claim,Indian River,draft,https://verobeach.com/vero-beach-community/go-line-bus-and-community-coach
+svc-research-269188c550de099be1b9c56a,12061,named_county_claim,Indian River,draft,https://www.thecaregivingconcierge.com/sebastian-home-safety-resources-older-adults
+svc-research-2743eb70ea3cef7e3239b541,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-2743eb70ea3cef7e3239b541,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.floridahealth.gov/individual-family-health/child-infant-youth/special-health-care-needs/bright-expectations/
+svc-research-29666a95b911ffc69db4ea40,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.golynx.com
+svc-research-29666a95b911ffc69db4ea40,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.golynx.com
+svc-research-29666a95b911ffc69db4ea40,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.golynx.com
+svc-research-22614663ac858b8bbb3e10c2,12095,qualified_unconfirmed,"Orange, Seminole, Osceola (serves any Florida resident)",draft,https://idignity.org/get-help/faq/
+svc-research-22614663ac858b8bbb3e10c2,12117,qualified_unconfirmed,"Orange, Seminole, Osceola (serves any Florida resident)",draft,https://idignity.org/get-help/faq/
+svc-research-22614663ac858b8bbb3e10c2,12097,qualified_unconfirmed,"Orange, Seminole, Osceola (serves any Florida resident)",draft,https://idignity.org/get-help/faq/

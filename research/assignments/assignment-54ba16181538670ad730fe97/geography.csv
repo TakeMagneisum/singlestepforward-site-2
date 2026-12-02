@@ -1,0 +1,41 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-b206ef7e4fb95ddd8b3c0a11,12105,named_county_claim,Polk,draft,https://polkhomeless.org/
+svc-research-b24c8fb2e290100084fa4a24,12127,qualified_unconfirmed,"Volusia, Flagler (plus Brevard and 9 other Central Florida counties)",draft,https://www.flaglercares.org/resources/
+svc-research-b24c8fb2e290100084fa4a24,12035,qualified_unconfirmed,"Volusia, Flagler (plus Brevard and 9 other Central Florida counties)",draft,https://www.flaglercares.org/resources/
+svc-research-b24c8fb2e290100084fa4a24,12009,regional_named_claim,"Volusia, Flagler (plus Brevard and 9 other Central Florida counties)",draft,https://www.flaglercares.org/resources/
+svc-research-af0c0f64bf4fef9c477c0583,12009,named_county_claim,Brevard,draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-ae1365b8acafa807221e9be0,12083,named_county_claim,Marion,draft,https://www.marionfl.org/agencies-departments/departments-facilities-offices/community-services/housing
+svc-research-afec458f63601dd088620187,12001,named_county_claim,Alachua,draft,https://alachuacounty.us/Depts/CSS/SocialServices/pages/services.aspx
+svc-research-b09665ee1b31a61eeca7993f,12083,qualified_unconfirmed,Marion (plus 11 other Central Florida counties),draft,https://www.clsmf.org/get-help/
+svc-research-b4f5291c43e7581e59d6ec97,12001,named_county_claim,Alachua,draft,https://alachuacounty.us/Depts/CSS/SocialServices/pages/services.aspx
+svc-research-b183058b93799f457310009c,12003,qualified_unconfirmed,Baker (plus 10 other North Central Florida counties),draft,https://baker.floridahealth.gov/wp-content/uploads/sites/5/2025/04/ResourceGuide2022Baker.pdf
+svc-research-ae44415354a2b8fca4e7e44c,12039,qualified_unconfirmed,"Gadsden (plus Jefferson, Leon, Wakulla)",draft,https://capmed.org/we-care-network/
+svc-research-ae44415354a2b8fca4e7e44c,12065,regional_named_claim,"Gadsden (plus Jefferson, Leon, Wakulla)",draft,https://capmed.org/we-care-network/
+svc-research-ae44415354a2b8fca4e7e44c,12073,regional_named_claim,"Gadsden (plus Jefferson, Leon, Wakulla)",draft,https://capmed.org/we-care-network/
+svc-research-ae44415354a2b8fca4e7e44c,12129,regional_named_claim,"Gadsden (plus Jefferson, Leon, Wakulla)",draft,https://capmed.org/we-care-network/
+svc-research-af2b2ccb69767ccb78f93810,12005,qualified_unconfirmed,Bay (plus Washington and neighboring Northwest Florida counties),draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-af2b2ccb69767ccb78f93810,12133,regional_named_claim,Bay (plus Washington and neighboring Northwest Florida counties),draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-af6e35ca80697381c951cdca,12059,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus Northwest Florida region)",draft,https://waltonchc.org/community-resources/
+svc-research-af6e35ca80697381c951cdca,12131,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus Northwest Florida region)",draft,https://waltonchc.org/community-resources/
+svc-research-af6e35ca80697381c951cdca,12091,qualified_unconfirmed,"Holmes, Walton, Okaloosa (plus Northwest Florida region)",draft,https://waltonchc.org/community-resources/
+svc-research-af8dda2b43fc92da4316e419,12033,named_county_claim,"Escambia, Santa Rosa",draft,https://211nwfl.communityos.org/guided-search/render/ds/%7B%22service%5C%5Cservice_taxonomy%5C%5Cmodule_servicepost%22%3A%7B%22value%22%3A%5B%7B%22taxonomy_id%22%3A411155%7D%5D%2C%22operator%22%3A%5B%22contains_array%22%5D%7D%2C%22agency%5C%5Cagency_system%5C%5Cname%22%3A%7B%22value%22%3A%22VLTEST%22%2C%22operator%22%3A%5B%22notequals%22%5D%7D%7D
+svc-research-af8dda2b43fc92da4316e419,12113,named_county_claim,"Escambia, Santa Rosa",draft,https://211nwfl.communityos.org/guided-search/render/ds/%7B%22service%5C%5Cservice_taxonomy%5C%5Cmodule_servicepost%22%3A%7B%22value%22%3A%5B%7B%22taxonomy_id%22%3A411155%7D%5D%2C%22operator%22%3A%5B%22contains_array%22%5D%7D%2C%22agency%5C%5Cagency_system%5C%5Cname%22%3A%7B%22value%22%3A%22VLTEST%22%2C%22operator%22%3A%5B%22notequals%22%5D%7D%7D
+svc-research-b379473ad29e95e490e3c251,12033,named_county_claim,"Escambia, Santa Rosa",draft,https://www.nwfls.org/
+svc-research-b379473ad29e95e490e3c251,12113,named_county_claim,"Escambia, Santa Rosa",draft,https://www.nwfls.org/
+svc-research-b2d3d9c975ff7ccd5e15de18,12086,named_county_claim,"Miami-Dade, Monroe",draft,https://www.navigateresources.net/psa11/MatchList.aspx?k;;0;;N;0;0;Rent%20Payment%20Assistance%20
+svc-research-b2d3d9c975ff7ccd5e15de18,12087,named_county_claim,"Miami-Dade, Monroe",draft,https://www.navigateresources.net/psa11/MatchList.aspx?k;;0;;N;0;0;Rent%20Payment%20Assistance%20
+svc-research-ae9d4f69c18d2a86006e355a,12087,named_county_claim,Monroe,draft,https://www.monroecounty-fl.gov/780/State-Housing-Initiatives-Partnership-SH
+svc-research-ae9b709607d0447ee0cf1d4d,12011,named_county_claim,Broward,draft,https://womensfundmiami.org/resources/general-resource-directory/
+svc-research-ae8cb491152beb6c39e5a664,12099,qualified_unconfirmed,"Palm Beach, Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-ae8cb491152beb6c39e5a664,12085,qualified_unconfirmed,"Palm Beach, Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-ae8cb491152beb6c39e5a664,12111,qualified_unconfirmed,"Palm Beach, Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-ae8cb491152beb6c39e5a664,12061,regional_named_claim,"Palm Beach, Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-ae8cb491152beb6c39e5a664,12093,regional_named_claim,"Palm Beach, Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-af5c8f7708b796d1b124b441,12061,named_county_claim,Indian River,draft,https://unitedagainstpoverty.org/step-success-training-employment-program/
+svc-research-b2a450a3e2e8e0a702778bcf,12095,qualified_unconfirmed,"Orange, Seminole, Osceola (separate corps offices in Sanford and Kissimmee)",draft,https://www.salvationarmyorlando.org
+svc-research-b2a450a3e2e8e0a702778bcf,12117,qualified_unconfirmed,"Orange, Seminole, Osceola (separate corps offices in Sanford and Kissimmee)",draft,https://www.salvationarmyorlando.org
+svc-research-b2a450a3e2e8e0a702778bcf,12097,qualified_unconfirmed,"Orange, Seminole, Osceola (separate corps offices in Sanford and Kissimmee)",draft,https://www.salvationarmyorlando.org
+svc-research-af170d9a85f76ef7806c57ef,12095,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Polk)",draft,https://www.seniorsfirstinc.org/services/stepping-stone-medical-equipment-bank/
+svc-research-af170d9a85f76ef7806c57ef,12117,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Polk)",draft,https://www.seniorsfirstinc.org/services/stepping-stone-medical-equipment-bank/
+svc-research-af170d9a85f76ef7806c57ef,12097,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Polk)",draft,https://www.seniorsfirstinc.org/services/stepping-stone-medical-equipment-bank/
+svc-research-af170d9a85f76ef7806c57ef,12105,regional_named_claim,"Orange, Seminole, Osceola (plus Polk)",draft,https://www.seniorsfirstinc.org/services/stepping-stone-medical-equipment-bank/

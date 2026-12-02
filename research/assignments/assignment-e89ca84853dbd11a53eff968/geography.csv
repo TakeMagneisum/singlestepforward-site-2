@@ -1,0 +1,28 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-eacc3a6deb4c9d1129ef13f2,12103,named_county_claim,Pinellas,draft,http://pinellashousing.com/resident_services/helpful_agencies___programs.php
+svc-research-ef86b7a825a2993fca5e2f7c,12103,named_county_claim,Pinellas,draft,https://www.pinellashomeless.org/resourceguide
+svc-research-edc18f0ae3a64b5d772fb40c,12057,named_county_claim,Hillsborough,draft,https://hcfl.gov/residents/human-services/help-me-hillsborough
+svc-research-ef4353ded97b7fac331c42ee,12001,named_county_claim,Alachua,draft,https://alachuacounty.us/Depts/CSS/SocialServices/pages/services.aspx
+svc-research-ea8a3d519caf44c62e70c9e0,12083,named_county_claim,Marion,draft,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/
+svc-research-eeba3ceeee9c3ac3d90055eb,12083,named_county_claim,Marion,draft,https://www.chsandhsncfcoalitions.org/wp-content/uploads/2021/08/Marion-County-Resource-Guide.pdf
+svc-research-e8e380fe9d4ebd30056e816c,12031,named_county_claim,Duval,draft,https://nonprofits.jacksonville.gov/nonprofit-toolbox/city-departments
+svc-research-ecaeef8c1d509c3200798ada,12107,qualified_unconfirmed,"Putnam, Baker (plus 15 other North Florida counties)",draft,https://www.pfsf.org/wp-content/uploads/Baker_Bradford_and_Union_Counties_Resource_Flyer_1.pdf
+svc-research-ecaeef8c1d509c3200798ada,12003,qualified_unconfirmed,"Putnam, Baker (plus 15 other North Florida counties)",draft,https://www.pfsf.org/wp-content/uploads/Baker_Bradford_and_Union_Counties_Resource_Flyer_1.pdf
+svc-research-e838a1a9c6920753979a941f,12125,qualified_unconfirmed,"Union, Bradford (plus Alachua)",draft,https://keystohome.org/help/union/
+svc-research-e838a1a9c6920753979a941f,12007,qualified_unconfirmed,"Union, Bradford (plus Alachua)",draft,https://keystohome.org/help/union/
+svc-research-e838a1a9c6920753979a941f,12001,regional_named_claim,"Union, Bradford (plus Alachua)",draft,https://keystohome.org/help/union/
+svc-research-ead91692e5ad3b8655463ad2,12047,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus 6 other North Central Florida counties)",draft,https://palmsmg.org
+svc-research-ead91692e5ad3b8655463ad2,12121,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus 6 other North Central Florida counties)",draft,https://palmsmg.org
+svc-research-ead91692e5ad3b8655463ad2,12067,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus 6 other North Central Florida counties)",draft,https://palmsmg.org
+svc-research-eabcf72f1e6616d3e8b8981c,12013,qualified_unconfirmed,Calhoun (plus Jackson and Liberty),draft,https://innovativecharities.org/
+svc-research-eabcf72f1e6616d3e8b8981c,12063,regional_named_claim,Calhoun (plus Jackson and Liberty),draft,https://innovativecharities.org/
+svc-research-eabcf72f1e6616d3e8b8981c,12077,regional_named_claim,Calhoun (plus Jackson and Liberty),draft,https://innovativecharities.org/
+svc-research-ec3831018bf288e132b97bd3,12063,named_county_claim,Jackson,draft,https://jacksoncountyfl.gov/services/community-development/housing-grants-office/
+svc-research-ec074386ecb0234f34f344bb,12131,partial_county_claim,Walton (North Walton / DeFuniak Springs focus),draft,https://waltonchc.org/community-resources/
+svc-research-eecf1c6e69577efbf4f9e5c5,12131,named_county_claim,Walton,draft,https://caringandsharingsowal.org/assistance
+svc-research-ee84769a9ff41f48c1a2a066,12091,qualified_unconfirmed,Okaloosa (Niceville / Mid-Bay area),draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-e9b789753b42ad40a63dc8a5,12113,partial_county_claim,Santa Rosa (South Santa Rosa focus),draft,https://www.santarosa.fl.gov/823/Rental-Opportunities-and-Assistance
+svc-research-e7783eb824ca58964b3e3e77,12071,named_county_claim,Lee,draft,https://www.leefl.gov/336/Financial-Assistance
+svc-research-ee6541c958b37ce632818bbc,12049,named_county_claim,Hardee,draft,https://www.hardeecountyfl.gov/residents/resources/
+svc-research-ed7e76554796c974cb2935f1,12055,named_county_claim,Highlands,draft,https://www.southflorida.edu/community/services-community/highlands-county-resources
+svc-research-ee4598ecbff324a7eb74e6c5,12085,named_county_claim,Martin,draft,https://www.martin.fl.us/HumanServices

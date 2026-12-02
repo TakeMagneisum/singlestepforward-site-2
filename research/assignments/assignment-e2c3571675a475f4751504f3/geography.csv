@@ -1,0 +1,48 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-74432bbbb8a5075bcfcce364,12009,named_county_claim,Brevard,draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-6dcd889d68581bba58ec0b41,12009,named_county_claim,Brevard,draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-76e109493ce932814682825a,12009,named_county_claim,Brevard,draft,https://titusville.com/DocumentCenter/View/6337/Brevard-Resource-Guide-2026
+svc-research-6df84d76f06c66e5f77cc034,12103,named_county_claim,Pinellas,draft,http://pinellashousing.com/resident_services/helpful_agencies___programs.php
+svc-research-6cd8c13492e4f20df9743108,12083,named_county_claim,Marion,draft,https://mchdt.org/healthy-ocala-initiative/housing-and-utilities-resources/
+svc-research-71a4c6be7353b6c8aef53107,12001,named_county_claim,Alachua,draft,https://namigainesville.org/resources/resource-list/
+svc-research-7092b277ebda0264e9f8028a,12023,qualified_unconfirmed,"Columbia, Union, Bradford (plus 8 other North Central Florida counties)",draft,https://www.mbhci.org
+svc-research-7092b277ebda0264e9f8028a,12125,qualified_unconfirmed,"Columbia, Union, Bradford (plus 8 other North Central Florida counties)",draft,https://www.mbhci.org
+svc-research-7092b277ebda0264e9f8028a,12007,qualified_unconfirmed,"Columbia, Union, Bradford (plus 8 other North Central Florida counties)",draft,https://www.mbhci.org
+svc-research-76f5f3f8cb7232f313cf42a0,12029,qualified_unconfirmed,"Dixie, Gilchrist (plus Alachua, Bradford, Levy, Putnam, Union)",draft,https://unitedwayncfl.org/help
+svc-research-76f5f3f8cb7232f313cf42a0,12041,qualified_unconfirmed,"Dixie, Gilchrist (plus Alachua, Bradford, Levy, Putnam, Union)",draft,https://unitedwayncfl.org/help
+svc-research-76f5f3f8cb7232f313cf42a0,12001,regional_named_claim,"Dixie, Gilchrist (plus Alachua, Bradford, Levy, Putnam, Union)",draft,https://unitedwayncfl.org/help
+svc-research-76f5f3f8cb7232f313cf42a0,12007,regional_named_claim,"Dixie, Gilchrist (plus Alachua, Bradford, Levy, Putnam, Union)",draft,https://unitedwayncfl.org/help
+svc-research-76f5f3f8cb7232f313cf42a0,12075,regional_named_claim,"Dixie, Gilchrist (plus Alachua, Bradford, Levy, Putnam, Union)",draft,https://unitedwayncfl.org/help
+svc-research-76f5f3f8cb7232f313cf42a0,12107,regional_named_claim,"Dixie, Gilchrist (plus Alachua, Bradford, Levy, Putnam, Union)",draft,https://unitedwayncfl.org/help
+svc-research-76f5f3f8cb7232f313cf42a0,12125,regional_named_claim,"Dixie, Gilchrist (plus Alachua, Bradford, Levy, Putnam, Union)",draft,https://unitedwayncfl.org/help
+svc-research-6efbdbc4e497e416040cbcd6,12029,qualified_unconfirmed,"Dixie, Gilchrist (plus Columbia, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.anotherwayinc.net
+svc-research-6efbdbc4e497e416040cbcd6,12041,qualified_unconfirmed,"Dixie, Gilchrist (plus Columbia, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.anotherwayinc.net
+svc-research-6efbdbc4e497e416040cbcd6,12023,regional_named_claim,"Dixie, Gilchrist (plus Columbia, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.anotherwayinc.net
+svc-research-6efbdbc4e497e416040cbcd6,12047,regional_named_claim,"Dixie, Gilchrist (plus Columbia, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.anotherwayinc.net
+svc-research-6efbdbc4e497e416040cbcd6,12067,regional_named_claim,"Dixie, Gilchrist (plus Columbia, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.anotherwayinc.net
+svc-research-6efbdbc4e497e416040cbcd6,12075,regional_named_claim,"Dixie, Gilchrist (plus Columbia, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.anotherwayinc.net
+svc-research-6efbdbc4e497e416040cbcd6,12121,regional_named_claim,"Dixie, Gilchrist (plus Columbia, Hamilton, Lafayette, Levy, Suwannee)",draft,https://www.anotherwayinc.net
+svc-research-6e8ca0d08f663626adb1bafb,12073,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 5 other Big Bend counties)",draft,https://apalacheecenter.org
+svc-research-6e8ca0d08f663626adb1bafb,12129,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 5 other Big Bend counties)",draft,https://apalacheecenter.org
+svc-research-6e8ca0d08f663626adb1bafb,12065,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 5 other Big Bend counties)",draft,https://apalacheecenter.org
+svc-research-72bf38dbdc00a1ae0307233f,12039,qualified_unconfirmed,"Gadsden, Liberty, Madison (plus 13 other North Florida counties)",draft,https://www.findhelp.org/provider/legal-services-of-north-florida-%2528lsnf%2529--quincy-fl/5024887480778752
+svc-research-72bf38dbdc00a1ae0307233f,12077,qualified_unconfirmed,"Gadsden, Liberty, Madison (plus 13 other North Florida counties)",draft,https://www.findhelp.org/provider/legal-services-of-north-florida-%2528lsnf%2529--quincy-fl/5024887480778752
+svc-research-72bf38dbdc00a1ae0307233f,12079,qualified_unconfirmed,"Gadsden, Liberty, Madison (plus 13 other North Florida counties)",draft,https://www.findhelp.org/provider/legal-services-of-north-florida-%2528lsnf%2529--quincy-fl/5024887480778752
+svc-research-72a6ddf7983759ea58f64077,12133,named_county_claim,Washington,draft,https://elcnwf.org/wp-content/uploads/2024/09/2024-2025-Washington-County-RD-9.12.24-1.pdf
+svc-research-6d43ccbd29db784ff99721a3,12005,named_county_claim,Bay,draft,https://doorwaysnwfl.org/doorways-keeps-you-connected/
+svc-research-7409d9bf0944c7fba72ea138,12059,named_county_claim,Holmes,draft,https://elcnwf.org/wp-content/uploads/2024/02/2023-2024-Holmes-County-Resource-Directory.pdf
+svc-research-69e06f1ff3859e0ab0eb2294,12059,qualified_unconfirmed,"Holmes, Walton (plus Bay, Calhoun, Gulf, Jackson, Liberty, Washington)",draft,https://elcnwf.org/wp-content/uploads/2024/02/2023-2024-Holmes-County-Resource-Directory.pdf
+svc-research-69e06f1ff3859e0ab0eb2294,12131,qualified_unconfirmed,"Holmes, Walton (plus Bay, Calhoun, Gulf, Jackson, Liberty, Washington)",draft,https://elcnwf.org/wp-content/uploads/2024/02/2023-2024-Holmes-County-Resource-Directory.pdf
+svc-research-69e06f1ff3859e0ab0eb2294,12005,regional_named_claim,"Holmes, Walton (plus Bay, Calhoun, Gulf, Jackson, Liberty, Washington)",draft,https://elcnwf.org/wp-content/uploads/2024/02/2023-2024-Holmes-County-Resource-Directory.pdf
+svc-research-69e06f1ff3859e0ab0eb2294,12013,regional_named_claim,"Holmes, Walton (plus Bay, Calhoun, Gulf, Jackson, Liberty, Washington)",draft,https://elcnwf.org/wp-content/uploads/2024/02/2023-2024-Holmes-County-Resource-Directory.pdf
+svc-research-69e06f1ff3859e0ab0eb2294,12045,regional_named_claim,"Holmes, Walton (plus Bay, Calhoun, Gulf, Jackson, Liberty, Washington)",draft,https://elcnwf.org/wp-content/uploads/2024/02/2023-2024-Holmes-County-Resource-Directory.pdf
+svc-research-69e06f1ff3859e0ab0eb2294,12063,regional_named_claim,"Holmes, Walton (plus Bay, Calhoun, Gulf, Jackson, Liberty, Washington)",draft,https://elcnwf.org/wp-content/uploads/2024/02/2023-2024-Holmes-County-Resource-Directory.pdf
+svc-research-69e06f1ff3859e0ab0eb2294,12077,regional_named_claim,"Holmes, Walton (plus Bay, Calhoun, Gulf, Jackson, Liberty, Washington)",draft,https://elcnwf.org/wp-content/uploads/2024/02/2023-2024-Holmes-County-Resource-Directory.pdf
+svc-research-69e06f1ff3859e0ab0eb2294,12133,regional_named_claim,"Holmes, Walton (plus Bay, Calhoun, Gulf, Jackson, Liberty, Washington)",draft,https://elcnwf.org/wp-content/uploads/2024/02/2023-2024-Holmes-County-Resource-Directory.pdf
+svc-research-67f708db6a4c85c7b71ad987,12091,named_county_claim,"Okaloosa, Walton",draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-67f708db6a4c85c7b71ad987,12131,named_county_claim,"Okaloosa, Walton",draft,https://hhalliance.org/community-resource-guide-2/
+svc-research-750989ec7d35bd65d9d31285,12033,named_county_claim,Escambia,draft,https://myescambia.com/our-services/neighborhood-human-services/human-assistance/community-resource-centers
+svc-research-6c2c8b2b7fd1d46a200aea5e,12027,named_county_claim,DeSoto,draft,https://desotobocc.com/237/Social-Services
+svc-research-6ca9d466890ff1e81ff75e3c,12085,qualified_unconfirmed,"Martin, St. Lucie (plus Indian River)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-6ca9d466890ff1e81ff75e3c,12111,qualified_unconfirmed,"Martin, St. Lucie (plus Indian River)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources
+svc-research-6ca9d466890ff1e81ff75e3c,12061,regional_named_claim,"Martin, St. Lucie (plus Indian River)",draft,https://www.stlucieco.gov/departments-and-services/community-services/human-services/additional-resources

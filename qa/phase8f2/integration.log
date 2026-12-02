@@ -1,0 +1,7 @@
+Protected data baseline passed: 201 unchanged files
+Protected data baseline passed: 201 unchanged files
+development artifact: 224 files, 21752526 bytes
+production artifact: 221 files, 20233562 bytes
+PASS 67 county data keys; all 1,047 candidate IDs; 8 unplaced; exact qualified relationships; statewide IDs; production bytes equal allowlist; no CSV/ZIP or preview.
+Already imported initial archive
+PASS identical original archive import leaves all research bytes unchanged.

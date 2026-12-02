@@ -1,0 +1,12 @@
+PASS repeated archive ingestion, exact candidate grouping, row identity, publication blocked
+PASS raw bytes, SHA-256, provenance, original row values
+PASS malformed row, missing data, invalid URL, ambiguous phone, invalid date and unsupported eligibility
+PASS county GEOID, partial scope blocked from draft placements, no inferred neighboring coverage
+PASS probable duplicates remain separate; source dates and approvals not fabricated
+PASS stable candidate and assignment identifiers across runs
+PASS bounded portable assignments and blind claim list
+PASS response import, repeat safety, source reuse, invalid evidence rejection, conflict detection
+PASS adjudication tracks separate reviewer and existing evidence; no promotion
+PASS malformed schema preserved and quarantined
+PASS staging outside website enforced
+All Phase 8F fixture checks passed. No real source access or verification claimed.

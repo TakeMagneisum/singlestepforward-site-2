@@ -90,3 +90,9 @@ Use `docs/PHASE8E_COUNTY_MAPS.md` for national Census ZIP acquisition, external 
 
 ## Phase 8E.1 nationwide map integration
 Read `docs/PHASE8E1_COMPLETION.md` and `docs/PHASE8E1_TEST_RESULTS.md`. Run `python scripts/phase8e1-national-test.py`, `node scripts/validate-explore-map.cjs` and inherited tests. New state/DC assets are current 2025; Georgia retains protected 2024 shapes. Preserve qualified Cook scope, adjacency/service-area distinction and release blockers. No production authorization.
+
+## Phase 8F.1 research ingestion
+Use `docs/PHASE8F1_RESEARCH_OPERATIONS.md`. All discovery/evidence/adjudication workspaces must be outside this repository; the existing deployment uploads the entire root. Run `python scripts/phase8f-test.py` and `python scripts/phase8f-audit.py` against external staging. Never use AI-reported dates as independent source checks or model agreement as evidence. No automatic publication. Preserve the existing classifier, data and deployment configuration; no deploy authorized.
+
+## Phase 8F.2 integrated research
+The external-only restriction in 8F.1 is superseded for the designated `research/` master workspace. Use `docs/PHASE8F2_OPERATIONS.md`; never serve master root, never deploy candidates. Production build uses explicit allowlist and inherited protected data; automatic deployment disabled. Existing runtime is unchanged; development build adds candidate preview links and separate candidate cards. No production authorization.

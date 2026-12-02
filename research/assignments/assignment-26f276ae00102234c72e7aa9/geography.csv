@@ -1,0 +1,134 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-434d3fa03be9231936c2ea66,12035,named_county_claim,Flagler,draft,https://www.flaglercounty.gov/County-Services/For-Families-and-Individuals-Emergency-Assistance/Human-Services
+svc-research-49176f985388f76fa4302cdf,12103,named_county_claim,Pinellas,draft,http://pinellashousing.com/resident_services/helpful_agencies___programs.php
+svc-research-447eab32a7f03e2f978c01f4,12053,qualified_unconfirmed,Hernando (plus Pasco),draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-447eab32a7f03e2f978c01f4,12101,regional_named_claim,Hernando (plus Pasco),draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-4011c3b63b1fde3b0c3803d7,12001,named_county_claim,Alachua,draft,https://alachuacounty.us/Depts/CSS/pages/communitysupportservices.aspx
+svc-research-4648d4233f1bc3112ea08be1,12031,qualified_unconfirmed,"Duval, Clay, Nassau (plus Alachua, Baker, Bradford, Flagler, Gilchrist, Levy, Putnam, St. Johns, Union)",draft,https://feedingnefl.org/find-food-now/
+svc-research-4648d4233f1bc3112ea08be1,12019,qualified_unconfirmed,"Duval, Clay, Nassau (plus Alachua, Baker, Bradford, Flagler, Gilchrist, Levy, Putnam, St. Johns, Union)",draft,https://feedingnefl.org/find-food-now/
+svc-research-4648d4233f1bc3112ea08be1,12089,qualified_unconfirmed,"Duval, Clay, Nassau (plus Alachua, Baker, Bradford, Flagler, Gilchrist, Levy, Putnam, St. Johns, Union)",draft,https://feedingnefl.org/find-food-now/
+svc-research-4648d4233f1bc3112ea08be1,12001,regional_named_claim,"Duval, Clay, Nassau (plus Alachua, Baker, Bradford, Flagler, Gilchrist, Levy, Putnam, St. Johns, Union)",draft,https://feedingnefl.org/find-food-now/
+svc-research-4648d4233f1bc3112ea08be1,12003,regional_named_claim,"Duval, Clay, Nassau (plus Alachua, Baker, Bradford, Flagler, Gilchrist, Levy, Putnam, St. Johns, Union)",draft,https://feedingnefl.org/find-food-now/
+svc-research-4648d4233f1bc3112ea08be1,12007,regional_named_claim,"Duval, Clay, Nassau (plus Alachua, Baker, Bradford, Flagler, Gilchrist, Levy, Putnam, St. Johns, Union)",draft,https://feedingnefl.org/find-food-now/
+svc-research-4648d4233f1bc3112ea08be1,12035,regional_named_claim,"Duval, Clay, Nassau (plus Alachua, Baker, Bradford, Flagler, Gilchrist, Levy, Putnam, St. Johns, Union)",draft,https://feedingnefl.org/find-food-now/
+svc-research-4648d4233f1bc3112ea08be1,12041,regional_named_claim,"Duval, Clay, Nassau (plus Alachua, Baker, Bradford, Flagler, Gilchrist, Levy, Putnam, St. Johns, Union)",draft,https://feedingnefl.org/find-food-now/
+svc-research-4648d4233f1bc3112ea08be1,12075,regional_named_claim,"Duval, Clay, Nassau (plus Alachua, Baker, Bradford, Flagler, Gilchrist, Levy, Putnam, St. Johns, Union)",draft,https://feedingnefl.org/find-food-now/
+svc-research-4648d4233f1bc3112ea08be1,12107,regional_named_claim,"Duval, Clay, Nassau (plus Alachua, Baker, Bradford, Flagler, Gilchrist, Levy, Putnam, St. Johns, Union)",draft,https://feedingnefl.org/find-food-now/
+svc-research-4648d4233f1bc3112ea08be1,12109,regional_named_claim,"Duval, Clay, Nassau (plus Alachua, Baker, Bradford, Flagler, Gilchrist, Levy, Putnam, St. Johns, Union)",draft,https://feedingnefl.org/find-food-now/
+svc-research-4648d4233f1bc3112ea08be1,12125,regional_named_claim,"Duval, Clay, Nassau (plus Alachua, Baker, Bradford, Flagler, Gilchrist, Levy, Putnam, St. Johns, Union)",draft,https://feedingnefl.org/find-food-now/
+svc-research-3fa338780703e6ea51e828a7,12089,named_county_claim,Nassau,draft,https://barnabasnassau.org/get-help/
+svc-research-49965722969f98b33d837d4f,12031,qualified_unconfirmed,"Duval, Clay, Nassau (plus Baker, Flagler, St. Johns, Volusia)",draft,https://www.myeldersource.org
+svc-research-49965722969f98b33d837d4f,12019,qualified_unconfirmed,"Duval, Clay, Nassau (plus Baker, Flagler, St. Johns, Volusia)",draft,https://www.myeldersource.org
+svc-research-49965722969f98b33d837d4f,12089,qualified_unconfirmed,"Duval, Clay, Nassau (plus Baker, Flagler, St. Johns, Volusia)",draft,https://www.myeldersource.org
+svc-research-49965722969f98b33d837d4f,12003,regional_named_claim,"Duval, Clay, Nassau (plus Baker, Flagler, St. Johns, Volusia)",draft,https://www.myeldersource.org
+svc-research-49965722969f98b33d837d4f,12035,regional_named_claim,"Duval, Clay, Nassau (plus Baker, Flagler, St. Johns, Volusia)",draft,https://www.myeldersource.org
+svc-research-49965722969f98b33d837d4f,12109,regional_named_claim,"Duval, Clay, Nassau (plus Baker, Flagler, St. Johns, Volusia)",draft,https://www.myeldersource.org
+svc-research-49965722969f98b33d837d4f,12127,regional_named_claim,"Duval, Clay, Nassau (plus Baker, Flagler, St. Johns, Volusia)",draft,https://www.myeldersource.org
+svc-research-454df6ea315b038e08a168ec,12089,named_county_claim,Nassau,draft,https://www.nassaucountyfl.com/DocumentCenter/View/28730/No-Closed-Doors-Community-Resource-Guide
+svc-research-47472ed9c02a64e09d4f0b98,12109,qualified_unconfirmed,"St. Johns, Putnam (plus Flagler)",draft,https://www.ccbstaug.org/food-assistance
+svc-research-47472ed9c02a64e09d4f0b98,12107,qualified_unconfirmed,"St. Johns, Putnam (plus Flagler)",draft,https://www.ccbstaug.org/food-assistance
+svc-research-47472ed9c02a64e09d4f0b98,12035,regional_named_claim,"St. Johns, Putnam (plus Flagler)",draft,https://www.ccbstaug.org/food-assistance
+svc-research-3f8599c28bf5736e96781f5e,12107,named_county_claim,Putnam,draft,https://www.unitedway-sjc.org/resources
+svc-research-408e199bbda700ae04ee03c4,12047,named_county_claim,Hamilton,draft,https://nationwidecommunityresources.com/search-by-state/florida-county-resources/hamilton-county-resources/
+svc-research-46f0ee704d9fdaa4f60daec7,12065,named_county_claim,Jefferson,draft,https://www.agingresources.org
+svc-research-498206ba06c4f9fab408fcdd,12073,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 11 other North Florida counties)",draft,https://www.aaanf.org
+svc-research-498206ba06c4f9fab408fcdd,12129,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 11 other North Florida counties)",draft,https://www.aaanf.org
+svc-research-498206ba06c4f9fab408fcdd,12065,qualified_unconfirmed,"Leon, Wakulla, Jefferson (plus 11 other North Florida counties)",draft,https://www.aaanf.org
+svc-research-4a2ee70434809a5744d6e577,12079,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus 11 other North Florida counties)",draft,https://discoverseniorbenefits.com/benefits/florida/gadsden
+svc-research-4a2ee70434809a5744d6e577,12039,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus 11 other North Florida counties)",draft,https://discoverseniorbenefits.com/benefits/florida/gadsden
+svc-research-4a2ee70434809a5744d6e577,12077,qualified_unconfirmed,"Madison, Gadsden, Liberty (plus 11 other North Florida counties)",draft,https://discoverseniorbenefits.com/benefits/florida/gadsden
+svc-research-495b65f7b77de22b9f526963,12033,named_county_claim,Escambia,draft,https://myescambia.com
+svc-research-4b30abf38b8c963f7f530260,12043,named_county_claim,Glades,draft,https://harrychapinfoodbank.org/find-food/
+svc-research-45e908562789428e6a09949c,12043,named_county_claim,"Glades, Highlands, Hardee, DeSoto",draft,https://floridaseniorsupport.com/senior-assistance-programs/
+svc-research-45e908562789428e6a09949c,12055,named_county_claim,"Glades, Highlands, Hardee, DeSoto",draft,https://floridaseniorsupport.com/senior-assistance-programs/
+svc-research-45e908562789428e6a09949c,12049,named_county_claim,"Glades, Highlands, Hardee, DeSoto",draft,https://floridaseniorsupport.com/senior-assistance-programs/
+svc-research-45e908562789428e6a09949c,12027,named_county_claim,"Glades, Highlands, Hardee, DeSoto",draft,https://floridaseniorsupport.com/senior-assistance-programs/
+svc-research-40bdf8ecc4b49615bed7366c,12086,qualified_unconfirmed,"Miami-Dade, Broward, Monroe (plus Palm Beach)",draft,https://feedingsouthflorida.org/how-we-work/
+svc-research-40bdf8ecc4b49615bed7366c,12011,qualified_unconfirmed,"Miami-Dade, Broward, Monroe (plus Palm Beach)",draft,https://feedingsouthflorida.org/how-we-work/
+svc-research-40bdf8ecc4b49615bed7366c,12087,qualified_unconfirmed,"Miami-Dade, Broward, Monroe (plus Palm Beach)",draft,https://feedingsouthflorida.org/how-we-work/
+svc-research-40bdf8ecc4b49615bed7366c,12099,regional_named_claim,"Miami-Dade, Broward, Monroe (plus Palm Beach)",draft,https://feedingsouthflorida.org/how-we-work/
+svc-research-465809ae0aa85ab672a57a23,12087,qualified_unconfirmed,Monroe (connects to southern Miami-Dade),draft,https://www.monroecounty-fl.gov/busroutes
+svc-research-46c11a908a49c54bdabc193d,12086,named_county_claim,"Miami-Dade, Monroe",draft,https://www.careersourcesfl.com/training-occupations
+svc-research-46c11a908a49c54bdabc193d,12087,named_county_claim,"Miami-Dade, Monroe",draft,https://www.careersourcesfl.com/training-occupations
+svc-research-4146be319cb630720e92990f,12085,qualified_unconfirmed,"Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://stophunger.org/food-finder/
+svc-research-4146be319cb630720e92990f,12111,qualified_unconfirmed,"Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://stophunger.org/food-finder/
+svc-research-4146be319cb630720e92990f,12061,regional_named_claim,"Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://stophunger.org/food-finder/
+svc-research-4146be319cb630720e92990f,12093,regional_named_claim,"Martin, St. Lucie (plus Indian River and Okeechobee)",draft,https://stophunger.org/food-finder/
+svc-research-4861000a4f5c9e6a5e61c4dd,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-4861000a4f5c9e6a5e61c4dd,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://dbs.fldoe.org/information/contact.html
+svc-research-42ce3f235259776dea9bd8f9,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.hfuw.org
+svc-research-42ce3f235259776dea9bd8f9,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.hfuw.org
+svc-research-42ce3f235259776dea9bd8f9,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.hfuw.org
+svc-research-4b2411557469ab0dcfb93a71,12095,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Lake and Sumter)",draft,https://www.careersourcecentralflorida.com
+svc-research-4b2411557469ab0dcfb93a71,12117,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Lake and Sumter)",draft,https://www.careersourcecentralflorida.com
+svc-research-4b2411557469ab0dcfb93a71,12097,qualified_unconfirmed,"Orange, Seminole, Osceola (plus Lake and Sumter)",draft,https://www.careersourcecentralflorida.com
+svc-research-4b2411557469ab0dcfb93a71,12069,regional_named_claim,"Orange, Seminole, Osceola (plus Lake and Sumter)",draft,https://www.careersourcecentralflorida.com
+svc-research-4b2411557469ab0dcfb93a71,12119,regional_named_claim,"Orange, Seminole, Osceola (plus Lake and Sumter)",draft,https://www.careersourcecentralflorida.com
+svc-research-4641d5981cf0342ff3abcecb,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.findhelp.org/health-care-center-for-the-homeless-dba-orange-blossom-family-health-%2528obfh%2529--orlando-fl--vision-services/5576407798775808
+svc-research-4641d5981cf0342ff3abcecb,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.findhelp.org/health-care-center-for-the-homeless-dba-orange-blossom-family-health-%2528obfh%2529--orlando-fl--vision-services/5576407798775808
+svc-research-4641d5981cf0342ff3abcecb,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.findhelp.org/health-care-center-for-the-homeless-dba-orange-blossom-family-health-%2528obfh%2529--orlando-fl--vision-services/5576407798775808

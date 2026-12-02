@@ -1,0 +1,180 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-85e78de401e44499d42f420b,12127,named_county_claim,"Volusia, Flagler",draft,https://www.flaglercares.org/resources/
+svc-research-85e78de401e44499d42f420b,12035,named_county_claim,"Volusia, Flagler",draft,https://www.flaglercares.org/resources/
+svc-research-85d024c35127b3b011acc67f,12009,named_county_claim,Brevard,draft,https://feedhopenow.org/find-help/community-resources-brevard/
+svc-research-886118da73165f7a576d3a7a,12035,named_county_claim,Flagler,draft,https://www.flaglercounty.gov/County-Services/For-Families-and-Individuals-Emergency-Assistance/Human-Services
+svc-research-8724b3993a01dc1f1b8a0ab0,12035,named_county_claim,Flagler,draft,https://www.flaglercares.org/contact/
+svc-research-84105924c01a0ee444ea26c2,12083,qualified_unconfirmed,"Marion, Alachua, Levy (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-84105924c01a0ee444ea26c2,12001,qualified_unconfirmed,"Marion, Alachua, Levy (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-84105924c01a0ee444ea26c2,12075,qualified_unconfirmed,"Marion, Alachua, Levy (Statewide)",draft,https://www.floridahealth.gov/programs-and-services/wic/
+svc-research-80efb7a9dd7dfd5f6f3447df,12047,named_county_claim,Hamilton,draft,https://srecinc.org/service-areas/hamilton-county/
+svc-research-87999d25b52ce8dd4069aa5c,12047,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus Columbia and Union)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-87999d25b52ce8dd4069aa5c,12121,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus Columbia and Union)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-87999d25b52ce8dd4069aa5c,12067,qualified_unconfirmed,"Hamilton, Suwannee, Lafayette (plus Columbia and Union)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-87999d25b52ce8dd4069aa5c,12023,regional_named_claim,"Hamilton, Suwannee, Lafayette (plus Columbia and Union)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-87999d25b52ce8dd4069aa5c,12125,regional_named_claim,"Hamilton, Suwannee, Lafayette (plus Columbia and Union)",draft,https://careersourcenorthflorida.com/career-services/find-a-job/community-resources/
+svc-research-841b935afdfcaf4361202cf5,12123,named_county_claim,Taylor,draft,https://www.taylorcountygov.com/residents/information_for_residents/there_are_many_community_organizations_dedicated_to_serving_the_residents_of_taylor_county_and_the_surrounding_communities.php
+svc-research-823ea141f415da033d2a05c2,12039,qualified_unconfirmed,Gadsden (plus Leon and Wakulla),draft,https://www.careersourcecapitalregion.com/
+svc-research-823ea141f415da033d2a05c2,12073,regional_named_claim,Gadsden (plus Leon and Wakulla),draft,https://www.careersourcecapitalregion.com/
+svc-research-823ea141f415da033d2a05c2,12129,regional_named_claim,Gadsden (plus Leon and Wakulla),draft,https://www.careersourcecapitalregion.com/
+svc-research-827401780cb3451474fb6bef,12037,qualified_unconfirmed,"Franklin, Gulf, Calhoun (plus 11 other North Florida counties)",draft,https://floridaseniorsupport.com/directory/gulf-county-senior-citizens-association-port-st-joe-wewahitchka-cce-adi-hce-lead-agency/
+svc-research-827401780cb3451474fb6bef,12045,qualified_unconfirmed,"Franklin, Gulf, Calhoun (plus 11 other North Florida counties)",draft,https://floridaseniorsupport.com/directory/gulf-county-senior-citizens-association-port-st-joe-wewahitchka-cce-adi-hce-lead-agency/
+svc-research-827401780cb3451474fb6bef,12013,qualified_unconfirmed,"Franklin, Gulf, Calhoun (plus 11 other North Florida counties)",draft,https://floridaseniorsupport.com/directory/gulf-county-senior-citizens-association-port-st-joe-wewahitchka-cce-adi-hce-lead-agency/
+svc-research-814afda81727f8c5606851be,12013,named_county_claim,Calhoun,draft,https://www.calhouncountygov.com
+svc-research-8751a75bad39996f03030e3f,12063,named_county_claim,Jackson,draft,https://www.fdot.gov/ctd/community-transportation-coordinators
+svc-research-82044ab94d63141db01e04ef,12131,named_county_claim,Walton,draft,https://waltonchc.org/community-resources/
+svc-research-898f3fbf2e449ded3fbd60b8,12113,named_county_claim,Santa Rosa,draft,https://www.santarosa.fl.gov/490/Transit
+svc-research-84a66bb33d12bce3d072715b,12033,named_county_claim,"Escambia, Santa Rosa",draft,https://211nwfl.communityos.org/guided-search/render/ds/%7B%22service%5C%5Cservice_taxonomy%5C%5Cmodule_servicepost%22%3A%7B%22value%22%3A%5B%7B%22taxonomy_id%22%3A411155%7D%5D%2C%22operator%22%3A%5B%22contains_array%22%5D%7D%2C%22agency%5C%5Cagency_system%5C%5Cname%22%3A%7B%22value%22%3A%22VLTEST%22%2C%22operator%22%3A%5B%22notequals%22%5D%7D%7D
+svc-research-84a66bb33d12bce3d072715b,12113,named_county_claim,"Escambia, Santa Rosa",draft,https://211nwfl.communityos.org/guided-search/render/ds/%7B%22service%5C%5Cservice_taxonomy%5C%5Cmodule_servicepost%22%3A%7B%22value%22%3A%5B%7B%22taxonomy_id%22%3A411155%7D%5D%2C%22operator%22%3A%5B%22contains_array%22%5D%7D%2C%22agency%5C%5Cagency_system%5C%5Cname%22%3A%7B%22value%22%3A%22VLTEST%22%2C%22operator%22%3A%5B%22notequals%22%5D%7D%7D
+svc-research-8284595a156fd6d91da202cc,12033,named_county_claim,Escambia,draft,https://elcescambia.org/contact/
+svc-research-8240ab4505978ed4c8bf92d5,12115,named_county_claim,"Sarasota, Manatee",draft,https://www.manateechamber.com/CareerSource_Suncoast_2019.pdf
+svc-research-8240ab4505978ed4c8bf92d5,12081,named_county_claim,"Sarasota, Manatee",draft,https://www.manateechamber.com/CareerSource_Suncoast_2019.pdf
+svc-research-87bd70e784de4f947a112135,12015,qualified_unconfirmed,"Charlotte (plus Collier, Glades, Hendry, Lee)",draft,https://charlotte.floridahealth.gov/wp-content/uploads/sites/11/2026/01/CharlotteCountyFLCommunityResourceDirectory.pdf
+svc-research-87bd70e784de4f947a112135,12021,regional_named_claim,"Charlotte (plus Collier, Glades, Hendry, Lee)",draft,https://charlotte.floridahealth.gov/wp-content/uploads/sites/11/2026/01/CharlotteCountyFLCommunityResourceDirectory.pdf
+svc-research-87bd70e784de4f947a112135,12043,regional_named_claim,"Charlotte (plus Collier, Glades, Hendry, Lee)",draft,https://charlotte.floridahealth.gov/wp-content/uploads/sites/11/2026/01/CharlotteCountyFLCommunityResourceDirectory.pdf
+svc-research-87bd70e784de4f947a112135,12051,regional_named_claim,"Charlotte (plus Collier, Glades, Hendry, Lee)",draft,https://charlotte.floridahealth.gov/wp-content/uploads/sites/11/2026/01/CharlotteCountyFLCommunityResourceDirectory.pdf
+svc-research-87bd70e784de4f947a112135,12071,regional_named_claim,"Charlotte (plus Collier, Glades, Hendry, Lee)",draft,https://charlotte.floridahealth.gov/wp-content/uploads/sites/11/2026/01/CharlotteCountyFLCommunityResourceDirectory.pdf
+svc-research-895903b71d50428acee8d8ba,12093,named_county_claim,Okeechobee,draft,https://www.ourvillageokeechobee.org/
+svc-research-89d399f685764a36b7eb01d5,12061,qualified_unconfirmed,Indian River (plus Brevard),draft,https://www.thecaregivingconcierge.com/sebastian-home-safety-resources-older-adults
+svc-research-89d399f685764a36b7eb01d5,12009,regional_named_claim,Indian River (plus Brevard),draft,https://www.thecaregivingconcierge.com/sebastian-home-safety-resources-older-adults
+svc-research-864ba78862acb4088fcfe4f0,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-864ba78862acb4088fcfe4f0,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://lockleed.com/veteran-resources
+svc-research-83a36ea72b5bdad930a8ef5d,12001,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12003,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12005,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12007,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12009,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12011,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12013,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12015,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12017,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12019,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12021,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12023,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12027,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12029,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12031,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12033,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12035,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12037,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12039,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12041,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12043,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12045,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12047,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12049,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12051,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12053,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12055,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12057,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12059,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12061,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12063,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12065,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12067,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12069,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12071,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12073,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12075,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12077,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12079,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12081,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12083,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12085,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12086,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12087,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12089,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12091,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12093,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12095,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12097,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12099,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12101,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12103,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12105,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12107,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12109,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12111,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12113,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12115,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12117,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12119,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12121,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12123,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12125,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12127,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12129,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12131,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-83a36ea72b5bdad930a8ef5d,12133,statewide_claim,Statewide (All 67 Florida counties),draft,https://www.uwwf.org/211
+svc-research-85b96bfc43698c6cdcc1a872,12095,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.goodwillcfl.org
+svc-research-85b96bfc43698c6cdcc1a872,12117,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.goodwillcfl.org
+svc-research-85b96bfc43698c6cdcc1a872,12097,named_county_claim,"Orange, Seminole, Osceola",draft,https://www.goodwillcfl.org
+svc-research-8964cd7e88f2250ef46771dd,12095,named_county_claim,Orange,draft,https://www.pathlighthome.org/drop-in-center
+svc-research-82e72762ca6dae4347954602,12095,qualified_unconfirmed,"Orange, Seminole (plus Volusia)",draft,"https://www.causeiq.com/organizations/fix-it-forward,990897350/"
+svc-research-82e72762ca6dae4347954602,12117,qualified_unconfirmed,"Orange, Seminole (plus Volusia)",draft,"https://www.causeiq.com/organizations/fix-it-forward,990897350/"
+svc-research-82e72762ca6dae4347954602,12127,regional_named_claim,"Orange, Seminole (plus Volusia)",draft,"https://www.causeiq.com/organizations/fix-it-forward,990897350/"

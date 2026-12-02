@@ -1,0 +1,15 @@
+service_id,county_geoid,coverage_type,original_scope,review_status,source_url
+svc-research-fe43347c869c2c88350f82e3,12127,named_county_claim,"Volusia, Flagler",draft,https://www.flaglercares.org/resources/
+svc-research-fe43347c869c2c88350f82e3,12035,named_county_claim,"Volusia, Flagler",draft,https://www.flaglercares.org/resources/
+svc-research-fe05920ffc0bbf11b74990c3,12053,qualified_unconfirmed,Hernando (plus Pasco),draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-fe05920ffc0bbf11b74990c3,12101,regional_named_claim,Hernando (plus Pasco),draft,https://www.hernandocounty.us/living-here/housing-supportive-services/health-and-human-services/state-federal-resources/
+svc-research-ff70db190d2328103fac3366,12001,qualified_unconfirmed,"Alachua, Levy (plus Dixie, Gilchrist, Lafayette)",draft,https://namigainesville.org/resources/resource-list/
+svc-research-ff70db190d2328103fac3366,12075,qualified_unconfirmed,"Alachua, Levy (plus Dixie, Gilchrist, Lafayette)",draft,https://namigainesville.org/resources/resource-list/
+svc-research-ff70db190d2328103fac3366,12029,regional_named_claim,"Alachua, Levy (plus Dixie, Gilchrist, Lafayette)",draft,https://namigainesville.org/resources/resource-list/
+svc-research-ff70db190d2328103fac3366,12041,regional_named_claim,"Alachua, Levy (plus Dixie, Gilchrist, Lafayette)",draft,https://namigainesville.org/resources/resource-list/
+svc-research-ff70db190d2328103fac3366,12067,regional_named_claim,"Alachua, Levy (plus Dixie, Gilchrist, Lafayette)",draft,https://namigainesville.org/resources/resource-list/
+svc-research-ffbb10cd9bcd4e95bc0fd509,12107,named_county_claim,Putnam,draft,https://www.putnam-fl.gov/departments/administrative-services/veterans-services/
+svc-research-fc59f941eaaa37aee851c059,12041,named_county_claim,Gilchrist,draft,https://gilchristveterans.com/contact-us/
+svc-research-feb10ccc42c347a00d27d372,12091,named_county_claim,Okaloosa,draft,https://www.elder-services.org/
+svc-research-fd877ace5f850ba877a21770,12086,named_county_claim,"Miami-Dade, Monroe",draft,https://allianceforaging.org/providers/funded-agencies
+svc-research-fd877ace5f850ba877a21770,12087,named_county_claim,"Miami-Dade, Monroe",draft,https://allianceforaging.org/providers/funded-agencies
