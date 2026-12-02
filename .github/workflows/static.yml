@@ -23,6 +23,8 @@ jobs:
         with:
           python-version: '3.13'
       - uses: actions/configure-pages@v5
+      - name: Restore exact pinned checkout bytes
+        run: python scripts/restore-checkout-bytes.py
       - name: Build demonstration only
         run: python scripts/phase8f2.py build --mode development --out "$RUNNER_TEMP/ssf-demo"
       - uses: actions/upload-pages-artifact@v3
