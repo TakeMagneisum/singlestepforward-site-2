@@ -1,19 +1,32 @@
-name: Build production artifact (deployment disabled)
+name: Deploy SSF demonstration to Pages
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: ssf-demo-pages
+  cancel-in-progress: false
 jobs:
-  build:
+  deploy:
+    if: github.repository == 'TakeMagneisum/singlestepforward-site-2'
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - run: python scripts/phase8f2.py build --out "$RUNNER_TEMP/ssf-production"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/configure-pages@v5
+      - name: Build demonstration only
+        run: python scripts/phase8f2.py build --mode development --out "$RUNNER_TEMP/ssf-demo"
+      - uses: actions/upload-pages-artifact@v3
         with:
-          name: ssf-production-review-only
-          path: ${{ runner.temp }}/ssf-production
-          include-hidden-files: true
+          path: ${{ runner.temp }}/ssf-demo
+      - uses: actions/deploy-pages@v4
+        id: deployment
