@@ -36,8 +36,8 @@
       const hide=()=>{preview.textContent='';};
       shape.addEventListener('pointerenter',show);shape.addEventListener('pointerleave',hide);
       shape.addEventListener('focus',show);shape.addEventListener('blur',hide);
-      shape.addEventListener('click',event=>{event?.preventDefault();if(current===entry){window.location.assign(entry.href);return;}choose(entry);});
-      shape.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();choose(entry);action.focus();}});
+      shape.addEventListener('click',event=>{event?.preventDefault();if(entry.direct||current===entry){window.location.assign(entry.href);return;}choose(entry);});
+      shape.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();if(entry.direct){window.location.assign(entry.href);return;}choose(entry);action.focus();}});
       return entry;
     }
     clear.onclick=()=>{const old=current;resetSelection();old?.shape.focus();};

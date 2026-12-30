@@ -25,5 +25,18 @@ a.ssf-badge:hover{text-decoration:underline}
 .ssf-hint{font-size:.96rem;line-height:1.55}
 .ssf-urgent{display:flex!important;margin-top:.3rem}
 .discovery-card .ssf-badge{margin:.4rem 0}
-#ga-map-svg a.ssf-has:not(.has-guides):not([aria-pressed=true]):not(:hover) path{fill:#80c5b4}
+
 @media print{.ssf-feedback,.ssf-nav,.ssf-bottom a[href^=mailto]{display:none!important}.ssf-badge{color:#111!important;border-color:#333}.ssf-entry{break-inside:avoid}.ssf-icon,.ssf-tri{print-color-adjust:exact}}
+/* Same resource-card layout, with a clearly labelled warning in the heading. */
+.ssf-card-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:.65rem}
+.ssf-card-heading h3{min-width:0;overflow-wrap:anywhere;flex:1}
+.ssf-card-heading .ssf-badge{display:flex!important;flex-direction:column;align-items:center;text-align:center;max-width:7rem;padding:.25rem .35rem;border:0;background:transparent!important;font-size:.72rem;line-height:1.2;flex:none;color:var(--text)!important}
+.ssf-card-heading .ssf-badge .ssf-icon{width:2.05rem;height:1.88rem;display:grid;place-content:end center;padding:0 0 .15rem;background:#ffcc21!important;color:#171400!important;font:900 1.2rem/1 system-ui;filter:drop-shadow(0 0 .4px #191919)}
+.ssf-card-heading .ssf-badge.ssf-review .ssf-icon{background:#19574e!important;color:white!important;place-content:center}
+.resource-card.ssf-entry{background:var(--surface-raised);border-top:7px solid var(--amber);min-height:0;gap:.25rem}
+.resource-card.ssf-entry .resource-actions{margin-top:auto}
+.ssf-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))}
+.ssf-panel[hidden]{display:none!important}
+.ssf-card-heading .ssf-pending .ssf-icon{
+ clip-path:none;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 33'%3E%3Cpath d='M15.7 3.3Q18 .1 20.3 3.3L33.7 27.4Q36.2 31 31.5 31H4.5Q-.2 31 2.3 27.4Z' fill='%23ffce19' stroke='%23171717' stroke-width='2.1' stroke-linejoin='round'/%3E%3Cpath d='M18 10v10' stroke='%23171717' stroke-width='4.3' stroke-linecap='round'/%3E%3Ccircle cx='18' cy='25.2' r='2.2' fill='%23171717'/%3E%3C/svg%3E") center/contain no-repeat!important; font-size:0; padding:0;filter:none;
+}

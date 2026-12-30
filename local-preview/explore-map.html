@@ -40,7 +40,7 @@
     <p id="geometry-status" role="status" hidden></p><a class="ssf-map-search-jump" id="map-search-jump" href="#map-list-title">Search or browse guides</a>
     <div class="map-layout">
       <section id="overview-map" class="map-panel" hidden aria-labelledby="overview-title">
-        <h2 id="overview-title"></h2><p>Gold = published guides. Select a place, then select again or continue.</p>
+        <h2 id="overview-title"></h2><p>Gold = browsable local guides. Select a place to continue.</p>
         <a class="geo-skip" href="#map-list-title">Skip map shapes to guide list</a><p id="world-geo-preview" class="geo-preview"></p><svg id="overview-svg" role="group" aria-label="World or Caribbean map"></svg><div class="geo-details"><p id="world-geo-selection" role="status">Choose a place to see its guide coverage.</p><a id="world-geo-action" class="button" hidden>Continue to selected place</a><details id="world-geo-guides" hidden><summary>View matching reviewed guides</summary><ul id="world-geo-guide-list" class="geo-guide-links"></ul></details><div id="world-geo-controls" class="geo-controls" hidden><button id="world-geo-zoom" type="button">Zoom in</button><button id="world-geo-zoom-reset" type="button">Reset zoom</button><button id="world-geo-clear" type="button" hidden>Clear selected place</button></div></div>
         <details class="ssf-map-list"><summary>Browse places in a list</summary><ul id="overview-links" class="overview-links"></ul></details>
         <p class="map-credit"><a href="https://www.naturalearthdata.com/about/terms-of-use/">Made with Natural Earth.</a></p>
@@ -48,7 +48,7 @@
       <section id="us-map" class="map-panel" hidden aria-labelledby="us-map-title">
         <h2 id="us-map-title">United States</h2>
         <div id="us-map-graphic" hidden>
-          <p><span class="state-legend-swatch" aria-hidden="true"></span> Gold = published guides. Select a place, then select again or continue.</p>
+          <p><span class="state-legend-swatch" aria-hidden="true"></span> Gold = browsable local guides. Select a place to continue.</p>
           <a class="geo-skip" href="#map-list-title">Skip map shapes to guide list</a><p id="state-geo-preview" class="geo-preview"></p><svg id="us-map-svg" viewBox="0 0 900 658" role="group" aria-label="US state map"></svg><div class="geo-details"><p id="state-geo-selection" role="status">Choose a place to see its guide coverage.</p><a id="state-geo-action" class="button" hidden>Continue to selected place</a><details id="state-geo-guides" hidden><summary>View matching reviewed guides</summary><ul id="state-geo-guide-list" class="geo-guide-links"></ul></details><div id="state-geo-controls" class="geo-controls" hidden><button id="state-geo-zoom" type="button">Zoom in</button><button id="state-geo-zoom-reset" type="button">Reset zoom</button><button id="state-geo-clear" type="button" hidden>Clear selected place</button></div></div>
           <p class="map-credit">State boundaries from the <a href="https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html">U.S. Census Bureau, 2024</a>.</p>
         </div>
@@ -77,7 +77,7 @@
       <section id="ga-map" class="map-panel" hidden aria-labelledby="ga-map-title">
         <h2 id="ga-map-title">Counties and equivalents</h2>
         <p class="ssf-hint">Choose any county to browse or suggest resources. <span id="ssf-state-note"></span> <a href="review.html#key">Card status key</a></p><div id="ga-map-graphic" hidden>
-          <p><span class="state-legend-swatch" aria-hidden="true"></span> <span>Gold = published guides. Select a Florida county to browse resources.</span></p>
+          <p><span class="state-legend-swatch" aria-hidden="true"></span> <span>Gold = browsable local guides. Check each resource independently.</span></p>
           <a class="geo-skip" href="#county-search">Skip map shapes to county list</a><p id="county-geo-preview" class="geo-preview"></p><svg id="ga-map-svg" role="group" aria-label="County map"></svg><div class="geo-details"><p id="county-geo-selection" role="status">Choose a place to see its guide coverage.</p><a id="county-geo-action" class="button" hidden>Continue to selected place</a><details id="county-postal" hidden><summary>Existing guide ZIP suggestions</summary><p id="county-postal-text"></p><p>These are guide-level suggestions, not county ZIP lists. Postal delivery areas can cross county boundaries. A verified county crosswalk is not available.</p></details><details id="county-geo-guides" hidden><summary>View matching reviewed guides</summary><ul id="county-geo-guide-list" class="geo-guide-links"></ul></details><div id="county-geo-controls" class="geo-controls" hidden><button id="county-geo-zoom" type="button">Zoom in</button><button id="county-geo-zoom-reset" type="button">Reset zoom</button><button id="county-geo-clear" type="button" hidden>Clear selected place</button></div></div>
           <p class="map-credit"><a id="county-map-credit" href="https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html">County boundaries from the U.S. Census Bureau, 2024</a></p>
         </div>

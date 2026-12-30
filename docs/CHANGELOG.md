@@ -108,3 +108,7 @@ Integrated research workspace and explicit development/production artifacts; see
 ## 2026-12-30 — Private county browsing preview revision
 
 Implemented single-click Florida map navigation to a dedicated county page, using existing guide card styles with upper-right yellow triangle and accessible plain-text status. County leads remain within the prior minimized dataset. Preserved original hashed production files; generated preview lives in local-preview and is rebuildable with scripts/build-county-preview.py. Archived automated deployment workflow to avoid publishing private data inadvertently. See START-COUNTY-PREVIEW.md and research/county-preview/test-results.txt. Rollback is to retain the unchanged pinned source and discard local-preview and the new builder. Physical browser acceptance and release approval remain pending.
+
+## 2026-12-30 — Unified Florida finder presentation
+
+All 67 Florida county map shapes use the gold browsable-guide class and route to the existing finder. Added 556 pending placements as generated editions, reusing card, filtering, QR, copy, print, PDF, share and handout controls. Verification text is included in printed/shared data, and name-only leads omit contact/website actions. Preserved original pinned files and archived deployment workflow. See START-COUNTY-PREVIEW.md and current test logs in research/county-preview. Browser and release acceptance remain pending.

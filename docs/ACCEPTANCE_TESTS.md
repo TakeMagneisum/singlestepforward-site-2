@@ -131,3 +131,7 @@ Integrated research workspace and explicit development/production artifacts; see
 - Every new directory or organization lead shows the warning triangle, readable status, and correction link. Do not expose withheld candidate contact fields or assert publication approval.
 - Confirm desktop/mobile and dark/light/high contrast presentation, first click and keyboard activation, Back/Forward, deep-link refresh, and print. Browser/manual testing remains a release gate.
 - Execute research/county-preview/check.cjs within the built preview and research/county-preview/extra.py with repository and preview paths. Preserve existing immutable data and production allowlist checks.
+
+## Unified finder revision
+
+All Florida counties must use the gold guide-availability class and route to the same finder. Verify the warning remains in every unverified card and in portable content. No unconfirmed provider URLs, telephone or addresses should be generated for organization-only leads. Their copy, print, share and QR must still resolve to their own SSF card. Execute the route, finder/map, share, handout and HTTP test scripts listed in research/county-preview/README.md. Confirm mobile/desktop and actual-browser accessibility before deployment.

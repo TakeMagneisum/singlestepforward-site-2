@@ -1,18 +1,20 @@
-# Open the updated Florida map
-Extract this complete private repository and open **START.html** at its root. You can also open local-preview/index.html to begin from the updated homepage. The root index.html remains the pinned original production source.
+# Open the revised Florida guides
 
-Click any Florida county on the map once, or use the county list. This opens a county resource page. Volusia has an additional link to its existing guide. The warning triangle is in the upper-right corner of each unverified resource card and links to the status key. The 335 directory placements and 221 organization-name leads from the prior review remain visibly unverified. Unsafe and unresolved candidate contact details are withheld. Cards for other areas retain the existing navigation and any existing guides. Original resource fields and production integrity hashes remain unchanged.
+Extract the complete private repository and open START.html at the root. For a homepage-first experience open local-preview/index.html. The root index.html remains the pinned original source. The companion ready-to-open preview ZIP contains the same updated site without master research and development files.
 
-The included local-preview folder is a generated preview. Rebuild from the repository root into a new folder outside the repository:
-    
-    python scripts/build-county-preview.py --out ../ssf-county-preview
+All 67 Florida counties appear gold. Gold means the resource guide can be browsed; card-level verification is separate. Click a county or use the county list to open the normal finder. All cards support existing topic browse, ordinary situation search, details, copy card/link, QR, print/PDF, sharing and print-sheet selection. Provider contact/website buttons appear only when the relevant information exists. Name-only leads retain the SSF resource deep link and QR. The current warning triangle is always visible on every card without a recorded service check. Printed and shared text retains the verification status and independent confirmation guidance. Existing guide provenance and all 201 original protected data files are unchanged. In the preview, no additional candidate phone numbers, street addresses, hours or unconfirmed provider URLs are exposed.
 
-Or use py in Windows. Serve only the resulting preview folder for HTTP tests. Do not serve or upload the master repository. It contains private research files. Automatic deployment has been removed from this private archive; the original workflow is retained at reference/production-metadata/static-before-county-preview.yml. Do not restore it or push the master to a public repository.
+The prior Volusia guide remains accessible as an original guide. Other states retain original available guide coverage. On a local machine, QR and copy links point to the preview address, which may not resolve externally.
 
-The previous raw development build remains available for private historical analysis and is separate from the new filtered county preview. No new release authorization is implied. No live website deployment was performed.
+Rebuild by running python scripts/build-county-preview.py --out ../ssf-unified-preview from the repository root. Use py instead of python in Windows if necessary. Serve only the generated preview folder if using an HTTP server. Do not serve the private repository. Automatic deployment remains archived. No release authorization is implied.
 
-## Verification
+## Test evidence
 
-Automated DOM simulation exercised direct clicking and Enter for all 67 Florida county shapes, all 67 county page routes, 556 new resource cards, 3,487 prior resource placements and the existing finder/map/handout regressions. Existing guides remain accessible. The new card UI does not promise that hours, numbers, availability or eligibility are accurate. The mailbox links only draft email. No incoming-mail automation is connected. Actual layout, real-browser mobile/desktop interactions, translations, accessibility and factual verification remain pending.
-
-The original demo link checker reports the same pre-existing active CNAME warning in both the supplied master and this master. The built local-preview omits CNAME. The 201-file protected data baseline, data validator, original map validator and ledger validator passed. HTTP requests through a non-root project path passed for all 67 county URLs and relevant assets. The auto-deployment workflow is archived, and the original CNAME remains in the pinned source for integrity.
+- Original protected baseline, 201 files, passed.
+- Actual finder bootstrap from all three HTML entry points and representative routes passed.
+- 67 Florida shape routes, gold classes, pointer and keyboard selections passed in simulation.
+- 173 guide editions / 692 urgency combinations exercised in finder simulation, 4,043 resource placements including 556 new pending cards.
+- All 4,043 shared deep links unique. All 556 new cards have portability controls; both record types exercised copy, QR, share, print and actual PDF generation.
+- Both new card types selected together for the print sheet, including name-only link fallback.
+- Local HTTP project-subpath smoke passed for county routes.
+- Browser rendering, physical-device QR scanning, accessibility, actual mail delivery, and factual verification are pending. The baseline CNAME checker warning is unchanged; the generated preview excludes CNAME.

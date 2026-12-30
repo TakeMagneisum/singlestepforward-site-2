@@ -25,7 +25,7 @@ a.ssf-badge:hover{text-decoration:underline}
 .ssf-hint{font-size:.96rem;line-height:1.55}
 .ssf-urgent{display:flex!important;margin-top:.3rem}
 .discovery-card .ssf-badge{margin:.4rem 0}
-#ga-map-svg a.ssf-has:not(.has-guides):not([aria-pressed=true]):not(:hover) path{fill:#80c5b4}
+
 @media print{.ssf-feedback,.ssf-nav,.ssf-bottom a[href^=mailto]{display:none!important}.ssf-badge{color:#111!important;border-color:#333}.ssf-entry{break-inside:avoid}.ssf-icon,.ssf-tri{print-color-adjust:exact}}
 /* Same resource-card layout, with a clearly labelled warning in the heading. */
 .ssf-card-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:.65rem}

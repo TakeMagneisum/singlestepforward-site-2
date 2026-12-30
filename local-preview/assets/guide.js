@@ -200,13 +200,13 @@
       call.setAttribute("aria-label", "Call " + resource.title + ": " + resource.phone);
       actions.append(call);
     }
-    actions.append(makeLink(resource.source.toLowerCase().includes("official") ? "Official website ↗" : "Visit website ↗", resource.url, resource.phone && !textOnly ? "" : "primary", true));
+    if(resource.url) actions.append(makeLink(resource.pending?"Visit directory ↗":resource.source.toLowerCase().includes("official") ? "Official website ↗" : "Visit website ↗", resource.url, resource.phone && !textOnly ? "" : "primary", true));
     const details = makeElement("details", "phase5-resource-details");
     details.open = expanded.has(resource.id);
     const disclosure = makeElement("summary", "", "More details and preparation");
     disclosure.setAttribute("aria-label", "More details and preparation: " + resource.title);
     details.append(disclosure);
-    const checked = makeElement("p", "resource-check", "Guide source checked " + (area.reviewed || "date not supplied") + " · Confirm current hours, requirements, and availability.");
+    const checked = makeElement("p", "resource-check", (area.pendingCounty?"Not yet verified by SSF":"Guide review date: "+(area.reviewed||"date not supplied")) + " · Confirm current hours, requirements, and availability.");
     if (resource.sourceCheckedOn) details.append(makeElement("p", "resource-check", "Service source checked: " + resource.sourceCheckedOn));
     if (resource.sourceUrl) details.append(makeLink("Service source ↗", resource.sourceUrl, "", true));
     if (resource.serviceAreaCheckedOn) details.append(makeElement("p", "resource-check", "Service-area source checked: " + resource.serviceAreaCheckedOn));
@@ -226,7 +226,7 @@
     if (resource.urgent) card.append(makeElement("p", "phase5-urgent-label", "Urgent support"));
     card.append(summary, next, contact, actions, checked, details);
     if(window.SSFStatus)card.append(window.SSFStatus.report(area,resource));
-    card.append(makeElement("p", "phase6-print-url", "Website: " + resource.url));
+    if(resource.url)card.append(makeElement("p", "phase6-print-url", "Website: " + resource.url));
     if (window.SSFHandout) card.append(window.SSFHandout.choice(area, resource));
     if (window.SSFResourceShare) window.SSFResourceShare.attach(card, area, resource);
     currentCards.push({resource, details, disclosure});

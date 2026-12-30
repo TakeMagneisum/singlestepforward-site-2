@@ -230,6 +230,7 @@
     byId("us-map-graphic").hidden = false;
   }
 
+  function countyPage(code){return 'find-help.html?area=fl-'+encodeURIComponent(code);}
   function countyURL(code) {
     return stateURL(selectedState) + "&county=" + code;
   }
@@ -240,12 +241,12 @@
     byId("county-links").replaceChildren(...matches.map(([code, name]) => {
       const item = document.createElement("li");
       const link = document.createElement("a");
-      link.href = countyURL(code);
+      link.href = window.SSFCountyDirectory?.[code]?countyPage(code):countyURL(code);
       link.textContent = name;
       if (code === selectedCounty) link.setAttribute("aria-current", "location");
       const count = document.createElement("span");
       const ids=guidesForCounty(code);
-      count.textContent = guideCount(ids.length);
+      count.textContent = window.SSFCountyDirectory?.[code]?'Browse local guide':guideCount(ids.length);
       item.append(link, count);
       if(ids.length===1){const direct=document.createElement("a");direct.href=route(ids[0]);direct.textContent=tr("Open local guide","Abrir guía local");item.append(direct);}
       return item;
@@ -268,23 +269,24 @@
     for (const [code, name] of countyEntries) {
       if (!paths[code]) continue;
       const link = element("a");
-      link.setAttribute("href", countyURL(code));
+      link.setAttribute("href", window.SSFCountyDirectory?.[code]?countyPage(code):countyURL(code));
       link.setAttribute("tabindex", "-1");
       const count = guidesForCounty(code).length;
       if (count) link.setAttribute("class", "has-guides");
+      if (window.SSFCountyDirectory?.[code]) link.setAttribute('class','has-guides');
       if (code === selectedCounty) link.setAttribute("aria-current", "location");
       const title = element("title");
-      title.textContent = name + " · " + guideCount(count);
+      title.textContent = name + " · " + (window.SSFCountyDirectory?.[code]?"Browse local guide":guideCount(count));
       const shape = element("path");
       shape.setAttribute("d", paths[code]);
       shape.setAttribute("fill-rule", "evenodd");
       link.append(title, shape);
       const ids=guidesForCounty(code);
-      const entry=control?.register(link,{label:name,count,parent:states[selectedState]+', United States',href:ids.length===1?route(ids[0]):countyURL(code),actionLabel:ids.length===1?tr('Open local guide','Abrir guía local'):undefined,guides:ids.map(id=>[id,registry[id].label]),note:countyScopeNote(code)||'County ZIP list not available',onChoose:()=>showPostal(code)});
+      const entry=control?.register(link,{label:name,count:window.SSFCountyDirectory?.[code]?Math.max(1,count):count,parent:states[selectedState]+', United States',href:window.SSFCountyDirectory?.[code]?countyPage(code):ids.length===1?route(ids[0]):countyURL(code),direct:!!window.SSFCountyDirectory?.[code],actionLabel:window.SSFCountyDirectory?.[code]?tr('Browse county resources','Ver recursos del condado'):ids.length===1?tr('Open local guide','Abrir guía local'):undefined,guides:ids.map(id=>[id,registry[id].label]),note:countyScopeNote(code)||'County ZIP list not available',onChoose:()=>{showPostal(code);window.SSFStatus?.county(code,name,selectedState)}});
       if(code===selectedCounty && entry){control.choose(entry);showPostal(code);}
       map.append(link);
     }
-    if(control){const clear=byId('county-geo-clear'), clearSelection=clear.onclick;clear.onclick=()=>{clearSelection();postal.hidden=true;};}
+    if(control){const clear=byId('county-geo-clear'), clearSelection=clear.onclick;clear.onclick=()=>{clearSelection();postal.hidden=true;window.SSFStatus?.county(selectedCounty,counties[selectedCounty],selectedState);};}
     byId("ga-map-graphic").hidden = false;
   }
 
@@ -372,6 +374,9 @@
     }
     byId("county-unavailable").hidden = !selectedState || hasCountyCatalog;
     byId("county-discovery").hidden = !selectedCounty;
+    const note=byId('ssf-state-note');
+    if(note)note.textContent=selectedState==='FL'?(window.SSFCountyDirectory?'All 67 Florida counties have browsable guides. Verification is shown on each card.':'Directory data could not load. Reload to retry.'):'';
+    window.SSFStatus?.county(selectedCounty,counties[selectedCounty],selectedState);
     if (selectedCounty) {
       const place = counties[selectedCounty]+", "+states[selectedState]+", United States";
       byId("county-discovery-place").textContent = place;
@@ -544,5 +549,6 @@
   document.addEventListener("DOMContentLoaded", () => {
     readURL();
     render();
+    if(selectedCounty && (!location.hash||location.hash==='#county-cards')) window.addEventListener('load',()=>{const p=byId('county-cards');p.focus();p.scrollIntoView();},{once:true});
   }, { once: true });
 })();

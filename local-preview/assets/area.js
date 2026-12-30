@@ -71,11 +71,11 @@
     document.title = "Find Help in " + area.label + " | Single Step Forward";
     document.querySelector('meta[name="description"]')?.setAttribute(
       "content",
-      "Find trusted local and official help in " + area.label + " for food, housing, health, work, family needs, animals, safety, and more."
+      "Find local resource starting points in " + area.label + " for food, housing, health, work, family needs, animals, safety, and more."
     );
     document.querySelector('meta[property="og:description"]')?.setAttribute(
       "content",
-      "Source-checked local starting points for " + area.label + "."
+      "Local starting points requiring independent confirmation for " + area.label + "."
     );
 
     const canonical = document.querySelector('link[rel="canonical"]');
@@ -183,6 +183,9 @@
         });
       });
 
+      if(area.pendingCounty&&area.id==='fl-12127'){
+        const a=document.createElement('a');a.href='find-help.html?area=volusia';a.textContent='Open the existing Volusia guide';document.querySelector('[data-area-scope-note]')?.parentNode?.append(a);
+      }
       const scopeNote = document.querySelector("[data-area-scope-note]");
       if (scopeNote) {
         scopeNote.textContent = [area.jurisdictionNote, area.coverageNote].filter(Boolean).join(" ");
@@ -201,7 +204,7 @@
       if (areaInput && !areaInput.value) areaInput.placeholder = area.label + " or another area";
 
       const usJurisdiction = ["US", "PR"].includes(area.country);
-      document.querySelectorAll("[data-us-referral]").forEach(element => element.hidden = !usJurisdiction);
+      document.querySelectorAll("[data-us-referral]").forEach(element => element.hidden = !usJurisdiction || !!area.pendingCounty);
       // Existing US/Puerto Rico routes are retained only after a guide has loaded.
       const emergency = area.emergency || (usJurisdiction ? {
         call:"911", callLabel:"Call 911", description:"For an active emergency, serious injury, fire, crime in progress, or immediate threat.",

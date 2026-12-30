@@ -1,0 +1,1 @@
+(()=>{const q=new URLSearchParams(location.search),id=q.get('county');if(q.get('state')==='FL'&&window.SSFCountyDirectory?.[id]){location.replace('find-help.html?area=fl-'+encodeURIComponent(id));}else document.getElementById('county-error').textContent='County resources could not load. Return to the Florida map and select a county.';})();

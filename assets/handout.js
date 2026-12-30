@@ -96,6 +96,7 @@
     const {area, resource} = catalog.get(key);
     const article = element("article", "", "sheet-entry");
     const details = element("div");
+    if(window.SSFStatus)details.append(window.SSFStatus.badge(resource.sourceCheckedOn?'review':'pending',true));
     details.append(element("h2", resource.title), element("p", area.label + (resource.scope && resource.scope !== area.label ? " · " + resource.scope : ""), "sheet-meta"));
     details.append(element("p", "Source type: " + resource.source, "sheet-meta"));
     if (resource.urgent) details.append(element("p", "Urgent support", "sheet-meta"));
@@ -109,10 +110,11 @@
     for (const [label, value] of [["Service source", resource.sourceUrl], ["Service source checked", resource.sourceCheckedOn], ["Service-area source", resource.serviceAreaSource], ["Service-area source checked", resource.serviceAreaCheckedOn]]) {
       if (value) details.append(element("p", label + ": " + value));
     }
-    const link = element("a", resource.url);
-    link.href = resource.url;
+    const target=resource.url||(window.SSFResourceShare?window.SSFResourceShare.linkFor(area,resource):new URL("../find-help.html?area="+encodeURIComponent(area.id)+"#resource-"+encodeURIComponent(resource.id),assetRoot).href);
+    const link = element("a",resource.url||"Open this SSF research lead");
+    link.href = target;
     link.rel = "noreferrer noopener";
-    details.append(link, element("p", "Guide source check: " + area.reviewed + " · Confirm current requirements and availability.", "sheet-meta"));
+    details.append(link, element("p", (resource.sourceCheckedOn?"Service source checked. ":"Not yet verified by SSF. ")+"Guide review: " + area.reviewed + " · Confirm current requirements and availability.", "sheet-meta"));
     const remove = element("button", "Remove", "sheet-remove");
     remove.type = "button";
     remove.setAttribute("aria-label", "Remove " + resource.title);
@@ -125,7 +127,7 @@
       else next.querySelector("button").focus();
     });
     details.append(remove);
-    article.append(details, qrLink(resource.url, "Open " + resource.title));
+    article.append(details, qrLink(target, "Open " + resource.title));
     return article;
   }
 

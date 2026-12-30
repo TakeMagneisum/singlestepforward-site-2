@@ -1,0 +1,1 @@
+Actual HTML script order and area bootstrap passed for all three finder entry points and representative routes.

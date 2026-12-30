@@ -1,0 +1,2 @@
+Phase 6 handout: cross-guide ordered pairs, persisted-page refresh of selection, missing QR fallback, blocked storage in-memory state and isolated clear. Simulated DOM.
+New referral and name-only lead selected together; handout preserves warning and QR/link fallback.

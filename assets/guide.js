@@ -200,13 +200,13 @@
       call.setAttribute("aria-label", "Call " + resource.title + ": " + resource.phone);
       actions.append(call);
     }
-    actions.append(makeLink(resource.source.toLowerCase().includes("official") ? "Official website ↗" : "Visit website ↗", resource.url, resource.phone && !textOnly ? "" : "primary", true));
+    if(resource.url) actions.append(makeLink(resource.pending?"Visit directory ↗":resource.source.toLowerCase().includes("official") ? "Official website ↗" : "Visit website ↗", resource.url, resource.phone && !textOnly ? "" : "primary", true));
     const details = makeElement("details", "phase5-resource-details");
     details.open = expanded.has(resource.id);
     const disclosure = makeElement("summary", "", "More details and preparation");
     disclosure.setAttribute("aria-label", "More details and preparation: " + resource.title);
     details.append(disclosure);
-    const checked = makeElement("p", "resource-check", "Guide source checked " + (area.reviewed || "date not supplied") + " · Confirm current hours, requirements, and availability.");
+    const checked = makeElement("p", "resource-check", (area.pendingCounty?"Not yet verified by SSF":"Guide review date: "+(area.reviewed||"date not supplied")) + " · Confirm current hours, requirements, and availability.");
     if (resource.sourceCheckedOn) details.append(makeElement("p", "resource-check", "Service source checked: " + resource.sourceCheckedOn));
     if (resource.sourceUrl) details.append(makeLink("Service source ↗", resource.sourceUrl, "", true));
     if (resource.serviceAreaCheckedOn) details.append(makeElement("p", "resource-check", "Service-area source checked: " + resource.serviceAreaCheckedOn));
@@ -222,10 +222,11 @@
     const reportText = ["Resource: " + resource.title, "Guide: " + (area.label || "Reviewed guide"), "Page type: local resource directory", "Issue: ", "Official source (optional): "].join("\n");
     details.append(makeLink("Report an issue", "mailto:feedback@singlestepforward.com?subject=" + encodeURIComponent("SSF resource correction") + "&body=" + encodeURIComponent(reportText), "report-resource", false));
     details.addEventListener("toggle", () => { if (!currentCards.some(item => item.details === details)) return; if (details.open) expanded.add(resource.id); else expanded.delete(resource.id); });
-    card.append(heading, sourceRow, topics);
+    const titleRow=makeElement('div','ssf-card-heading');titleRow.append(heading,window.SSFStatus?.badge(resource.sourceCheckedOn?'review':'pending') || makeElement('strong','','⚠ Check this listing'));card.append(titleRow, sourceRow, topics);
     if (resource.urgent) card.append(makeElement("p", "phase5-urgent-label", "Urgent support"));
     card.append(summary, next, contact, actions, checked, details);
-    card.append(makeElement("p", "phase6-print-url", "Website: " + resource.url));
+    if(window.SSFStatus)card.append(window.SSFStatus.report(area,resource));
+    if(resource.url)card.append(makeElement("p", "phase6-print-url", "Website: " + resource.url));
     if (window.SSFHandout) card.append(window.SSFHandout.choice(area, resource));
     if (window.SSFResourceShare) window.SSFResourceShare.attach(card, area, resource);
     currentCards.push({resource, details, disclosure});
@@ -252,7 +253,7 @@
       const fragment = document.createDocumentFragment();
       sorted.forEach(resource => fragment.append(resourceCard(resource)));
       grid.append(fragment);
-      count.textContent = message || sorted.length + " source-checked resources";
+      count.textContent = message || sorted.length + " local resources";
     }
     if (controls) controls.hidden = !sorted.length;
   }
@@ -287,7 +288,7 @@
     const filtered = activeCategories.size ? resources.filter(resource => resource.categories.some(c => activeCategories.has(c))) : resources;
     answerPanel.hidden = true;
     answerPanel.classList.remove("urgent-answer");
-    render(filtered, filtered.length + " source-checked resources");
+    render(filtered, filtered.length + " local resources");
     updateSummary();
     if (shouldScroll) document.querySelector("#all-resources").scrollIntoView({ behavior: "auto", block: "start" });
   }

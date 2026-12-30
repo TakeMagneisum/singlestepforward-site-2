@@ -8,7 +8,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Find trusted local and official help for food, housing, health, work, family needs, animals, safety, and more.">
   <meta name="theme-color" content="#0b2d2b">
-  <title>Find Help | Single Step Forward</title>
+  <title>Find Help | Single Step Forward</title><link rel="stylesheet" href="../assets/status.css"><script src="../assets/status.js" defer></script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css?v=phase4">
   <script src="colorado-resources.js?v=20261118-4" defer></script>
@@ -18,7 +18,7 @@
   <script src="city-resources.js?v=20261123-ga" defer></script>
   <script src="expanded-editions.js?v=20261118-4" defer></script>
   <script src="resources.js?v=20261123-travel" defer></script>
-  <script src="area.js?v=phase6" defer></script>
+  <script src="../assets/county-editions.js" defer></script><script src="area.js?v=phase6" defer></script>
   <script src="urgent.js?v=20261118-4" defer></script>
   <link rel="stylesheet" href="handout.css?v=phase6">
   <script src="vendor/qr.js?v=20261118-4" defer></script>
@@ -176,13 +176,13 @@
 <option value="nz-hamilton-metro">Hamilton metropolitan area</option>
 <option value="nz-tauranga-metro">Tauranga metropolitan area</option>
 <option value="nz-dunedin-metro">Dunedin metropolitan area</option>
-</select>
+<option value="fl-12001">Alachua County, Florida</option><option value="fl-12003">Baker County, Florida</option><option value="fl-12005">Bay County, Florida</option><option value="fl-12007">Bradford County, Florida</option><option value="fl-12009">Brevard County, Florida</option><option value="fl-12011">Broward County, Florida</option><option value="fl-12013">Calhoun County, Florida</option><option value="fl-12015">Charlotte County, Florida</option><option value="fl-12017">Citrus County, Florida</option><option value="fl-12019">Clay County, Florida</option><option value="fl-12021">Collier County, Florida</option><option value="fl-12023">Columbia County, Florida</option><option value="fl-12027">DeSoto County, Florida</option><option value="fl-12029">Dixie County, Florida</option><option value="fl-12031">Duval County, Florida</option><option value="fl-12033">Escambia County, Florida</option><option value="fl-12035">Flagler County, Florida</option><option value="fl-12037">Franklin County, Florida</option><option value="fl-12039">Gadsden County, Florida</option><option value="fl-12041">Gilchrist County, Florida</option><option value="fl-12043">Glades County, Florida</option><option value="fl-12045">Gulf County, Florida</option><option value="fl-12047">Hamilton County, Florida</option><option value="fl-12049">Hardee County, Florida</option><option value="fl-12051">Hendry County, Florida</option><option value="fl-12053">Hernando County, Florida</option><option value="fl-12055">Highlands County, Florida</option><option value="fl-12057">Hillsborough County, Florida</option><option value="fl-12059">Holmes County, Florida</option><option value="fl-12061">Indian River County, Florida</option><option value="fl-12063">Jackson County, Florida</option><option value="fl-12065">Jefferson County, Florida</option><option value="fl-12067">Lafayette County, Florida</option><option value="fl-12069">Lake County, Florida</option><option value="fl-12071">Lee County, Florida</option><option value="fl-12073">Leon County, Florida</option><option value="fl-12075">Levy County, Florida</option><option value="fl-12077">Liberty County, Florida</option><option value="fl-12079">Madison County, Florida</option><option value="fl-12081">Manatee County, Florida</option><option value="fl-12083">Marion County, Florida</option><option value="fl-12085">Martin County, Florida</option><option value="fl-12086">Miami-Dade County, Florida</option><option value="fl-12087">Monroe County, Florida</option><option value="fl-12089">Nassau County, Florida</option><option value="fl-12091">Okaloosa County, Florida</option><option value="fl-12093">Okeechobee County, Florida</option><option value="fl-12095">Orange County, Florida</option><option value="fl-12097">Osceola County, Florida</option><option value="fl-12099">Palm Beach County, Florida</option><option value="fl-12101">Pasco County, Florida</option><option value="fl-12103">Pinellas County, Florida</option><option value="fl-12105">Polk County, Florida</option><option value="fl-12107">Putnam County, Florida</option><option value="fl-12113">Santa Rosa County, Florida</option><option value="fl-12115">Sarasota County, Florida</option><option value="fl-12117">Seminole County, Florida</option><option value="fl-12109">St. Johns County, Florida</option><option value="fl-12111">St. Lucie County, Florida</option><option value="fl-12119">Sumter County, Florida</option><option value="fl-12121">Suwannee County, Florida</option><option value="fl-12123">Taylor County, Florida</option><option value="fl-12125">Union County, Florida</option><option value="fl-12127">Volusia County, Florida</option><option value="fl-12129">Wakulla County, Florida</option><option value="fl-12131">Walton County, Florida</option><option value="fl-12133">Washington County, Florida</option></select>
               </span>
               <button class="button area-open-button" type="button" data-area-open>Open guide</button>
             </div>
           </div>
         </div>
-        <p class="location-context viewing-context"><strong>Viewing: <span data-area-label>Local guide not loaded</span></strong><br>Source checked <span data-area-review-date>not loaded</span></p>
+        <p class="location-context viewing-context"><strong>Viewing: <span data-area-label>Local guide not loaded</span></strong><br>Review status <span data-area-review-date>not loaded</span></p>
       </div>
     </details>
   </header>
@@ -203,7 +203,7 @@
             <span class="guide-avatar" aria-hidden="true"><img src="dawn-portait.png" alt="" width="300" height="300" decoding="async"></span>
             <div>
               <h2 id="guide-title">Dawn’s next-step guide</h2>
-              <p>Friendly direction from a source-checked local directory.</p>
+              <p>Friendly direction from a local resource directory.</p>
             </div>
           </div>
           <span class="privacy-pill"><img src="icon-private-device.webp" alt="" width="150" height="150" aria-hidden="true">Private on this device</span>
@@ -235,11 +235,11 @@
       <aside class="urgent-cards" aria-label="Urgent help"><p>Numbers apply to the selected guide, not necessarily your current location. If elsewhere, contact local emergency services.</p>
         <a class="urgent-card" data-emergency-card>
           <span>Immediate danger</span>
-          <div><strong data-emergency-label>Contact local emergency services</strong><p data-emergency-description>For an active emergency, serious injury, fire, crime in progress, or immediate threat.</p></div>
+          <div><strong data-emergency-label>Contact local emergency services</strong><p data-emergency-description>For an active emergency, serious injury, fire, crime in progress, or immediate threat.</p><small class="ssf-badge ssf-urgent ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Unverified · check region</small></div>
         </a>
         <a class="urgent-card" data-crisis-card>
           <span>Mental health or suicide crisis</span>
-          <div><strong data-crisis-label>Contact local crisis support</strong><p data-crisis-description>Confirm the appropriate crisis service for your location.</p></div>
+          <div><strong data-crisis-label>Contact local crisis support</strong><p data-crisis-description>Confirm the appropriate crisis service for your location.</p><small class="ssf-badge ssf-urgent ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Unverified · check region</small></div>
         </a>
       </aside>
     </section>
@@ -248,7 +248,7 @@
       <span class="answer-mark" aria-hidden="true">D</span>
       <div class="answer-copy">
         <strong id="answer-title">Here are a few good places to start.</strong>
-        <p id="answer-text">Dawn matched your words to the source-checked directory below.</p>
+        <p id="answer-text">Dawn matched your words to the local directory below.</p>
         <p class="answer-direction" id="answer-direction">Your matching resources are directly below this message.</p>
       </div>
       <div class="answer-actions">
@@ -277,7 +277,7 @@
     <section id="all-resources" class="section shell directory-section" aria-labelledby="directory-title">
       <div class="directory-head">
         <div>
-          <h2 id="directory-title" tabindex="-1">Source-checked local resources</h2>
+          <h2 id="directory-title" tabindex="-1">Local resources</h2>
         </div>
         <div class="directory-actions"><a href="../before-you-call.html">Before you call or visit</a>
           <a href="../before-you-travel.html">Before you travel</a>
@@ -311,7 +311,7 @@
       </div>
 
       <div class="results-meta">
-        <p id="results-count" role="status" aria-live="polite">Loading source-checked resources…</p>
+        <p id="results-count" role="status" aria-live="polite">Loading local resources…</p>
         <button class="clear-button" id="clear-filters" type="button" hidden>Clear search and filters</button>
       </div>
 
@@ -322,7 +322,7 @@
       <div id="phase5-controls" class="phase5-controls" hidden><button type="button" id="phase5-expand">Expand all details</button><button type="button" id="phase5-collapse">Collapse all details</button><button type="button" id="phase5-layout" aria-pressed="false">List layout</button></div>
       <p class="ssf-portability-note directory-copy-note">Copy, share or print public resource details only when safe. Clipboard history, messages and printouts may remain on your device. <a href="../learn/digital-safety">Digital safety guidance</a> (English).</p>
       <p id="ssf-resource-link-status" role="status" hidden></p>
-<div class="resource-grid" id="resource-grid"></div>
+<p class="ssf-hint">Details can change. Check each listing independently. <a href="../review.html#key">Card status key</a></p><div class="resource-grid" id="resource-grid"></div>
 
       <div class="back-to-topics-wrap">
         <a class="button button-quiet button-small" href="#topic-filters">Back to topics <span aria-hidden="true">↑</span></a>
@@ -337,7 +337,7 @@
       </noscript>
 
       <div class="public-note">
-        <article class="notice-card alerts" data-area-only="liberty" hidden>
+        <article class="notice-card alerts" data-area-only="liberty" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Weather & public notices</p>
           <h2>Check the source before the storm.</h2>
           <p>This prototype does not show live alerts. Use official county and National Weather Service pages for evacuation, severe weather, freeze, school, and public-safety updates.</p>
@@ -347,7 +347,7 @@
             <a href="https://www.ready.gov/" target="_blank" rel="noopener noreferrer">Prepare at Ready.gov ↗</a>
           </div>
         </article>
-        <article class="notice-card scams" data-area-only="liberty" hidden>
+        <article class="notice-card scams" data-area-only="liberty" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Scam warning</p>
           <h2>Pause before you pay or share.</h2>
           <p>Government agencies and legitimate aid programs should not require gift cards, cryptocurrency, wire transfers, or your password to release benefits. Use a phone number from an official website—not one from an unexpected message.</p>
@@ -356,7 +356,7 @@
             <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">Report fraud to the FTC ↗</a>
           </div>
         </article>
-        <article class="notice-card alerts" data-area-only="dallas" hidden>
+        <article class="notice-card alerts" data-area-only="dallas" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Weather & public notices</p>
           <h2>Check the source before the storm.</h2>
           <p>This prototype does not show live alerts. Dallas County contains several cities, so check both your municipality and the National Weather Service for severe weather, freeze, evacuation, and public-safety updates.</p>
@@ -366,7 +366,7 @@
             <a href="https://www.ready.gov/" target="_blank" rel="noopener noreferrer">Prepare at Ready.gov ↗</a>
           </div>
         </article>
-        <article class="notice-card scams" data-area-only="dallas" hidden>
+        <article class="notice-card scams" data-area-only="dallas" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Scam warning</p>
           <h2>Pause before you pay or share.</h2>
           <p>Government agencies and legitimate aid programs should not require gift cards, cryptocurrency, wire transfers, or your password to release benefits. Use a phone number from an official website—not one from an unexpected message.</p>
@@ -375,7 +375,7 @@
             <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">Report fraud to the FTC ↗</a>
           </div>
         </article>
-        <article class="notice-card alerts" data-area-only="wake" hidden>
+        <article class="notice-card alerts" data-area-only="wake" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Weather & public notices</p>
           <h2>Check the source before the storm.</h2>
           <p>This prototype does not show live alerts. Wake County contains several municipalities, so use county emergency notifications and the National Weather Service for severe weather, flooding, freeze, evacuation, and public-safety updates.</p>
@@ -385,7 +385,7 @@
             <a href="https://www.readync.gov/" target="_blank" rel="noopener noreferrer">Prepare with ReadyNC ↗</a>
           </div>
         </article>
-        <article class="notice-card scams" data-area-only="wake" hidden>
+        <article class="notice-card scams" data-area-only="wake" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Scam warning</p>
           <h2>Pause before you pay or share.</h2>
           <p>Government agencies and legitimate aid programs should not require gift cards, cryptocurrency, wire transfers, or your password to release benefits. Use a phone number from an official website—not one from an unexpected message.</p>
@@ -394,7 +394,7 @@
             <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">Report fraud to the FTC ↗</a>
           </div>
         </article>
-        <article class="notice-card alerts" data-area-only="volusia" hidden>
+        <article class="notice-card alerts" data-area-only="volusia" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Weather & public notices</p>
           <h2>Check the source before the storm.</h2>
           <p>This prototype does not show live alerts. Register for countywide and city-specific notices, and use the National Weather Service for hurricanes, wildfire, flooding, extreme heat, rip currents, evacuation, and public-safety updates.</p>
@@ -404,7 +404,7 @@
             <a href="https://www.floridadisaster.org/planprepare/" target="_blank" rel="noopener noreferrer">Prepare with Florida Disaster ↗</a>
           </div>
         </article>
-        <article class="notice-card scams" data-area-only="volusia" hidden>
+        <article class="notice-card scams" data-area-only="volusia" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Scam warning</p>
           <h2>Pause before you pay or share.</h2>
           <p>Government agencies and legitimate aid programs should not require gift cards, cryptocurrency, wire transfers, or your password to release benefits. Use a phone number from an official website—not one from an unexpected message.</p>
@@ -413,7 +413,7 @@
             <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">Report fraud to the FTC ↗</a>
           </div>
         </article>
-        <article class="notice-card alerts" data-area-only="denver" hidden>
+        <article class="notice-card alerts" data-area-only="denver" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Weather & public notices</p>
           <h2>Check the source before the storm.</h2>
           <p>This prototype does not show live alerts. Keep Wireless Emergency Alerts enabled and use official Denver and National Weather Service sources for wildfire, snow, severe weather, flooding, extreme heat, evacuation, and public-safety updates.</p>
@@ -423,7 +423,7 @@
             <a href="https://dhsem.colorado.gov/readyco" target="_blank" rel="noopener noreferrer">Prepare with ReadyColorado ↗</a>
           </div>
         </article>
-        <article class="notice-card scams" data-area-only="denver" hidden>
+        <article class="notice-card scams" data-area-only="denver" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Scam warning</p>
           <h2>Pause before you pay or share.</h2>
           <p>Government agencies and legitimate aid programs should not require gift cards, cryptocurrency, wire transfers, or your password to release benefits. Use a phone number from an official website—not one from an unexpected message.</p>
@@ -432,7 +432,7 @@
             <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">Report fraud to the FTC ↗</a>
           </div>
         </article>
-        <article class="notice-card alerts" data-area-only="elpaso" hidden>
+        <article class="notice-card alerts" data-area-only="elpaso" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Weather & public notices</p>
           <h2>Check the source before the storm.</h2>
           <p>This prototype does not show live alerts. Register for Peak Alerts and use official emergency-management and National Weather Service sources for wildfire, flash flooding, snow, severe weather, evacuation, and public-safety updates.</p>
@@ -442,7 +442,7 @@
             <a href="https://www.elpasoco.com/ready/" target="_blank" rel="noopener noreferrer">Prepare with EPC Ready ↗</a>
           </div>
         </article>
-        <article class="notice-card scams" data-area-only="elpaso" hidden>
+        <article class="notice-card scams" data-area-only="elpaso" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Scam warning</p>
           <h2>Pause before you pay or share.</h2>
           <p>Government agencies and legitimate aid programs should not require gift cards, cryptocurrency, wire transfers, or your password to release benefits. Use a phone number from an official website—not one from an unexpected message.</p>
@@ -451,7 +451,7 @@
             <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">Report fraud to the FTC ↗</a>
           </div>
         </article>
-        <article class="notice-card alerts" data-area-only="plymouth" hidden>
+        <article class="notice-card alerts" data-area-only="plymouth" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Weather & public notices</p>
           <h2>Check the source before the storm.</h2>
           <p>This prototype does not show live alerts. Plymouth County includes many municipalities, so check your town’s notices as well as state and National Weather Service sources for coastal flooding, hurricanes, winter weather, extreme heat, road conditions, and local emergencies.</p>
@@ -461,7 +461,7 @@
             <a href="https://www.mass.gov/info-details/be-informed-and-receive-emergency-alerts" target="_blank" rel="noopener noreferrer">Choose local alert sources ↗</a>
           </div>
         </article>
-        <article class="notice-card scams" data-area-only="plymouth" hidden>
+        <article class="notice-card scams" data-area-only="plymouth" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Scam warning</p>
           <h2>Pause before you pay or share.</h2>
           <p>Government agencies and legitimate aid programs should not require gift cards, cryptocurrency, wire transfers, or your password to release benefits. Use a phone number from an official website—not one from an unexpected message.</p>
@@ -470,7 +470,7 @@
             <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">Report fraud to the FTC ↗</a>
           </div>
         </article>
-        <article class="notice-card alerts" data-area-only="erie" hidden>
+        <article class="notice-card alerts" data-area-only="erie" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Weather & public notices</p>
           <h2>Check the source before the storm.</h2>
           <p>This prototype does not show live alerts. Register for county and municipal notices, and use the National Weather Service for lake-effect snow, severe weather, flooding, extreme heat, road closures, boil-water notices, and public-safety updates.</p>
@@ -480,7 +480,7 @@
             <a href="https://alert.ny.gov/" target="_blank" rel="noopener noreferrer">Enroll in NY-Alert ↗</a>
           </div>
         </article>
-        <article class="notice-card scams" data-area-only="erie" hidden>
+        <article class="notice-card scams" data-area-only="erie" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Scam warning</p>
           <h2>Pause before you pay or share.</h2>
           <p>Government agencies and legitimate aid programs should not require gift cards, cryptocurrency, wire transfers, or your password to release benefits. Use a phone number from an official website—not one from an unexpected message.</p>
@@ -489,7 +489,7 @@
             <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">Report fraud to the FTC ↗</a>
           </div>
         </article>
-        <article class="notice-card alerts" data-area-only="madison" hidden>
+        <article class="notice-card alerts" data-area-only="madison" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Weather & public notices</p>
           <h2>Check the source before the storm.</h2>
           <p>This prototype does not show live alerts. Enroll for county notifications and use the National Weather Service for snow, ice, flooding, severe thunderstorms, road conditions, evacuation, and other public-safety updates.</p>
@@ -499,7 +499,7 @@
             <a href="https://alert.ny.gov/" target="_blank" rel="noopener noreferrer">Enroll in NY-Alert ↗</a>
           </div>
         </article>
-        <article class="notice-card scams" data-area-only="madison" hidden>
+        <article class="notice-card scams" data-area-only="madison" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Scam warning</p>
           <h2>Pause before you pay or share.</h2>
           <p>Government agencies and legitimate aid programs should not require gift cards, cryptocurrency, wire transfers, or your password to release benefits. Use a phone number from an official website—not one from an unexpected message.</p>
@@ -508,7 +508,7 @@
             <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">Report fraud to the FTC ↗</a>
           </div>
         </article>
-        <article class="notice-card alerts" data-area-only="plainfield" hidden>
+        <article class="notice-card alerts" data-area-only="plainfield" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">County line & public notices</p>
           <h2>Check your county before you apply.</h2>
           <p>Plainfield includes addresses in Will and Kendall counties. County programs can have different eligibility rules, intake offices, transit, veteran services, and alert systems. Confirm the county tied to your home address before applying.</p>
@@ -518,7 +518,7 @@
             <a href="https://www.weather.gov/lot/" target="_blank" rel="noopener noreferrer">NWS Chicago ↗</a>
           </div>
         </article>
-        <article class="notice-card scams" data-area-only="plainfield" hidden>
+        <article class="notice-card scams" data-area-only="plainfield" hidden><a href="../review.html#key" class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</a>
           <p class="mini-label">Scam warning</p>
           <h2>Pause before you pay or share.</h2>
           <p>Government agencies and legitimate aid programs should not require gift cards, cryptocurrency, wire transfers, or your password to release benefits. Use a phone number from an official website—not one from an unexpected message.</p>
@@ -531,8 +531,8 @@
 
       <div class="directory-disclaimer">
         <p data-area-scope-note hidden></p>
-        <p data-area-only="savannah-chatham" hidden><a href="../review-sheets/savannah-chatham-review.csv">Savannah / Chatham County review sheet (CSV)</a></p>
-        <p><strong>Pilot review status:</strong> the link, phone number, service area, and basic purpose were source checked against the organization’s own website or an official public directory on <span data-area-review-date>not loaded</span>. Local reviewer confirmation is still pending unless a listing says otherwise. A source check does not mean there is a current opening, appointment, bed, funding, or guarantee of eligibility.</p>
+        <p data-area-only="savannah-chatham" hidden><a href="../review.html">Card status and corrections</a></p>
+        <p><strong>Card status:</strong> Verify all details independently with the provider, including phone numbers, hours, service area and eligibility. The warning triangle identifies listings awaiting recorded service-level verification. <a href="../review.html#key">Card status key</a>.</p>
         <p data-us-referral hidden><strong>Why not just 211?</strong> This directory links to 211 and also surfaces concrete first actions and official sources. Call or visit the provider’s website to confirm current details.</p>
       </div>
     </section>
@@ -557,7 +557,7 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+  <p class="shell ssf-hint"><a href="../review.html">Card status key and corrections</a> · Confirm details with each provider.</p><footer class="site-footer">
     <div class="shell footer-top">
       <div class="brand footer-brand">
         <img src="brand-mark.svg" alt="" width="54" height="54">
@@ -582,7 +582,7 @@
       </div>
       <div class="footer-fineprint">
         <p><strong>This is a navigation guide, not a service provider.</strong> Single Step Forward is not an emergency service, medical provider, government agency, or eligibility decision-maker.</p>
-        <p><span data-area-label>Local guide not loaded</span> sources checked <span data-area-review-date>not loaded</span>; local reviewer confirmation is still pending. Always confirm current hours, requirements, and availability with the listed organization.</p>
+        <p><span data-area-label>Local guide not loaded</span> review status: <span data-area-review-date>not loaded</span>; local reviewer confirmation is still pending. Always confirm current hours, requirements, and availability with the listed organization.</p>
       </div>
     </div>
   <div class="shell footer-utility" aria-label="Contact, feedback and policies">
