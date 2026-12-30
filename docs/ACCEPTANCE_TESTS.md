@@ -124,3 +124,10 @@ Run `python scripts/phase8f-test.py` and external-workspace `python scripts/phas
 
 ## Phase 8F.2
 Integrated research workspace and explicit development/production artifacts; see `PHASE8F2_OPERATIONS.md` and `PHASE8F2_TEST_RESULTS.md`. Existing safety and protected data unchanged; no deployment authorized.
+
+## Private county browsing preview
+
+- Each Florida county shape and county list entry opens the dedicated county URL. All 67 pages use the selected GEOID and title; Volusia preserves existing guide access.
+- Every new directory or organization lead shows the warning triangle, readable status, and correction link. Do not expose withheld candidate contact fields or assert publication approval.
+- Confirm desktop/mobile and dark/light/high contrast presentation, first click and keyboard activation, Back/Forward, deep-link refresh, and print. Browser/manual testing remains a release gate.
+- Execute research/county-preview/check.cjs within the built preview and research/county-preview/extra.py with repository and preview paths. Preserve existing immutable data and production allowlist checks.

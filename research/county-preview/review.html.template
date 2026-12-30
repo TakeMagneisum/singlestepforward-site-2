@@ -1,0 +1,21 @@
+<main id="main" class="shell ssf-info" tabindex="-1">
+<p class="ssf-kicker">SINGLE STEP FORWARD &nbsp; / &nbsp; COMMUNITY REVIEW</p>
+<h1>How reliable is this listing?</h1>
+<p>Single Step Forward uses automated research to collect and organize public information. Automation can miss a change or match the wrong program. Even a recently checked source can be wrong.</p>
+<p><strong>Check every listing independently.</strong> Look up the provider through an official website. Confirm the phone number, address, hours, costs, eligibility and availability before sharing information or making a trip.</p>
+<section id="key"><h2>Card status key</h2>
+<span class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Not yet verified by SSF</span>
+<p>The yellow triangle means SSF has no recorded service-level check on this card. A guide may have been reviewed as a whole. A directory may list a provider without confirming that a particular program serves this county. A suggested organization name may be incomplete or incorrect.</p>
+<span class="ssf-badge"><span class="ssf-icon" aria-hidden="true">i</span>Service source checked</span>
+<p>SSF recorded a source check for this service. A separate guide review date alone does not qualify a listing for this status. Individual details can change. This label does not guarantee enrollment or service.</p>
+<span class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Search results unverified</span>
+<p>A search tool or topic points toward possible sources. Check each result independently.</p>
+<span class="ssf-badge ssf-pending"><span class="ssf-icon" aria-hidden="true">!</span>Unverified · check region</span>
+<p>Urgent contacts follow the selected guide. Confirm the region shown. For immediate danger, contact local emergency services. SSF email is not monitored for emergencies.</p>
+</section>
+<section id="help"><h2>Help check a resource</h2>
+<ol><li>Use “Send a correction” on a listing or “Suggest a resource” on a county page. This opens an email draft with the location and reference.</li><li>Include the organization, the specific change, a public source link and the date it was checked. For a planned change, include the effective date.</li><li>Omit private case details, personal documents, confidential addresses and information about people seeking assistance.</li></ol>
+<p>If email does not open, write to <a href="mailto:feedback@singlestepforward.com?subject=SSF%20resource%20review">feedback@singlestepforward.com</a>. Include the county and listing name. Sending an email shares the sender’s address with SSF.</p>
+<h2>What happens next?</h2><p>Reports are leads for review. Automated tools may help compare public sources. An email alone cannot change a listing. Conflicting details may be withheld while SSF investigates. Review times vary.</p></section>
+<p><a href="explore-map.html?country=US">Browse the map</a> · <a href="before-you-call.html">Before calling</a> · <a href="before-you-travel.html">Before traveling</a></p>
+</main>

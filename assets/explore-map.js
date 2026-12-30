@@ -245,7 +245,7 @@
       if (code === selectedCounty) link.setAttribute("aria-current", "location");
       const count = document.createElement("span");
       const ids=guidesForCounty(code);
-      count.textContent = guideCount(ids.length)+(window.SSFCountyDirectory?.[code]?' · 5 unverified directories':'');
+      count.textContent = guideCount(ids.length);
       item.append(link, count);
       if(ids.length===1){const direct=document.createElement("a");direct.href=route(ids[0]);direct.textContent=tr("Open local guide","Abrir guía local");item.append(direct);}
       return item;
@@ -272,7 +272,6 @@
       link.setAttribute("tabindex", "-1");
       const count = guidesForCounty(code).length;
       if (count) link.setAttribute("class", "has-guides");
-      if (window.SSFCountyDirectory?.[code] && !count) link.setAttribute('class','ssf-has');
       if (code === selectedCounty) link.setAttribute("aria-current", "location");
       const title = element("title");
       title.textContent = name + " · " + guideCount(count);
@@ -281,11 +280,11 @@
       shape.setAttribute("fill-rule", "evenodd");
       link.append(title, shape);
       const ids=guidesForCounty(code);
-      const entry=control?.register(link,{label:name,count,parent:states[selectedState]+', United States',href:ids.length===1?route(ids[0]):countyURL(code),actionLabel:ids.length===1?tr('Open local guide','Abrir guía local'):tr('Browse county resources','Ver recursos del condado'),guides:ids.map(id=>[id,registry[id].label]),note:countyScopeNote(code)||'County ZIP list not available',onChoose:()=>{showPostal(code);window.SSFStatus?.county(code,name,selectedState)}});
+      const entry=control?.register(link,{label:name,count,parent:states[selectedState]+', United States',href:ids.length===1?route(ids[0]):countyURL(code),actionLabel:ids.length===1?tr('Open local guide','Abrir guía local'):undefined,guides:ids.map(id=>[id,registry[id].label]),note:countyScopeNote(code)||'County ZIP list not available',onChoose:()=>showPostal(code)});
       if(code===selectedCounty && entry){control.choose(entry);showPostal(code);}
       map.append(link);
     }
-    if(control){const clear=byId('county-geo-clear'), clearSelection=clear.onclick;clear.onclick=()=>{clearSelection();postal.hidden=true;window.SSFStatus?.county(selectedCounty,counties[selectedCounty],selectedState);};}
+    if(control){const clear=byId('county-geo-clear'), clearSelection=clear.onclick;clear.onclick=()=>{clearSelection();postal.hidden=true;};}
     byId("ga-map-graphic").hidden = false;
   }
 
@@ -373,9 +372,6 @@
     }
     byId("county-unavailable").hidden = !selectedState || hasCountyCatalog;
     byId("county-discovery").hidden = !selectedCounty;
-    const note=byId('ssf-state-note');
-    if(note)note.textContent=selectedState==='FL'?(window.SSFCountyDirectory?'Teal = unverified directory cards. Counties in gold also have published guides.':'Directory data could not load. Reload to retry.'):'';
-    window.SSFStatus?.county(selectedCounty,counties[selectedCounty],selectedState);
     if (selectedCounty) {
       const place = counties[selectedCounty]+", "+states[selectedState]+", United States";
       byId("county-discovery-place").textContent = place;
@@ -548,6 +544,5 @@
   document.addEventListener("DOMContentLoaded", () => {
     readURL();
     render();
-    if(selectedCounty && (!location.hash||location.hash==='#county-cards')) window.addEventListener('load',()=>{const p=byId('county-cards');p.focus();p.scrollIntoView();},{once:true});
   }, { once: true });
 })();

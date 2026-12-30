@@ -1,0 +1,8 @@
+<main id="main" class="shell" tabindex="-1">
+<p><a href="explore-map.html?country=US&state=FL">← All Florida counties</a> · <a href="review.html#key">Card status key</a></p>
+<h1 id="county-heading">Find local help</h1>
+<p id="county-guide"></p>
+<section id="county-cards" hidden aria-label="County resources"></section>
+<noscript><p>Enable JavaScript to browse county cards, or return to <a href="explore-map.html?country=US&state=FL">the Florida map</a>.</p></noscript>
+<p id="county-error" role="status"></p>
+</main>

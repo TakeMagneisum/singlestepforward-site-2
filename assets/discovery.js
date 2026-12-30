@@ -207,9 +207,7 @@
       number.setAttribute("aria-hidden", "true");
       number.textContent = String(index + 1).padStart(2, "0");
 
-      card.append(number, icon, eyebrow);
-      if(window.SSFStatus)card.append(window.SSFStatus.badge('topic'));
-      card.append(heading,summary);
+      card.append(number, icon, eyebrow, heading, summary);
       if (category.urgent) {
         card.append(officialWrap, searchWrap);
       } else {

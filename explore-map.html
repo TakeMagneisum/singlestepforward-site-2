@@ -6,7 +6,7 @@
   <link rel="stylesheet" href="assets/demo.css">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Explore by map | Single Step Forward</title><link rel="stylesheet" href="assets/status.css"><script src="assets/status.js" defer></script><script src="assets/county-directory.js" defer></script>
+  <title>Explore by map | Single Step Forward</title>
   <link rel="icon" href="assets/favicon.svg">
   <link rel="stylesheet" href="assets/styles.css?v=phase4">
   <link rel="stylesheet" href="assets/explore-map.css?v=phase2">
@@ -76,13 +76,13 @@
       </section>
       <section id="ga-map" class="map-panel" hidden aria-labelledby="ga-map-title">
         <h2 id="ga-map-title">Counties and equivalents</h2>
-        <p class="ssf-hint">Choose any county to browse or suggest resources. <span id="ssf-state-note"></span> <a href="review.html#key">Card status key</a></p><div id="ga-map-graphic" hidden>
-          <p><span class="state-legend-swatch" aria-hidden="true"></span> <span>Gold = published guides. Select a county, then open county resources.</span></p>
+        <div id="ga-map-graphic" hidden>
+          <p><span class="state-legend-swatch" aria-hidden="true"></span> <span>Gold = published guides. Select a county, then select again or open its guide.</span></p>
           <a class="geo-skip" href="#county-search">Skip map shapes to county list</a><p id="county-geo-preview" class="geo-preview"></p><svg id="ga-map-svg" role="group" aria-label="County map"></svg><div class="geo-details"><p id="county-geo-selection" role="status">Choose a place to see its guide coverage.</p><a id="county-geo-action" class="button" hidden>Continue to selected place</a><details id="county-postal" hidden><summary>Existing guide ZIP suggestions</summary><p id="county-postal-text"></p><p>These are guide-level suggestions, not county ZIP lists. Postal delivery areas can cross county boundaries. A verified county crosswalk is not available.</p></details><details id="county-geo-guides" hidden><summary>View matching reviewed guides</summary><ul id="county-geo-guide-list" class="geo-guide-links"></ul></details><div id="county-geo-controls" class="geo-controls" hidden><button id="county-geo-zoom" type="button">Zoom in</button><button id="county-geo-zoom-reset" type="button">Reset zoom</button><button id="county-geo-clear" type="button" hidden>Clear selected place</button></div></div>
           <p class="map-credit"><a id="county-map-credit" href="https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html">County boundaries from the U.S. Census Bureau, 2024</a></p>
         </div>
         <p id="county-catalog-source" hidden class="map-credit"><a id="county-catalog-source-link" href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.2025.html">Census county names and identifiers</a></p>
-        <section class="ssf-panel" id="county-cards" hidden tabindex="-1" aria-label="County resources"></section><details class="ssf-map-list" open><summary>Find a county or equivalent in the list</summary>
+        <details class="ssf-map-list" open><summary>Find a county or equivalent in the list</summary>
         <div class="map-filters">
           <label for="county-search">Find a county or equivalent
             <input id="county-search" type="search">
