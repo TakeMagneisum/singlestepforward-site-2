@@ -1,0 +1,51 @@
+name: Deploy SSF approved website to Pages
+
+# A new public release requires a deliberate Run workflow action.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ssf-demo-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.repository == 'TakeMagneisum/singlestepforward-site-2' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Validate and stage the accepted public website
+        run: python deployment/build-pages.py --out "$RUNNER_TEMP/ssf-pages-site"
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload only the staged public website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/ssf-pages-site
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    if: github.repository == 'TakeMagneisum/singlestepforward-site-2' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy staged website
+        id: deployment
+        uses: actions/deploy-pages@v4
