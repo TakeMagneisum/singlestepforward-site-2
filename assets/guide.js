@@ -222,9 +222,10 @@
     const reportText = ["Resource: " + resource.title, "Guide: " + (area.label || "Reviewed guide"), "Page type: local resource directory", "Issue: ", "Official source (optional): "].join("\n");
     details.append(makeLink("Report an issue", "mailto:feedback@singlestepforward.com?subject=" + encodeURIComponent("SSF resource correction") + "&body=" + encodeURIComponent(reportText), "report-resource", false));
     details.addEventListener("toggle", () => { if (!currentCards.some(item => item.details === details)) return; if (details.open) expanded.add(resource.id); else expanded.delete(resource.id); });
-    card.append(heading, sourceRow, topics);
+    card.append(window.SSFStatus?.badge(resource.sourceCheckedOn?'review':'pending') || makeElement('strong','','⚠ Check this listing'),heading, sourceRow, topics);
     if (resource.urgent) card.append(makeElement("p", "phase5-urgent-label", "Urgent support"));
     card.append(summary, next, contact, actions, checked, details);
+    if(window.SSFStatus)card.append(window.SSFStatus.report(area,resource));
     card.append(makeElement("p", "phase6-print-url", "Website: " + resource.url));
     if (window.SSFHandout) card.append(window.SSFHandout.choice(area, resource));
     if (window.SSFResourceShare) window.SSFResourceShare.attach(card, area, resource);
