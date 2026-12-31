@@ -135,3 +135,7 @@ Integrated research workspace and explicit development/production artifacts; see
 ## Unified finder revision
 
 All Florida counties must use the gold guide-availability class and route to the same finder. Verify the warning remains in every unverified card and in portable content. No unconfirmed provider URLs, telephone or addresses should be generated for organization-only leads. Their copy, print, share and QR must still resolve to their own SSF card. Execute the route, finder/map, share, handout and HTTP test scripts listed in research/county-preview/README.md. Confirm mobile/desktop and actual-browser accessibility before deployment.
+
+## Georgia county guides — 2026-12-31
+
+See [Georgia release](../GEORGIA-RELEASE.md). All 159 Georgia and 67 Florida map and list entries must open matching guides, including via Enter. Preserve pending status and legacy guides. Run node scripts/validate-explore-map.cjs and the manifest stage before release.

@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "count": 228,
-  "release": "SSF GitHub Root Release Candidate 2026-12-30",
+  "count": 229,
+  "release": "SSF Georgia and Florida county guides 2026-12-31",
   "files": {
     ".nojekyll": {
       "size": 1,
@@ -24,8 +24,8 @@
       "sha256": "64f34050430c11735321b3fa49b488f38b90d0ca586aebb1e8ccf401a9d17cab"
     },
     "assets/area.js": {
-      "size": 10210,
-      "sha256": "afb34c88def0478777f7dfe5b83c4f5e7dee5de0ef9c87227d4c3328b87e7d33"
+      "size": 10938,
+      "sha256": "8e2968f42650ae44f3b696d4cd140a9d3bc17e8c867e44c78d6b88864116d7a5"
     },
     "assets/assets/sheet-pdf.css": {
       "size": 696,
@@ -68,8 +68,8 @@
       "sha256": "07e6866fddc87dc96520d96a181dc038f0c7c34ac74ecb74c02a5c1044405b07"
     },
     "assets/county-directory.js": {
-      "size": 24385,
-      "sha256": "f934771edf84c18992a9165e12c52fc77672f224c7c5b1936a3ae63a9bd1b75b"
+      "size": 34553,
+      "sha256": "31af3d30f7b718090f67f4ae7b5301c1fb779ef78d1b8c9102e8177ab6cb18ca"
     },
     "assets/county-editions.js": {
       "size": 334888,
@@ -80,8 +80,8 @@
       "sha256": "49ad118c0103c41870b80dc0f5e9f00047656655cb2fa83df87c6f2596ef8d25"
     },
     "assets/county-page.js": {
-      "size": 342,
-      "sha256": "8c4fbae43411f1958526f8adc9137b299da2dadffa71593cd4a368fc60419ba9"
+      "size": 401,
+      "sha256": "e15ddca50f17c9c8dbe478b8695e13c2e9a31ab69810a37d25c2b77e51fde0d7"
     },
     "assets/coverage-index.js": {
       "size": 25975,
@@ -132,8 +132,8 @@
       "sha256": "76435d878364d5c4dca8ce048a24b36c8edc37e95452ff9b923192594800d6b9"
     },
     "assets/explore-map.js": {
-      "size": 30189,
-      "sha256": "40a80c2df995db1048eff290a739cd21f10adc1f39d45bd10afd053f153d0d7a"
+      "size": 30534,
+      "sha256": "2dbfdc9f6ae6090c5e754b7b0ad9d7054c806e1606d5201701a972e1f7da8615"
     },
     "assets/favicon.svg": {
       "size": 540,
@@ -604,8 +604,8 @@
       "sha256": "1b305f8843b855338d6c713a4e9236e334c990f605faff47c46d9e5e6d0d24aa"
     },
     "assets/status.js": {
-      "size": 1728,
-      "sha256": "e7c243a0754dee9fc71d719e0db910c991609e948558b7e70f8b37f1583a34a3"
+      "size": 1809,
+      "sha256": "fab250c40d8b48d2fd765874a3f32c58ec607c2f9c518428203ed88c297971f8"
     },
     "assets/styles.css": {
       "size": 108421,
@@ -664,24 +664,24 @@
       "sha256": "3661470340336accca370ede72c6d5143ca3015fa341396c9e3935824c5463a9"
     },
     "county.html": {
-      "size": 7435,
-      "sha256": "1ca1686867575a36cc4857982237bf5098afee50e78a0f81062ccf37a1c7daeb"
+      "size": 7398,
+      "sha256": "e50f0b134e9d83fc08d538080380e3a310dd0cfd81fe2547bb51407fba728b65"
     },
     "discover.html": {
       "size": 16383,
       "sha256": "04f96bab686095cacdb386177e5f52c8453b23bde3d6b2dde49fd111430db77b"
     },
     "explore-map.html": {
-      "size": 26982,
-      "sha256": "8a80b19ae46dce681a520000dc4f45b18535263dd952659d73c1b914424ee15a"
+      "size": 27229,
+      "sha256": "25e507cbca21732cfcf735430a3bb5d095687255576df9bddb7ec5a65e5836df"
     },
     "find-help/find-help.html": {
       "size": 58780,
       "sha256": "e0fe7997bfac607f2084b95c3844226672657f998851a4695f4a60849c572ebf"
     },
     "find-help.html": {
-      "size": 58486,
-      "sha256": "2b312f2d091ae149b3c6b3f0801fa8154d38ffecc61a56b2ec009534f7b3a014"
+      "size": 67529,
+      "sha256": "4499f956c6440205a00603dbc56d739691f21a7c1d2865bc8feb0b37fcee6e3e"
     },
     "index.html": {
       "size": 45103,
@@ -914,6 +914,10 @@
     "terms-of-service/index.html": {
       "size": 11329,
       "sha256": "578101348b1a37a35457ddbba3d930bb0516f973b95f8ce27d6fe4396b61a5dc"
+    },
+    "assets/georgia-editions.js": {
+      "size": 25449,
+      "sha256": "127b9c03ec34ab28997a6c148f60d7e63b6a2febb9b18d324a1ed9e75e09abe3"
     }
   }
 }

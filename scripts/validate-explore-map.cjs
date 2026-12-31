@@ -9,7 +9,10 @@ process.chdir(require('node:path').resolve(__dirname, '..'));
 const html=fs.readFileSync('explore-map.html','utf8');
 const files=[...html.matchAll(/<script src="([^"?]+)/g)].map(m=>m[1]);
 assert(!/\b(?:src|href)="https?:[^"]+"/.test(html.replace(/<a [^>]+>/g,'')));
-const run = async (query, missing = [], overrides = {}) => {
+// Exercise the original jurisdiction and discovery fallback when the optional
+// county edition directory cannot load. Also exercise normal direct links below.
+const run=(query,missing=[],overrides={})=>simulate(query,[...missing,'assets/county-directory.js'],overrides);
+const simulate = async (query, missing = [], overrides = {}) => {
  const nodes = {}, get = id => nodes[id] ??= new Node();
  const country = get('map-country');
  country.options = [...html.match(/<select\b[^>]*id="map-country"[^>]*>([\s\S]*?)<\/select>/)[1].matchAll(/<option value="([^"]*)">([^<]*)<\/option>/g)]
@@ -162,6 +165,24 @@ assert.equal(nonUs('map-state-title').hidden, true);
 const [, invalidState] = await run('?country=US&state=XX');
 assert.equal(invalidState('map-guides').children.length, usEntries.length);
 console.log(usEntries.length + ' US guides across ' + usStates.size + ' jurisdictions. All 51 state routes, map coverage, search, ZIP fallback, Back/reset, and missing geometry passed.');
+for(const [state,total] of [['GA',159],['FL',67]]) {
+ const [w,get,nav]=await simulate('?country=US&state='+state);
+ const names=state==='GA'?w.SSFGeorgiaCountyNames:w.SSFCountyIndex.states.FL.counties;
+ const shapes=get('ga-map-svg').children, links=get('county-links').children;
+ assert.equal(shapes.length,total);assert.equal(links.length,total);
+ for(const [code,name] of Object.entries(names)){
+   const href='find-help.html?area='+state.toLowerCase()+'-'+code;
+   const a=shapes.find(shape=>shape.attrs.href===href);
+   assert(a,href);assert.equal(a.attrs.class,'has-guides');
+   assert(links.some(row=>row.children[0].href===href&&row.children[0].textContent===name));
+   nav.assigned=null;a.handlers.click({preventDefault(){}});assert.equal(nav.assigned,href);
+   nav.assigned=null;a.handlers.keydown({key:'Enter',preventDefault(){}});assert.equal(nav.assigned,href);
+ }
+ const asset=state==='GA'?'assets/maps/georgia-county-boundaries.js':'assets/maps/counties/FL.js';
+ const [,list]=await simulate('?country=US&state='+state,[asset]);
+ assert.equal(list('county-links').children.length,total);
+ console.log(state,total,'direct map and list routes, Enter, click, missing geometry passed');
+}
 const countyURL = '?country=US&state=GA';
 const [gaWindow, ga, gaLocation, gaEvents] = await run(countyURL);
 assert.equal(ga('ga-map').hidden, false);

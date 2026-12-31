@@ -71,3 +71,7 @@ Separate geographic catalog/shape availability from reviewed guide and provider 
 
 ## Phase 8F.2
 Integrated research workspace and explicit development/production artifacts; see `PHASE8F2_OPERATIONS.md` and `PHASE8F2_TEST_RESULTS.md`. Existing safety and protected data unchanged; no deployment authorized.
+
+## Georgia county guides — 2026-12-31
+
+See [Georgia release](../GEORGIA-RELEASE.md). All 159 Georgia and 67 Florida map and list entries must open matching guides, including via Enter. Preserve pending status and legacy guides. Run node scripts/validate-explore-map.cjs and the manifest stage before release.

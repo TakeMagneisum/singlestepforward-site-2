@@ -22,8 +22,8 @@ function badge(kind='pending',plain=false){
 function county(g,place,state){
  const panel=document.getElementById('county-cards');if(!panel)return;
  panel.hidden=!g;panel.replaceChildren();
- if(g&&state==='FL'&&window.SSFCountyDirectory?.[g]){
-  panel.append(el('h2','',place),anchor(link('find-help.html?area=fl-'+encodeURIComponent(g)),'Open county guide','button primary'));
+ if(g&&((state==='GA'&&g.startsWith('13'))||(state==='FL'&&g.startsWith('12')))&&window.SSFCountyDirectory?.[g]){
+  panel.append(el('h2','',place),anchor(link('find-help.html?area='+state.toLowerCase()+'-'+encodeURIComponent(g)),'Open county guide','button primary'));
  }
 }
 window.SSFStatus={badge,county,report:(area,r)=>anchor(mail(area.label||'Local guide',r.id,r.title),'Report a change','ssf-feedback')};

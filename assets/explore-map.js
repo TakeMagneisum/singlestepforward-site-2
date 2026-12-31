@@ -230,7 +230,7 @@
     byId("us-map-graphic").hidden = false;
   }
 
-  function countyPage(code){return 'find-help.html?area=fl-'+encodeURIComponent(code);}
+  function countyPage(code){return 'find-help.html?area='+(code.startsWith('13')?'ga-':'fl-')+encodeURIComponent(code);}
   function countyURL(code) {
     return stateURL(selectedState) + "&county=" + code;
   }
@@ -375,7 +375,7 @@
     byId("county-unavailable").hidden = !selectedState || hasCountyCatalog;
     byId("county-discovery").hidden = !selectedCounty;
     const note=byId('ssf-state-note');
-    if(note)note.textContent=selectedState==='FL'?(window.SSFCountyDirectory?'All 67 Florida counties have browsable guides. Verification is shown on each card.':'Directory data could not load. Reload to retry.'):'';
+    if(note)note.textContent=selectedState==='GA'?(window.SSFCountyDirectory?.['13001']?tr('All 159 Georgia counties have guides. Gold means browsable. Check the status on each card.','Los 159 condados de Georgia tienen guías. El dorado indica una guía disponible. Consulte el estado de cada tarjeta.'):'County guide data unavailable.') : selectedState==='FL'?(window.SSFCountyDirectory?'All 67 Florida counties have browsable guides. Verification is shown on each card.':'Directory data could not load. Reload to retry.'):'';
     window.SSFStatus?.county(selectedCounty,counties[selectedCounty],selectedState);
     if (selectedCounty) {
       const place = counties[selectedCounty]+", "+states[selectedState]+", United States";

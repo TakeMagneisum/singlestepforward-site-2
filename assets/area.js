@@ -183,6 +183,14 @@
         });
       });
 
+      if(area.pendingCounty && area.stateCode==='GA'){
+        const row=document.createElement('p');
+        const add=(href,label)=>{const a=document.createElement('a');a.href=href;a.textContent=label;if(row.childNodes.length)row.append(' · ');row.append(a)};
+        add('explore-map.html?country=US&state=GA','All Georgia counties');
+        const existing={'ga-13051':['savannah-chatham','Savannah and Chatham County'],'ga-13179':['liberty','Liberty County'],'ga-13121':['atlanta','Atlanta city only'],'ga-13089':['atlanta','Atlanta city only']}[area.id];
+        if(existing)add('find-help.html?area='+existing[0],'Existing guide · '+existing[1]);
+        document.querySelector('#directory-title')?.after(row);
+      }
       if(area.pendingCounty&&area.id==='fl-12127'){
         const a=document.createElement('a');a.href='find-help.html?area=volusia';a.textContent='Open the existing Volusia guide';document.querySelector('[data-area-scope-note]')?.parentNode?.append(a);
       }

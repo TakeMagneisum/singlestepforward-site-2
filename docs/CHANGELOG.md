@@ -112,3 +112,7 @@ Implemented single-click Florida map navigation to a dedicated county page, usin
 ## 2026-12-30 — Unified Florida finder presentation
 
 All 67 Florida county map shapes use the gold browsable-guide class and route to the existing finder. Added 556 pending placements as generated editions, reusing card, filtering, QR, copy, print, PDF, share and handout controls. Verification text is included in printed/shared data, and name-only leads omit contact/website actions. Preserved original pinned files and archived deployment workflow. See START-COUNTY-PREVIEW.md and current test logs in research/county-preview. Browser and release acceptance remain pending.
+
+## Georgia county guides — 2026-12-31
+
+See [Georgia release](../GEORGIA-RELEASE.md). All 159 Georgia and 67 Florida map and list entries must open matching guides, including via Enter. Preserve pending status and legacy guides. Run node scripts/validate-explore-map.cjs and the manifest stage before release.
