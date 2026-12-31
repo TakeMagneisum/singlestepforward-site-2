@@ -8,6 +8,13 @@ import functools,tempfile,threading,re,json
 ROOT=Path(__file__).resolve().parent.parent
 ids=list(json.loads((ROOT/'baseline/record-integrity.json').read_text())['guides'])
 assert len(ids)==106
+states=json.loads((ROOT/'assets/county-index.js').read_text().split('window.SSFCountyIndex = ',1)[1].strip().rstrip(';'))['states']
+states['GA']={'counties': json.loads((ROOT/'assets/maps/georgia-county-names.js').read_text().split('window.SSFGeorgiaCountyNames = ',1)[1].strip().rstrip(';'))}
+for state, size in [('FL',67), ('GA',159)]:
+ counties=states[state]['counties']
+ assert len(counties)==size
+ ids.extend(state.lower()+'-'+code for code in counties)
+assert len(set(ids))==332
 class Quiet(SimpleHTTPRequestHandler):
  def log_message(self,*args):pass
 with tempfile.TemporaryDirectory() as tmp:
@@ -18,13 +25,15 @@ with tempfile.TemporaryDirectory() as tmp:
    for path in ['find-help.html','assets/find-help.html','find-help/find-help.html']:
     canonical=(ROOT/path).read_bytes();html=canonical.decode()
     opts=re.search(r'<select id="area-select-help"[\s\S]*?</select>',html)[0]
-    assert set(re.findall(r'<option value="([^"\s]+)"',opts))==set(ids),path
+    assert sorted(re.findall(r'<option value="([^"\s]+)"',opts))==sorted(ids),path
     for area in ids:
      url=base+path+'?'+urlencode({'area':area,'need':'food'})
      with urlopen(url,timeout=5) as r:assert r.status==200 and r.geturl()==url and r.read()==canonical,(path,area)
     # Verify every startup JS/CSS path resolves to same canonical files.
     refs=re.findall(r'<script\b[^>]*\bsrc="([^"]+)"',html)+re.findall(r'<link\b[^>]*\brel="stylesheet"[^>]*\bhref="([^"]+)"',html)
-    assert len(refs)==31,(path,len(refs))
+    assert len(refs)==35,(path,len(refs))
+    for name in ('status.js','status.css','county-editions.js','georgia-editions.js'):
+     assert sum(urlsplit(ref).path.split('/')[-1]==name for ref in refs)==1,(path,name)
     assert sum(ref.endswith("phase8a.css") for ref in refs)==1
     assert sum("phase8a2.css?v=phase8a2" in ref for ref in refs)==1
     assert sum("phase8a2-finder.js" in ref for ref in refs)==1

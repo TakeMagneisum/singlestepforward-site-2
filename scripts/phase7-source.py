@@ -2,7 +2,7 @@
 """Independent static checks, not computed CSS or browser network inspection."""
 from pathlib import Path
 from html.parser import HTMLParser
-import re
+import re, sys
 ROOT=Path(__file__).resolve().parent.parent
 class Scan(HTMLParser):
  def __init__(self):super().__init__();self.tags=[]
@@ -24,7 +24,10 @@ for page in sorted(ROOT.rglob('*.html')):
 assert not remote,remote
 assert not blank_missing,blank_missing
 assert not (ROOT/'CNAME').exists()
-assert count==68 and len(referrer_missing)==42
+if '--source-tree' in sys.argv:
+ assert count==207 and len(referrer_missing)==129
+else:
+ assert count==70 and len(referrer_missing)==42
 for route in ['find-help.html','assets/find-help.html','find-help/find-help.html']:
  html=(ROOT/route).read_text();p=Scan();p.feed(html)
  assert len([a for a in p.attrs('a') if a.get('href')=='tel:211' and 'data-us-referral' in a and 'hidden' in a])==1,route
@@ -34,4 +37,4 @@ for route in ['find-help.html','assets/find-help.html','find-help/find-help.html
  assert 'Your browser or device may retain it.' in html
 css=(ROOT/'assets/phase5.css').read_text();assert re.search(r'#guide-answer\.urgent-answer:not\(\[hidden\]\)\s*\{display:block!important',css)
 assert 'body.finder-page:not(.reviewing-sheet)' in css
-print(f'{count} HTML parsed; 26 editable pages no-referrer; 42 historical pages not upgraded; no remote HTML runtime asset references; no editable external target-blank without noopener/noreferrer; noindex and no CNAME. All 3 finder safety markup and active urgent print override present. Static checks only.')
+print(f'{count} HTML parsed; {count-len(referrer_missing)} editable pages no-referrer; {len(referrer_missing)} historical pages not upgraded; no remote HTML runtime asset references; no editable external target-blank without noopener/noreferrer; noindex and no CNAME. All 3 finder safety markup and active urgent print override present. Static checks only.')
