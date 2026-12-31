@@ -1,34 +1,51 @@
-name: Deploy SSF demonstration to Pages
+name: Deploy SSF approved website to Pages
+
+# A new public release requires a deliberate Run workflow action.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
+
 permissions:
   contents: read
-  pages: write
-  id-token: write
+
 concurrency:
   group: ssf-demo-pages
   cancel-in-progress: false
+
 jobs:
-  deploy:
-    if: github.repository == 'TakeMagneisum/singlestepforward-site-2'
+  build:
+    if: github.repository == 'TakeMagneisum/singlestepforward-site-2' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Validate and stage the accepted public website
+        run: python deployment/build-pages.py --out "$RUNNER_TEMP/ssf-pages-site"
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload only the staged public website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/ssf-pages-site
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    if: github.repository == 'TakeMagneisum/singlestepforward-site-2' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.13'
-      - uses: actions/configure-pages@v5
-      - name: Restore exact pinned checkout bytes
-        run: python scripts/restore-checkout-bytes.py
-      - name: Build demonstration only
-        run: python scripts/phase8f2.py build --mode development --out "$RUNNER_TEMP/ssf-demo"
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: ${{ runner.temp }}/ssf-demo
-      - uses: actions/deploy-pages@v4
+      - name: Deploy staged website
         id: deployment
+        uses: actions/deploy-pages@v4

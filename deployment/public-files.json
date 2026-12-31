@@ -1,0 +1,919 @@
+{
+  "format": 1,
+  "count": 228,
+  "release": "SSF GitHub Root Release Candidate 2026-12-30",
+  "files": {
+    ".nojekyll": {
+      "size": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "404.html": {
+      "size": 60336,
+      "sha256": "e6f5366e600d94ac7100c8288eaae214331b524451ee13e9724e0415601e1647"
+    },
+    "START.html": {
+      "size": 307,
+      "sha256": "40003047c9889823bc281e581427514d53a4998fc8ef44d137868a1a686414aa"
+    },
+    "assets/404.html": {
+      "size": 5453,
+      "sha256": "eefadfc25c4e214ce953112e64c22a06bc0366f62be5094081a61cf4b4ac2629"
+    },
+    "assets/README.md": {
+      "size": 10335,
+      "sha256": "64f34050430c11735321b3fa49b488f38b90d0ca586aebb1e8ccf401a9d17cab"
+    },
+    "assets/area.js": {
+      "size": 10210,
+      "sha256": "afb34c88def0478777f7dfe5b83c4f5e7dee5de0ef9c87227d4c3328b87e7d33"
+    },
+    "assets/assets/sheet-pdf.css": {
+      "size": 696,
+      "sha256": "37a847bcfadfa62f2c73f80085b3a9bb27f5d458967039c4b2e3c6eddea166a5"
+    },
+    "assets/assets/sheet-pdf.js": {
+      "size": 7071,
+      "sha256": "9fe1b37e44f52f34a5b0e0b36ad69201d0250557c5a1bc1cedc32a4b54777b5c"
+    },
+    "assets/assets/vendor/Liberation-font-LICENSE.txt": {
+      "size": 5756,
+      "sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9"
+    },
+    "assets/assets/vendor/pdf-lib-LICENSE.md": {
+      "size": 1070,
+      "sha256": "f2c9fc00fdb66eb99ac156ba52d734af66d8d309f65753ae809ad34ee2883bcb"
+    },
+    "assets/assets/vendor/pdf-lib.min.js": {
+      "size": 525099,
+      "sha256": "0f9a5cad07941f0826586c94e089d89b918c46e5c17cf2d5a3c6f666e3bc694f"
+    },
+    "assets/assets/vendor/sheet-font.js": {
+      "size": 146597,
+      "sha256": "ae10051983f5e7b038740a3f98311c1a804dfc5d18d7f24bda560a08134c1503"
+    },
+    "assets/brand-mark.svg": {
+      "size": 721,
+      "sha256": "d8423b7329d3885076b8b912156019471c5e9b1a4dd91a706128738f94393e66"
+    },
+    "assets/calm.js": {
+      "size": 2933,
+      "sha256": "287848cb6bd8687ef56a79bce4f149bec6e85a7d8262774c2cb253e6f022e667"
+    },
+    "assets/city-resources.js": {
+      "size": 2134928,
+      "sha256": "165827d48a0bdf55d58b3d5952ab2a96143fe25d68c3a5137c1e9fbf027b7876"
+    },
+    "assets/colorado-resources.js": {
+      "size": 44515,
+      "sha256": "07e6866fddc87dc96520d96a181dc038f0c7c34ac74ecb74c02a5c1044405b07"
+    },
+    "assets/county-directory.js": {
+      "size": 24385,
+      "sha256": "f934771edf84c18992a9165e12c52fc77672f224c7c5b1936a3ae63a9bd1b75b"
+    },
+    "assets/county-editions.js": {
+      "size": 334888,
+      "sha256": "25c33e302b672a97aa7b44058e2082698efdb0ff07969434122537564da46ee8"
+    },
+    "assets/county-index.js": {
+      "size": 94246,
+      "sha256": "49ad118c0103c41870b80dc0f5e9f00047656655cb2fa83df87c6f2596ef8d25"
+    },
+    "assets/county-page.js": {
+      "size": 342,
+      "sha256": "8c4fbae43411f1958526f8adc9137b299da2dadffa71593cd4a368fc60419ba9"
+    },
+    "assets/coverage-index.js": {
+      "size": 25975,
+      "sha256": "32a175a09d4a921d61ccb1c493683628d89cb7bdce6d23eca416262a26f1a40e"
+    },
+    "assets/dawn-full.png": {
+      "size": 139005,
+      "sha256": "bb627ed9a53f57f0c239c8a9f8a64da682071e439c7ee4695ed431283cf610b1"
+    },
+    "assets/dawn-full.webp": {
+      "size": 5430,
+      "sha256": "0b81ce39e1b54ee11855acffe19e76c0c0f63cb43d13c43639bbb21011b05d6c"
+    },
+    "assets/dawn-guide.png": {
+      "size": 134001,
+      "sha256": "309f616add7784c43bb985e1fbc5452be6c0dd60ab8bfdac5e454b5075f200b2"
+    },
+    "assets/dawn-portait.png": {
+      "size": 85640,
+      "sha256": "e0d549627dfadd9c42415d5668d1074d8f50268b325454e5ba24b73bce90b164"
+    },
+    "assets/dawn-portait.webp": {
+      "size": 3414,
+      "sha256": "98f9322ac5e0471140c1df7e7d9904bc18215db62efa3a7c0b6295260cb48560"
+    },
+    "assets/demo.css": {
+      "size": 493,
+      "sha256": "d53b5eca70d34fff8a306b310e0c78e4871fbaaa8fde053b6babfdaba7013742"
+    },
+    "assets/discover.html": {
+      "size": 14162,
+      "sha256": "24413c1348491790e94d6b124658a1e636f04fd218180e282677f9420053a68d"
+    },
+    "assets/discovery-data.js": {
+      "size": 34646,
+      "sha256": "ab774a4d44a49612a914b037f17d0751dbc25c3934c8b55d4b1ce6db29e0e528"
+    },
+    "assets/discovery.js": {
+      "size": 10874,
+      "sha256": "d989ea119896493ef9ba0b7203dc041ecc32f272122017b346f4f8c82f5f6e18"
+    },
+    "assets/expanded-editions.js": {
+      "size": 901327,
+      "sha256": "9db56b2395830505bcb00e43e87ce4d97b5e6585732604f2aa1b8bee262d1826"
+    },
+    "assets/explore-map.css": {
+      "size": 4558,
+      "sha256": "76435d878364d5c4dca8ce048a24b36c8edc37e95452ff9b923192594800d6b9"
+    },
+    "assets/explore-map.js": {
+      "size": 30189,
+      "sha256": "40a80c2df995db1048eff290a739cd21f10adc1f39d45bd10afd053f153d0d7a"
+    },
+    "assets/favicon.svg": {
+      "size": 540,
+      "sha256": "a509b60699f24f152e8ecee0a7e956d0cea93f08dbb2f8ccac2c795fd8afaece"
+    },
+    "assets/find-help.html": {
+      "size": 58390,
+      "sha256": "ee7e1e28eb15c8adf6bdbd861729682fa922b05232c71bb2ed36430733b93804"
+    },
+    "assets/guide.js": {
+      "size": 27798,
+      "sha256": "3d312e8e07d38e7d8863de457bfa07535ff1fed3a5d3b8ffbaf28dc91c55e832"
+    },
+    "assets/handout.css": {
+      "size": 3525,
+      "sha256": "70af7950dab251fb33fd7e3c2564dd8b66980fe701c91a48ccb5b31c4440c01b"
+    },
+    "assets/handout.js": {
+      "size": 10289,
+      "sha256": "d02b8c754cf1397b880b720aee11aa528c937ad82bcf32b205d125e1cafe7a04"
+    },
+    "assets/i18n.js": {
+      "size": 50395,
+      "sha256": "297d3ac3bd4da3bae5591423539119f6c223ce5ecbe2bbb30a1985e5f7a917f0"
+    },
+    "assets/icon-call-211.webp": {
+      "size": 8666,
+      "sha256": "9483386718ed863706d2f6fec80da03ccbc568a0815f384b41210665f6eb2ee0"
+    },
+    "assets/icon-confirm-directly.webp": {
+      "size": 7982,
+      "sha256": "46463622e6879923376b5f6f9dd2531b5baa5d6319ae904f3e147ed7a6a709bc"
+    },
+    "assets/icon-dental-health.webp": {
+      "size": 7584,
+      "sha256": "43cf1400ecbda015ffbeb7e3fec71d8818e14923721ec4fbfdcd90774b4f04ec"
+    },
+    "assets/icon-family-support.webp": {
+      "size": 10338,
+      "sha256": "ca82e9c616b29d580c6c5bcf0eddd8e0da92cf4be38c85a96911efebb0a75376"
+    },
+    "assets/icon-food.webp": {
+      "size": 8218,
+      "sha256": "c7e6e4787d1c66494fa1a31330201a0202ed9fd32155e4c626eb770a33c23ce4"
+    },
+    "assets/icon-household-bills.webp": {
+      "size": 8208,
+      "sha256": "e887f3030235c61d07e32c5a4d0e0c53f1eecad9784fb810b7873b5073d88567"
+    },
+    "assets/icon-housing.webp": {
+      "size": 8710,
+      "sha256": "4b3d09d8a4102e80b27926cb9aba15608f7a52ff6968069295ff9a19ecea56ac"
+    },
+    "assets/icon-legal-consumer.webp": {
+      "size": 8768,
+      "sha256": "1e8146c482a74536146c05b17963c644b4352f40a18f130321ae52bd9a8f0224"
+    },
+    "assets/icon-medical-costs.webp": {
+      "size": 7576,
+      "sha256": "7b7f64bba48dadc3fdc0429f3652607de4ffef5263457d6545b0e2f486c77249"
+    },
+    "assets/icon-mental-health.webp": {
+      "size": 8770,
+      "sha256": "ec81cc413ca7701247a313775b85c532df5f4bf582479526ebb297cf64bd8edf"
+    },
+    "assets/icon-official-source.webp": {
+      "size": 8536,
+      "sha256": "e907b0955ea7279f59717bd5437ae1e46516a3c42dc581fbd399e510000296c3"
+    },
+    "assets/icon-pet-assistance.webp": {
+      "size": 10398,
+      "sha256": "bda106ab63c2a166451f58a7694472232c3f7f96de951ca4ee757b4382a2ba5c"
+    },
+    "assets/icon-prepared-search.webp": {
+      "size": 8916,
+      "sha256": "567fc09f66bda222dfc7334b3f55456bcd06f9305d3e5f5af048fbabe043a18a"
+    },
+    "assets/icon-private-device.webp": {
+      "size": 7118,
+      "sha256": "0c90f88fd67fd205033859f614a90229e39d133920d25f837d15641b65ce91a4"
+    },
+    "assets/icon-reviewed-guide.webp": {
+      "size": 8138,
+      "sha256": "e6d1c91c97239d247b07cc530cfbff2d250e0a6ff6e8b313d01b22fc4211cf47"
+    },
+    "assets/icon-safety-support.webp": {
+      "size": 8762,
+      "sha256": "4e1c5e448719d89d696ebb24cb838ca5a44dac4671b85be3d8d2b8a08b630420"
+    },
+    "assets/icon-share-knowledge.webp": {
+      "size": 8238,
+      "sha256": "c1a562497ca1e9a5d75cd767d4748dd4a57055abb0abb27eae6d92dc3003cc11"
+    },
+    "assets/icon-transportation.webp": {
+      "size": 9122,
+      "sha256": "dfa934c7486e7fe8e793b1139e3183c1c71d077f5e5c7627a3c0b6bce685f60d"
+    },
+    "assets/icon-use-zip.webp": {
+      "size": 7954,
+      "sha256": "fe4cb7e7582be3d26e101fa016e280e835477afdd1db70253cc3435d4a71c87e"
+    },
+    "assets/icon-work-learning.webp": {
+      "size": 10016,
+      "sha256": "155255625abf0ba91f3c9f56467f4f32d7f2bf14e7d3f96d36cafb9d8ef5e4c3"
+    },
+    "assets/illinois-resources.js": {
+      "size": 31375,
+      "sha256": "0cca2ab99e38436607e361238e49cf12a33ef8015e0213c9f41b3c11ce6da096"
+    },
+    "assets/index.html": {
+      "size": 30979,
+      "sha256": "8bed6210eeaa66ebaebfee6696da465c205f683650b71312a0427c27b4c58057"
+    },
+    "assets/local-guides.css": {
+      "size": 775,
+      "sha256": "e06fc8851b3c3d1bb9e0fc396d1be9fcaf15e8dd41b481290249c36e90bac499"
+    },
+    "assets/maps/GA-COUNTY-SOURCE.md": {
+      "size": 1377,
+      "sha256": "991845bd1639f47aef1d35f3bf75b704f1ee2d7e5f31eaffdc959ac72b0087ab"
+    },
+    "assets/maps/LONDON-SOURCE.md": {
+      "size": 1365,
+      "sha256": "62d329f9d73e0cf75a53e94f046e8bc514ec23ec57784551618e8b5a24f652bc"
+    },
+    "assets/maps/OVERVIEW-SOURCE.md": {
+      "size": 1262,
+      "sha256": "c8e9df1d633941dfe43da06393d6da5600f7467af4f9cf3c21a401596987382b"
+    },
+    "assets/maps/US-STATE-SOURCE.md": {
+      "size": 856,
+      "sha256": "ba1c04112e3b6af980c7d2aecc01cc735b5676ec529b41eb291807639d7ec4c1"
+    },
+    "assets/maps/caribbean-overview.js": {
+      "size": 31909,
+      "sha256": "8be6a473395c2b91350eb2e01f6e049880ec4fe58417fa16a46338f4b37e019b"
+    },
+    "assets/maps/counties/AK.js": {
+      "size": 1662290,
+      "sha256": "608a93d3844519d17c5160697368a2d465672627e676313f402fd46b4c96be95"
+    },
+    "assets/maps/counties/AL.js": {
+      "size": 283691,
+      "sha256": "010467331daab82bc5e4651253e851243ff1cd10bdb94432c1a628dc56b726f4"
+    },
+    "assets/maps/counties/AR.js": {
+      "size": 319233,
+      "sha256": "b67eb7d93369e3569c6b1128b823b93f58f933718ebb5bbbdbe15066946417ae"
+    },
+    "assets/maps/counties/AZ.js": {
+      "size": 139065,
+      "sha256": "7157b275b2db78c4653e459ac15b522b698a2d86c640254ed4c4ba8265165182"
+    },
+    "assets/maps/counties/CA.js": {
+      "size": 523791,
+      "sha256": "20d319ee8da1d6e815d9314b7556cda452699bfec0f59bc408ff1ee5c5e15af8"
+    },
+    "assets/maps/counties/CO.js": {
+      "size": 302856,
+      "sha256": "a8826e2cb258a57e484aa628c60b1c0574931a80ebe7cdb184dc7d66afb02906"
+    },
+    "assets/maps/counties/CT.js": {
+      "size": 40595,
+      "sha256": "ae853b8eef45ca66b4f7bb19eeefd61e275fa27fd98a0173a7796fb13ec70d10"
+    },
+    "assets/maps/counties/DC.js": {
+      "size": 3151,
+      "sha256": "f4d3ebc0cde48db34d2e846f5c95d6ba5a2ca2f3b6b1fba5189ba8560de74003"
+    },
+    "assets/maps/counties/DE.js": {
+      "size": 13475,
+      "sha256": "15d9448e0b106b42cfe64fc401e3c55821a8a7a2db03e394d69960e886961bfc"
+    },
+    "assets/maps/counties/FL.js": {
+      "size": 367517,
+      "sha256": "aead2d221658672b14ba49b037d1008c64185d1f39e876643279b15f38f35b22"
+    },
+    "assets/maps/counties/HI.js": {
+      "size": 39980,
+      "sha256": "860cf665d3f9be8996e0129838c9fe83f4b77bccd1a81b73732affc93877c2ea"
+    },
+    "assets/maps/counties/IA.js": {
+      "size": 130266,
+      "sha256": "f2f6ecbbd03fc8c997b5ecf93c54f8b02cf87eca279d2b7051cae7b04f18b411"
+    },
+    "assets/maps/counties/ID.js": {
+      "size": 292200,
+      "sha256": "8a866ec3d854aaeb6bc9afa22aa894a8bb8c5917053d9255bcf1a5127b9cfc0f"
+    },
+    "assets/maps/counties/IL.js": {
+      "size": 244618,
+      "sha256": "82f04801a53ad3e6330dfc2eeaed7360c5515d33bbe665943df168cd1df95cf3"
+    },
+    "assets/maps/counties/IN.js": {
+      "size": 170161,
+      "sha256": "6b8da2709500fe3bbd5d4fdc4d96279a7ff6519c88f2b6e56fc72cd5fa127bfc"
+    },
+    "assets/maps/counties/KS.js": {
+      "size": 129170,
+      "sha256": "e9f63a8d672bc049d346070cb146f6031728ac700653dd81b731804f1cc9819a"
+    },
+    "assets/maps/counties/KY.js": {
+      "size": 572976,
+      "sha256": "0021f2bd25ee569de4da1b86c7547b283ec8af2469bcaa3a2ac2354116552a3c"
+    },
+    "assets/maps/counties/LA.js": {
+      "size": 465724,
+      "sha256": "fa2994fb956447af9f86d38f944346205434b4f9fab5a46f185e905a8e581652"
+    },
+    "assets/maps/counties/MA.js": {
+      "size": 74990,
+      "sha256": "3525ae7aaafe477469f04b2eb8c92598db92cf14b424ef8573ad691b47b40d0e"
+    },
+    "assets/maps/counties/MD.js": {
+      "size": 173219,
+      "sha256": "5ffb237c53a62c5b61d25132a0ffc738981fb68b75c16bd523bf6a9f46bd9127"
+    },
+    "assets/maps/counties/ME.js": {
+      "size": 151759,
+      "sha256": "3bd31b0dec9c919c35697934c3d933abd77e1c51a3d27fe5f7094c490326063c"
+    },
+    "assets/maps/counties/MI.js": {
+      "size": 265332,
+      "sha256": "2515350e099186ecc5087e473bbee9ca7ec4f263946fcb3c7be5b3e484595750"
+    },
+    "assets/maps/counties/MN.js": {
+      "size": 261801,
+      "sha256": "78f650af2bc43877450fcb4a7f3eec815ae46cc76517295c4bc2785b121c1795"
+    },
+    "assets/maps/counties/MO.js": {
+      "size": 274348,
+      "sha256": "90959d229f07dc3003157c543c07431c463cdac3a2382f6a34177c01d505bc5c"
+    },
+    "assets/maps/counties/MS.js": {
+      "size": 225195,
+      "sha256": "c096e2719b8411bbc679bf5a265021d9d19ba3acaaa5ef5078b3331e60416563"
+    },
+    "assets/maps/counties/MT.js": {
+      "size": 363259,
+      "sha256": "84a4c950be8e512dace73635c0739154d8aff2d7424552bec6497071999775ba"
+    },
+    "assets/maps/counties/NC.js": {
+      "size": 561902,
+      "sha256": "32adf1ef10db9a060609d472f129933abe5e82515b472614c8b9e5fb2b918d3c"
+    },
+    "assets/maps/counties/ND.js": {
+      "size": 161472,
+      "sha256": "c708eeaeea8dcee711b84cb8f85ff39ead627acf876173eb1b0b1a87a02fddb2"
+    },
+    "assets/maps/counties/NE.js": {
+      "size": 143783,
+      "sha256": "f1665e2b0797ef6c5bae1f83a138a26e51581ed574c0d2c54dcb0fc8854882b6"
+    },
+    "assets/maps/counties/NH.js": {
+      "size": 38482,
+      "sha256": "9d8141274a0d560d965eaa6ae49ddaeda69ed1212d557f16f51f77412faa8d2d"
+    },
+    "assets/maps/counties/NJ.js": {
+      "size": 106915,
+      "sha256": "9512bf7c76b6fdd2789f367e0a40590a14dfae2ac7b17d7b6bc311384ee28703"
+    },
+    "assets/maps/counties/NM.js": {
+      "size": 84452,
+      "sha256": "85300bb4b2dcfaaa5776319a15225cbef1c5f818f245aae7dc82cbfd3916712c"
+    },
+    "assets/maps/counties/NV.js": {
+      "size": 51787,
+      "sha256": "de61d29b62df8184ba06fbf41fd81167fdbf889269808cb2156d861df2445446"
+    },
+    "assets/maps/counties/NY.js": {
+      "size": 245308,
+      "sha256": "f6692126ae8241cbf4a768552d839da7c6d3bbd0ddd03d93b3dd34f687a5f774"
+    },
+    "assets/maps/counties/OH.js": {
+      "size": 164027,
+      "sha256": "54da7aa51945c6714cd5a0f6652b74534fe971d362dd61f9ba5b074e6881d00c"
+    },
+    "assets/maps/counties/OK.js": {
+      "size": 253005,
+      "sha256": "1c6571581420d4160ee5d93275bf195bfeb1f269e6877a0871d27d3fe6ef9049"
+    },
+    "assets/maps/counties/OR.js": {
+      "size": 206727,
+      "sha256": "028b4d6614138a42343e763d61bb94ad8225a7c336f36a73e8aa6243ab9298ee"
+    },
+    "assets/maps/counties/PA.js": {
+      "size": 245067,
+      "sha256": "77416a25df55c47e313fcbe08f85328a299a0a265d0fefc1e34a317c088d2d78"
+    },
+    "assets/maps/counties/RI.js": {
+      "size": 21001,
+      "sha256": "a0e346ea05b2db63597fe963c2c95fabbd5aa07bd23618ff3aa73bba4e4aa158"
+    },
+    "assets/maps/counties/SC.js": {
+      "size": 322245,
+      "sha256": "c5570d5980748f4e31c34f60715b5f45e889dd195247ce37c43f6f6d195f768b"
+    },
+    "assets/maps/counties/SD.js": {
+      "size": 192408,
+      "sha256": "f10a993313edbdd999368b0776ba53749f67bb0b8617e18f5d332c005c131dc3"
+    },
+    "assets/maps/counties/TN.js": {
+      "size": 409905,
+      "sha256": "d80cfdc1aacff7a509f22c7e95daed2cb77c570957a518e35a0fc98b10753d73"
+    },
+    "assets/maps/counties/TX.js": {
+      "size": 966522,
+      "sha256": "3fe1d56acf39ca41e3fb79e1da206d7969285c9683f9335b04ee0a490c323caa"
+    },
+    "assets/maps/counties/UT.js": {
+      "size": 201850,
+      "sha256": "7143a436e09165a316c9b0402f75bf5579236574be8da62b9a1816692b867f44"
+    },
+    "assets/maps/counties/VA.js": {
+      "size": 588933,
+      "sha256": "51d5f5badb87e1f270fc8683ec58beb0a8326130c1d1893a286c21932b5433e0"
+    },
+    "assets/maps/counties/VT.js": {
+      "size": 36324,
+      "sha256": "df25d86dd8cdcae44ec78e635b07a2aa381c74bdf50221241f94eeef2b59d6ba"
+    },
+    "assets/maps/counties/WA.js": {
+      "size": 320256,
+      "sha256": "6d37e374784648c4a97163836396a7a8904e9184de97923ce991527497c699b4"
+    },
+    "assets/maps/counties/WI.js": {
+      "size": 188585,
+      "sha256": "18158af67c2e5caf940d8cf8591f25d82e3782a8582810f2f67f9e56ce68c9a5"
+    },
+    "assets/maps/counties/WV.js": {
+      "size": 279738,
+      "sha256": "38937913561b0a7f14e2a382d9f0d6c5e55ea8afbf94e1e71ccc10875ec1c1d2"
+    },
+    "assets/maps/counties/WY.js": {
+      "size": 67241,
+      "sha256": "25b9f8916970e006be2325ed75a0ec6d1824d2d1ddf6910f5843288cef1bf1e7"
+    },
+    "assets/maps/georgia-county-boundaries.js": {
+      "size": 101457,
+      "sha256": "0383535f727dc0a6c02edcfcf2d03463e0c32f3b3cf05b7b37ad3fe33c3b848f"
+    },
+    "assets/maps/georgia-county-names.js": {
+      "size": 4014,
+      "sha256": "14cba68c122fa3afcf66c713e53fc2ae8f095213700a75bf132d76ac54e0be5d"
+    },
+    "assets/maps/london-boundaries.js": {
+      "size": 44312,
+      "sha256": "a9ef0989d917bdd326b9e0515e1427c0baf9fd07869e7008541122994c6320c9"
+    },
+    "assets/maps/us-state-boundaries.js": {
+      "size": 160067,
+      "sha256": "fd965e1b0e6313f910ca41f8bdd1798f4115dd6cd8982d758ed28804612259c3"
+    },
+    "assets/maps/world-overview.js": {
+      "size": 121199,
+      "sha256": "782a7438832d8b9a0ac6468645a44dfe3e6cd4dd2767446d1f244dbbc15f6b73"
+    },
+    "assets/massachusetts-resources.js": {
+      "size": 25935,
+      "sha256": "269bbf254208f38ca6c58d22f90a08e6552d4afe1b064058f3acbf2cafcb907e"
+    },
+    "assets/new-york-resources.js": {
+      "size": 47160,
+      "sha256": "ab650c70abf19d556c716382e24391c75470e4ba9d12a40c7d0791ac63dd250f"
+    },
+    "assets/phase3-home.js": {
+      "size": 5213,
+      "sha256": "5b8689fff584cb0e0c4bf684c3bb88ddfc679bd273a020748b22ffbe96f568a9"
+    },
+    "assets/phase3-map-ui.js": {
+      "size": 4404,
+      "sha256": "0d732a550a88454f2f7bb013d9fa7eaadff43e69131cd78d28a6345bec1caab0"
+    },
+    "assets/phase3-postal.js": {
+      "size": 21076,
+      "sha256": "225285c1dfe0ffc3b1cb31d2b732d24ea293226df4fe7f43f0d391fa9a953326"
+    },
+    "assets/phase3-region-search.js": {
+      "size": 4891,
+      "sha256": "b56d69712663ebbfd9b75b86f5f22a760d1cd2fcae71a3a5b91fb93e00c37e41"
+    },
+    "assets/phase3.css": {
+      "size": 5147,
+      "sha256": "d6b8e16181bcbf883608b05a08608ef2095ab6986d309d140df4509f9c793c7f"
+    },
+    "assets/phase4-preferences.js": {
+      "size": 5571,
+      "sha256": "91a04b647b86651dbe2cc5b77f99c67249268c8ed758782b4e08c11efe26ecde"
+    },
+    "assets/phase4.css": {
+      "size": 14612,
+      "sha256": "0d8a627cfd72ea32c2864edc9ce744d91309485841dc9cfcf8637c81fbc74e20"
+    },
+    "assets/phase5-prep.js": {
+      "size": 1109,
+      "sha256": "5e5c26727ed79234f1de3ed16a8bfa81709cec6ce2a6ece0133b9a50af745c7d"
+    },
+    "assets/phase5-vocabulary.js": {
+      "size": 917,
+      "sha256": "02e4f2fadbce6eddd2fdbad3f3477b747d5c917091c2aa0c541e7b4ebe201d65"
+    },
+    "assets/phase5.css": {
+      "size": 3828,
+      "sha256": "38d8c645412d58cccd5f8a03131075fdc6ad267a3092d997d1b9b6df46d46ac6"
+    },
+    "assets/phase6-privacy.js": {
+      "size": 646,
+      "sha256": "3cbce65c9fc4e042b8a55f85b1f90b24a36c2e576b7e300986bf2cf745217a45"
+    },
+    "assets/phase8a.css": {
+      "size": 8785,
+      "sha256": "d220463492881bfd12f8466e11d540eaab98cdb59f2094464ddcb7a9b46723fa"
+    },
+    "assets/phase8a2-finder.js": {
+      "size": 838,
+      "sha256": "cc9fd81fab662e3ea9c556a79f79c6963255008c14475e2c468124d2906c6eb6"
+    },
+    "assets/phase8a2.css": {
+      "size": 8228,
+      "sha256": "7854c683e5faac88ca5b98bad4d034b343a59bf4ef793a4266c4a5de64df1203"
+    },
+    "assets/phase8b-home.js": {
+      "size": 800,
+      "sha256": "8dcf8d64bcddec8ce3332270a7e4d8e83db279cf41c760933849c108ba52d87a"
+    },
+    "assets/phase8b.css": {
+      "size": 12993,
+      "sha256": "0b4a51262edbc27428d5914d970f7dc863df37f879eea21566ecc6174a1ccadf"
+    },
+    "assets/phase8c-safety.js": {
+      "size": 332,
+      "sha256": "4f279fe9e11dd48f9b051fc12c795a0dd7942dd1424965de1ecec82ef98d92da"
+    },
+    "assets/phase8c-share.js": {
+      "size": 11908,
+      "sha256": "2bc78d90e4e09417b1e2c062a79d2d0fcd1dc743b95cf2166556b4a6a2d2a62f"
+    },
+    "assets/phase8c.css": {
+      "size": 5529,
+      "sha256": "16295cf50811c983c85a077b9632e3d29c7ae46942229dc51ce314bed6165366"
+    },
+    "assets/resources.js": {
+      "size": 138339,
+      "sha256": "f42a2cfb9f02d0870a57a45814c6a68d9b2baeee35914a4fd29f52703ca8f481"
+    },
+    "assets/robots.txt": {
+      "size": 75,
+      "sha256": "440facca13bbcfdaca763dcd3fe679fc2f353d4e1566c08de444536115f8aec8"
+    },
+    "assets/sheet-pdf.css": {
+      "size": 1423,
+      "sha256": "f59138d71b5731ec8601ba9875bc2359ba5cfcf5b073865c6f3b1273d05a1c01"
+    },
+    "assets/sheet-pdf.js": {
+      "size": 8153,
+      "sha256": "ccc47215a00bc5943e2c70ed87d60b9dd80676d85636de96264abd4bf04bb844"
+    },
+    "assets/site.js": {
+      "size": 3613,
+      "sha256": "8dabcea191fcd68226ce966559a24aabcb180eb30dd7b008d7467fe5bd8c028b"
+    },
+    "assets/sitemap.xml": {
+      "size": 4445,
+      "sha256": "151852c43507b34f7799ecca927f09b2dec64c2fc3e805c63fa9160e1c3ed96e"
+    },
+    "assets/status.css": {
+      "size": 4702,
+      "sha256": "1b305f8843b855338d6c713a4e9236e334c990f605faff47c46d9e5e6d0d24aa"
+    },
+    "assets/status.js": {
+      "size": 1728,
+      "sha256": "e7c243a0754dee9fc71d719e0db910c991609e948558b7e70f8b37f1583a34a3"
+    },
+    "assets/styles.css": {
+      "size": 108421,
+      "sha256": "0f3ab152508bd21e869dd54c428b1067e076df3ac01f543209e1e53579bd1356"
+    },
+    "assets/support-the-project-large.webp": {
+      "size": 17014,
+      "sha256": "c667d6e56b06da38c7dadede499525d9b6d5cca6c5813e35bcc1a8bd5de90318"
+    },
+    "assets/support-the-project-small.webp": {
+      "size": 7178,
+      "sha256": "7d7c8aa3de101289b388581127339ff2c93fd6c7d7036afb9a5568f5da74c857"
+    },
+    "assets/travel.css": {
+      "size": 1233,
+      "sha256": "a97c728d6b6b4b4ab4fcf2637dfad64ae404b479773b05a071bfa705b707ef09"
+    },
+    "assets/urgent.js": {
+      "size": 4225,
+      "sha256": "0e54078a072245e6d21c19dd905ef384ebbcfada988c51ae655995b80b193bbd"
+    },
+    "assets/vendor/Liberation-font-LICENSE.txt": {
+      "size": 5756,
+      "sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9"
+    },
+    "assets/vendor/pdf-lib-LICENSE.md": {
+      "size": 1070,
+      "sha256": "f2c9fc00fdb66eb99ac156ba52d734af66d8d309f65753ae809ad34ee2883bcb"
+    },
+    "assets/vendor/pdf-lib.min.js": {
+      "size": 525099,
+      "sha256": "0f9a5cad07941f0826586c94e089d89b918c46e5c17cf2d5a3c6f666e3bc694f"
+    },
+    "assets/vendor/qr-MIT.txt": {
+      "size": 1080,
+      "sha256": "6b9d8b5948fa4c6cfedf695f571bd58832b7fc3a9642f15c1febd60bc390207c"
+    },
+    "assets/vendor/qr.js": {
+      "size": 27852,
+      "sha256": "bae23aa7ded7c7941ae6c4fbaff5b26dcb8e5201cd416e23b8b9dc11f625d021"
+    },
+    "assets/vendor/qrcode-terminal-LICENSE.txt": {
+      "size": 11962,
+      "sha256": "b3c7a2fadb2515b8106eae58439a4b9c0581a4eaa88d6a265701f8d4dd7dadb8"
+    },
+    "assets/vendor/sheet-font.js": {
+      "size": 146597,
+      "sha256": "ae10051983f5e7b038740a3f98311c1a804dfc5d18d7f24bda560a08134c1503"
+    },
+    "before-you-call.html": {
+      "size": 9861,
+      "sha256": "21300ab7c123a937601d658483e8c0e4f5d4af92c4ac8a34dd752b651ef1369d"
+    },
+    "before-you-travel.html": {
+      "size": 10201,
+      "sha256": "3661470340336accca370ede72c6d5143ca3015fa341396c9e3935824c5463a9"
+    },
+    "county.html": {
+      "size": 7435,
+      "sha256": "1ca1686867575a36cc4857982237bf5098afee50e78a0f81062ccf37a1c7daeb"
+    },
+    "discover.html": {
+      "size": 16383,
+      "sha256": "04f96bab686095cacdb386177e5f52c8453b23bde3d6b2dde49fd111430db77b"
+    },
+    "explore-map.html": {
+      "size": 26982,
+      "sha256": "8a80b19ae46dce681a520000dc4f45b18535263dd952659d73c1b914424ee15a"
+    },
+    "find-help/find-help.html": {
+      "size": 58780,
+      "sha256": "e0fe7997bfac607f2084b95c3844226672657f998851a4695f4a60849c572ebf"
+    },
+    "find-help.html": {
+      "size": 58486,
+      "sha256": "2b312f2d091ae149b3c6b3f0801fa8154d38ffecc61a56b2ec009534f7b3a014"
+    },
+    "index.html": {
+      "size": 45103,
+      "sha256": "7cfcb264df78eafc0adca614a613642120c72a7555d83496db132d8c3da2756b"
+    },
+    "learn/ai-safety/index.html": {
+      "size": 10606,
+      "sha256": "eee9ac655bd8ce89bfc562e23df10e2a0cb3e472301958d8f5c54570e742bdd5"
+    },
+    "learn/checking-resources/index.html": {
+      "size": 10326,
+      "sha256": "d857f41c2a5271fae1603f6584227789d130b0e3dca0f1819244600beb5188b3"
+    },
+    "learn/cpr/index.html": {
+      "size": 11254,
+      "sha256": "a8f0d22529816d4d8432567d335803c074ba9cf3dfc3397d6ddb662f8167aa27"
+    },
+    "learn/digital-safety/index.html": {
+      "size": 10390,
+      "sha256": "5d757dd047cb61a00e73ac3f22686ca6d4efecd7f7c6808e11774a21740c78b7"
+    },
+    "learn/family-verification/index.html": {
+      "size": 10291,
+      "sha256": "2c43a520bace47bf0c0b843ed16ed3f16e2e04788b7454b9ecde119464ed7d20"
+    },
+    "learn/grounding-and-rest/index.html": {
+      "size": 10380,
+      "sha256": "a16d9ea1bc9d43ffed60457bb98b5f4df373a3f5eab4714f0951c64b8602d3b1"
+    },
+    "learn/helping-others/index.html": {
+      "size": 20039,
+      "sha256": "83fa9b04caf98fcbf9f102b7abbf14b639ade8c32a61312b629a6ea3c38a7d08"
+    },
+    "learn/index.html": {
+      "size": 10656,
+      "sha256": "cecfdb647117aac7517323a9606824b22166d6cccbecd5e59802fe0315b3e3b5"
+    },
+    "learn/online-safety/index.html": {
+      "size": 10436,
+      "sha256": "49a6f79ab4b62db348808ebe68615fc6ac84c3a6879107e22662e610f144c9b6"
+    },
+    "learn.html": {
+      "size": 20219,
+      "sha256": "f9eed75828c968e66116843891decc74271ae033625883857518f2b55588a821"
+    },
+    "local-guides/chicago.html": {
+      "size": 394,
+      "sha256": "1bb3fbfc4c63b5b199ff1939de35b16440a9d32df29d3bd6f4b0f3c7766f7835"
+    },
+    "local-guides/london-barking-and-dagenham.html": {
+      "size": 460,
+      "sha256": "e22d1ffcd52e1dc57b1a2eaae902c6c11d2a3db87eae8788214c2dc221da6c62"
+    },
+    "local-guides/london-barnet.html": {
+      "size": 404,
+      "sha256": "ba0a6aabbf037910afd3491daba967129a8d02576fffc7d69e4a58d6c50f790d"
+    },
+    "local-guides/london-bexley.html": {
+      "size": 404,
+      "sha256": "d395b447710b97aa77cacdc5712747da272a40d67ca3ba5089bbe9e38669f791"
+    },
+    "local-guides/london-brent.html": {
+      "size": 400,
+      "sha256": "9aea2b1a6a1df1b4f4cd6160596095c8f261634a762116ed99fedb4352438c6e"
+    },
+    "local-guides/london-bromley.html": {
+      "size": 408,
+      "sha256": "8fe8ee7e38ce1512c30ed1755c68bda838069ecddbbc68b4f6cf5e94c33661e2"
+    },
+    "local-guides/london-camden.html": {
+      "size": 404,
+      "sha256": "e266048479bcd21c7913654eadc9ef4ef7ef9ae97b195f33ab3fd18b4ddbb868"
+    },
+    "local-guides/london-city-of-london.html": {
+      "size": 436,
+      "sha256": "cd384966cd0dc9026219b70565ee5ffd42e2c1c9afdcaa9dbbe3279359270abf"
+    },
+    "local-guides/london-croydon.html": {
+      "size": 408,
+      "sha256": "2be2dd1291fa2fabb40f4c73eee3dfc5dd88db62c499e85a1fdb457151db4d77"
+    },
+    "local-guides/london-ealing.html": {
+      "size": 404,
+      "sha256": "d92ef181a5c515c61fc6c4d49a3aceb6a50c185e1228db39b361834e57d59b56"
+    },
+    "local-guides/london-enfield.html": {
+      "size": 408,
+      "sha256": "caf10a3ef3703b610658ff0a94e09672f3bba2b9697fee527bad81dedd7622d8"
+    },
+    "local-guides/london-greenwich.html": {
+      "size": 416,
+      "sha256": "0f49a30255b2e611df53cd4f17bcf1e0e15733ecc0da039b0cdfd8560048365e"
+    },
+    "local-guides/london-hackney.html": {
+      "size": 408,
+      "sha256": "f5d8da433e0523a9accac9b8e5578bce6ea5d93657108704c71a66a9280e2fc0"
+    },
+    "local-guides/london-hammersmith-and-fulham.html": {
+      "size": 468,
+      "sha256": "e2a1894d1ea6e5e956e66fe1ba514b8b7f4a341bd380821bf79e1559c4205bfa"
+    },
+    "local-guides/london-haringey.html": {
+      "size": 412,
+      "sha256": "61cb63fea2d36eadfffca423a26c91aeae8c282eae29b4d8929d1fa5b8f769da"
+    },
+    "local-guides/london-harrow.html": {
+      "size": 404,
+      "sha256": "94030977734be12a07097147e127f0e7faf29531c747c04757b74efe0fb80969"
+    },
+    "local-guides/london-havering.html": {
+      "size": 412,
+      "sha256": "ade8a3cf0e0b2af269e30907ec38489c77fc9030f4c81fcac587bdd1be3f8569"
+    },
+    "local-guides/london-hillingdon.html": {
+      "size": 420,
+      "sha256": "8cf1fc00562f0e8e01fdd27030add922628c303fc19321ec471ebfb23c8a0257"
+    },
+    "local-guides/london-hounslow.html": {
+      "size": 412,
+      "sha256": "0b53c8d550fff847ada5a35b979135c914075d9ed1f3dc2ae468c99412147cca"
+    },
+    "local-guides/london-islington.html": {
+      "size": 416,
+      "sha256": "28c0aabb837fa1e16c119b16ed921abc058b3760abae9b60a32388639bd38f97"
+    },
+    "local-guides/london-kensington-and-chelsea.html": {
+      "size": 468,
+      "sha256": "4f5821834dd1dbbc45c24776a09d837e34217c80a1068aeadb95241a762cb89a"
+    },
+    "local-guides/london-kingston-upon-thames.html": {
+      "size": 460,
+      "sha256": "2c8935b3d4f1d625c6745cf78268c7da58937962c4bbf99209afa41e414a8201"
+    },
+    "local-guides/london-lambeth.html": {
+      "size": 408,
+      "sha256": "afc7a112a190c26ea5f00ef0801f6797427319cf62b0dd562245d35690a51105"
+    },
+    "local-guides/london-lewisham.html": {
+      "size": 412,
+      "sha256": "04b2e5f4feefd78431927a17444851d03fe79ec4b349123a78c2321118636b79"
+    },
+    "local-guides/london-merton.html": {
+      "size": 404,
+      "sha256": "f14a4d9bbaff22fc326f65bc7f4714e65bf7e5f18ef81ae89f2d18b8c7ea2323"
+    },
+    "local-guides/london-newham.html": {
+      "size": 404,
+      "sha256": "10f1f3270a64e8c62a37d6ad482d2ff57a42200393c7e42d95fe9f3af7a66d00"
+    },
+    "local-guides/london-redbridge.html": {
+      "size": 416,
+      "sha256": "d0eddf9b4bb204c15a8654cee09a03e36b051ed3b4cbc120427ce8c5973c66be"
+    },
+    "local-guides/london-richmond-upon-thames.html": {
+      "size": 460,
+      "sha256": "6cb4aca8c7e674913af517a9b816ff5da34737ccd05d9451da27f8319326a745"
+    },
+    "local-guides/london-southwark.html": {
+      "size": 416,
+      "sha256": "6a5e4671cecd07fc030d1eac24d8336c21d2c3bf21dbd2d24a83fab7c4bc1503"
+    },
+    "local-guides/london-sutton.html": {
+      "size": 404,
+      "sha256": "6c6d5094bc93a3fd7f005b6999f6d0174bdba5e9d2237d5a84b54c72c0af8bf2"
+    },
+    "local-guides/london-tower-hamlets.html": {
+      "size": 432,
+      "sha256": "4728aeb909e5dfaf5a90cc47355520117279d9dcab4c39ab7354af2e45417373"
+    },
+    "local-guides/london-waltham-forest.html": {
+      "size": 436,
+      "sha256": "0290ad7471bba9404ecf498639764ea59b901d7dc99ab7a4ba28776b1cf1a468"
+    },
+    "local-guides/london-wandsworth.html": {
+      "size": 420,
+      "sha256": "2c3db0e3b3b5608a5653b85b2e43a4041072b0dfc9bd294e100be2f475725250"
+    },
+    "local-guides/london-westminster.html": {
+      "size": 424,
+      "sha256": "d95a3330b54b8d67ab2747f310efcf5d932a7917c1220e7aafaea520049414f1"
+    },
+    "local-guides/nz-auckland-metro.html": {
+      "size": 452,
+      "sha256": "42c607b279cc673803b5fbd71747b0596c9ea0bdcd814d2a3bcc212e9083f270"
+    },
+    "local-guides/nz-christchurch-metro.html": {
+      "size": 468,
+      "sha256": "2ec10200bd49624ba3a2a151fb114dba843441e92703ff778e6eda04652266c5"
+    },
+    "local-guides/nz-dunedin-metro.html": {
+      "size": 448,
+      "sha256": "f11a653cfc0d5b7590c3bee1cc4cd84c37a2661c171428b23bd247bd414bd83a"
+    },
+    "local-guides/nz-hamilton-metro.html": {
+      "size": 452,
+      "sha256": "d521b6f28def7ba8c0cc73de17c3020c5fed07bd839bc5930d69c889dc9dceac"
+    },
+    "local-guides/nz-tauranga-metro.html": {
+      "size": 452,
+      "sha256": "7b300dfb8f2478e39cd4bef03f261f05d529943aa922f4305a572ed90f507e10"
+    },
+    "local-guides/nz-wellington-metro.html": {
+      "size": 460,
+      "sha256": "345a461280e72b7c08ec18297fd4c2a7c5cd674a04b52db6ebb295ed88be443b"
+    },
+    "local-guides/suburban-cook-county.html": {
+      "size": 446,
+      "sha256": "f533a40949f8fffae8949a554575b90412a6021a30f747f1f75b2452531a958e"
+    },
+    "privacy-policy/index.html": {
+      "size": 12510,
+      "sha256": "2795d7adfe14ca8818c3d922b2b5986ecb9c8b9e7998e5c30d0b95b15f8ca9ab"
+    },
+    "review.html": {
+      "size": 9841,
+      "sha256": "6bff88246e38be8683927b7992425f9e5d49def1e029c44a8e457da927a6ec23"
+    },
+    "robots.txt": {
+      "size": 26,
+      "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+    },
+    "support/index.html": {
+      "size": 10180,
+      "sha256": "8f8fb59d79e67cca3e7d1f3612612d74f234fafbf9abad92220428aa82376266"
+    },
+    "support-the-project/index.html": {
+      "size": 10665,
+      "sha256": "2bfbf9a7e4477042e7dddae980b19aa6362131d048c6bad1a13b03e83920f4fa"
+    },
+    "terms-of-service/index.html": {
+      "size": 11329,
+      "sha256": "578101348b1a37a35457ddbba3d930bb0516f973b95f8ce27d6fe4396b61a5dc"
+    }
+  }
+}
